@@ -19,7 +19,9 @@ export const apunte: ApunteUnidad = {
         'Como están pegados al diafragma, **bajan en la inspiración**: el riñón se palpa esperándolo en la inspiración profunda.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Examen general' },
         { t: 'paso', titulo: 'Examen general', text: '**Edemas**: periorbitario leve (**nefrítico**) o blando, con fóvea y declive hasta anasarca (**nefrótico**). Piel pálida-amarillenta, equimosis y rascado (**uremia**). Siempre **presión arterial**.' },
+        { t: 'sec', n: 2, titulo: 'Palpación' },
         {
           t: 'cuadro',
           titulo: 'Palpación bimanual',
@@ -32,6 +34,7 @@ export const apunte: ApunteUnidad = {
           ],
         },
         { t: 'paso', titulo: 'Normal', text: 'En delgados puede palparse el **polo inferior del riñón derecho**: elástico, profundo, con **peloteo**, que baja con la inspiración.' },
+        { t: 'sec', n: 3, titulo: 'Percusión, puntos y auscultación' },
         { t: 'paso', titulo: 'Percusión y puntos', items: ['**Puñopercusión lumbar** (Murphy con el puño, Giordano con el borde cubital): normalmente indolora; **dolor** en **pielonefritis**, **litiasis**, tumor.', '**Puntos renoureterales**: costovertebral (Guyon) y costomuscular por detrás; ureterales superior, medio e inferior (este por tacto rectal o vaginal).', '**Auscultación**: soplo periumbilical o lumbar = **estenosis de la arteria renal**.'] },
         { t: 'maniobras', ids: ['rinon-guyon', 'rinon-montenegro', 'rinon-israel', 'rinon-glenard', 'punopercusion-lumbar', 'puntos-renoureterales'] },
       ],
@@ -59,7 +62,9 @@ export const apunte: ApunteUnidad = {
         'Un **cilindro** es un molde del túbulo: lo que esté atrapado en él (hematíes, leucocitos) **viene del riñón**, no de la vía urinaria.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'La muestra' },
         { t: 'paso', titulo: 'Muestra', text: '**Primera orina de la mañana**, con higiene, **chorro medio**, frasco estéril y análisis rápido (los cilindros se destruyen).' },
+        { t: 'sec', n: 2, titulo: 'Examen físico y químico' },
         {
           t: 'cuadro',
           titulo: 'Examen físico y químico',
@@ -73,6 +78,7 @@ export const apunte: ApunteUnidad = {
             ['**Cetonas**', 'Negativas', 'Cetoacidosis, ayuno'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Sedimento' },
         {
           t: 'cuadro',
           titulo: 'Sedimento',

@@ -40,8 +40,11 @@ export const apunte: ApunteUnidad = {
       grupo: 'Pares craneales',
       titulo: 'Par I (olfatorio)',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', text: 'Ojos cerrados, **cada narina por separado**, con sustancias **no irritantes** (café, menta, chocolate, vainilla; no perfumes).' },
+        { t: 'sec', n: 2, titulo: 'Alteraciones' },
         { t: 'cuadro', head: ['Alteración', 'Qué es'], filas: [['**Anosmia** / **hiposmia**', 'Pérdida / disminución del olfato'], ['**Parosmia**', 'Olores distorsionados'], ['**Cacosmia**', 'Percibe malos olores'], ['Alucinaciones olfatorias', 'Crisis **uncinadas** (epilepsia)']] },
+        { t: 'sec', n: 3, titulo: 'Causas' },
         { t: 'paso', titulo: 'Causas', text: 'Resfrío (la más frecuente), traumatismo de cráneo (lámina cribosa), tumores (meningioma), Parkinson.' },
       ],
       oral: '«El primer par es el olfatorio, sensorial, encargado del olfato. Lo exploro con el paciente con los ojos cerrados, en cada narina por separado, con sustancias no irritantes como café o menta, no perfumes. Las alteraciones son la anosmia, la hiposmia, la parosmia, la cacosmia y las alucinaciones olfatorias de las crisis uncinadas. Las causas más frecuentes son el resfrío, los traumatismos de cráneo y los tumores.»',
@@ -63,7 +66,9 @@ export const apunte: ApunteUnidad = {
         'Detrás del quiasma cada cintilla lleva **la mitad del campo del lado opuesto** de ambos ojos: una lesión ahí da **hemianopsia homónima contralateral**.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', ordenada: true, items: ['**Agudeza visual**: Snellen (lejos), Jaeger (cerca), cada ojo; si no lee: cuenta dedos, visión bulto, visión luz, amaurosis.', '**Visión de colores**: Ishihara.', '**Campo visual por confrontación**: enfrentados a 50 cm, tapando ojos opuestos.', '**Fondo de ojo**: papila, vasos, hemorragias, exudados, **edema de papila**.'] },
+        { t: 'sec', n: 2, titulo: 'Lesión según el sitio' },
         {
           t: 'cuadro',
           titulo: 'Lesión según el sitio',
@@ -97,7 +102,9 @@ export const apunte: ApunteUnidad = {
         'El **III** además **levanta el párpado** y **cierra la pupila** (parasimpático): su parálisis completa da **ptosis**, ojo **abajo y afuera** y **midriasis**.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', text: 'Inspección (ptosis, estrabismo, posición de la cabeza); seguir el dedo en «**H**» preguntando por **diplopía** y buscando **nistagmo**; **pupilas**: forma, tamaño (normal **2–4 mm**), simetría, **reflejo fotomotor**, **consensual** y de **acomodación-convergencia**.' },
+        { t: 'sec', n: 2, titulo: 'Parálisis' },
         {
           t: 'cuadro',
           titulo: 'Parálisis',
@@ -108,6 +115,7 @@ export const apunte: ApunteUnidad = {
             ['**VI**', 'Ojo **desviado hacia adentro**, no abduce; diplopía horizontal (diabetes, tumores, HTE)'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Pupilas' },
         {
           t: 'cuadro',
           titulo: 'Pupilas',
@@ -141,8 +149,11 @@ export const apunte: ApunteUnidad = {
       grupo: 'Pares craneales',
       titulo: 'Par V (trigémino)',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Funciones' },
         { t: 'paso', titulo: 'Funciones', text: '**Sensitivo**: cara por sus tres ramas — **V1 oftálmica** (frente, párpado superior, **córnea**, dorso nasal), **V2 maxilar** (mejilla, labio superior), **V3 mandibular** (mentón, labio inferior, 2/3 anteriores de la lengua). **Motor**: músculos de la **masticación** (maseteros, temporales, pterigoideos).' },
+        { t: 'sec', n: 2, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', items: ['**Sensibilidad** táctil, dolorosa y térmica en las tres ramas, comparando lados.', '**Motor**: palpar **maseteros y temporales** al apretar los dientes; abrir la boca.', '**Reflejo corneano** (aferencia V, eferencia VII) y **maseterino**.'] },
+        { t: 'sec', n: 3, titulo: 'Alteraciones' },
         { t: 'paso', titulo: 'Alteraciones', text: 'Lesión completa: **anestesia de la hemicara**, atrofia de maseteros y la **mandíbula se desvía hacia el lado enfermo** al abrir la boca. **Neuralgia del trigémino**: dolor **lancinante, paroxístico**, en el territorio de una rama, desencadenado por **zonas gatillo**.' },
         { t: 'maniobras', ids: ['trigemino-sensibilidad', 'reflejo-corneano'] },
         { t: 'final', docente: VEGA, q: 'Quinto par.', a: '**Trigémino**, mixto. **Sensitivo**: cara por tres ramas — **oftálmica** (incluye la **córnea**), **maxilar** y **mandibular** (2/3 anteriores de la lengua, sensibilidad general). **Motor**: músculos de la **masticación**. Exploración: sensibilidad de las tres ramas comparando, palpación de **maseteros y temporales** apretando los dientes, apertura de la boca, reflejos **corneano** y **maseterino**. Lesión: anestesia de la hemicara, **mandíbula desviada hacia el lado enfermo**. **Neuralgia del trigémino**: dolor lancinante paroxístico en una rama, con **zonas gatillo**.' },
@@ -170,7 +181,9 @@ export const apunte: ApunteUnidad = {
         'Entonces: una lesión **central** (cortical, ACV) deja sin órdenes solo la **mitad inferior contralateral** — la frente se salva. Una lesión **periférica** (núcleo o nervio) paraliza **toda la hemicara del mismo lado**, frente incluida.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', text: 'Inspección (arrugas frontales, cierre palpebral, **surco nasogeniano**, comisura) y pedir: **arrugar la frente**, fruncir el ceño, **cerrar fuerte los ojos**, **mostrar los dientes**, silbar, inflar las mejillas. Gusto de los **2/3 anteriores** de la lengua.' },
+        { t: 'sec', n: 2, titulo: 'Central vs periférica' },
         {
           t: 'cuadro',
           head: ['', 'Parálisis central', 'Parálisis periférica'],
@@ -201,6 +214,7 @@ export const apunte: ApunteUnidad = {
       grupo: 'Pares craneales',
       titulo: 'Par VIII (vestibulococlear)',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Rama coclear' },
         { t: 'paso', titulo: 'Rama coclear (audición)', text: 'Voz cuchicheada o reloj a 60 cm. Si hay hipoacusia, diferencio **conducción** (oído externo y medio) de **percepción** (oído interno, nervio) con el diapasón.' },
         {
           t: 'cuadro',
@@ -211,6 +225,7 @@ export const apunte: ApunteUnidad = {
             ['**Schwabach** (mastoides)', '16–20 s', '**Alargado**', '**Acortado**'],
           ],
         },
+        { t: 'sec', n: 2, titulo: 'Rama vestibular' },
         { t: 'paso', titulo: 'Rama vestibular (equilibrio)', text: 'Interrogar **vértigo**. **Romberg** (laberíntico: cae **hacia un lado**, el del laberinto enfermo), **prueba de los índices** (se desvían al lado afectado), marcha (en estrella), **nistagmo**.' },
         { t: 'maniobras', ids: ['weber-rinne', 'romberg'] },
       ],
@@ -232,7 +247,9 @@ export const apunte: ApunteUnidad = {
       grupo: 'Pares craneales',
       titulo: 'Pares IX y X (glosofaríngeo y vago)',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', items: ['Pedir que diga «**A**» prolongada: el **velo del paladar** se eleva simétrico y la **úvula** queda en la línea media.', '**Reflejo nauseoso** (faríngeo) y **velopalatino** con un bajalengua.', '**Voz** y **deglución**; gusto del **1/3 posterior** de la lengua (IX).'] },
+        { t: 'sec', n: 2, titulo: 'Alteraciones' },
         {
           t: 'cuadro',
           head: ['Alteración', 'Hallazgo'],
@@ -260,7 +277,9 @@ export const apunte: ApunteUnidad = {
       grupo: 'Pares craneales',
       titulo: 'Par XI (espinal)',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', items: ['**Esternocleidomastoideo**: rotar la cabeza **hacia el lado opuesto** contra la resistencia de la mano en el mentón, palpando el músculo.', '**Trapecio**: **elevar los hombros** contra resistencia.'] },
+        { t: 'sec', n: 2, titulo: 'Alteraciones' },
         { t: 'paso', titulo: 'Alteraciones', text: 'No se forma el relieve del ECM, atrofia; **caída del hombro** hacia adelante y abajo, escápula desplazada, no abduce el brazo por encima de la horizontal.' },
         { t: 'maniobras', ids: ['espinal'] },
       ],
@@ -282,7 +301,9 @@ export const apunte: ApunteUnidad = {
         'Cada mitad de la lengua **empuja hacia el lado opuesto**. Si una mitad está paralizada, la sana la empuja sin oposición: la lengua protruida **se desvía hacia el lado de la lesión**.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', text: 'Lengua en reposo dentro de la boca (**atrofia**, **fasciculaciones**), **protrusión**, movimientos laterales y empujar la mejilla contra resistencia.' },
+        { t: 'sec', n: 2, titulo: 'Alteraciones' },
         {
           t: 'cuadro',
           head: ['Lesión', 'Hallazgo'],

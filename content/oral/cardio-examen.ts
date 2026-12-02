@@ -22,7 +22,9 @@ export const apunte: ApunteUnidad = {
         'Los **focos** no están sobre las válvulas: están donde mejor **se oye** cada una, siguiendo la dirección de la sangre.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Posición' },
         { t: 'paso', titulo: 'Posición', text: 'Paciente en **decúbito dorsal** con el tórax levemente elevado, torso descubierto; examinador a la **derecha**. Inspección con luz tangencial, en espiración.' },
+        { t: 'sec', n: 2, titulo: 'Inspección y palpación' },
         {
           t: 'cuadro',
           titulo: 'Inspección y palpación del precordio',
@@ -34,6 +36,7 @@ export const apunte: ApunteUnidad = {
             ['**Frémitos**', 'Vibración palpable de un soplo intenso (≥ 4/6)', 'Valvulopatía orgánica o shunt'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Auscultación' },
         {
           t: 'cuadro',
           titulo: 'Focos de auscultación',
@@ -48,6 +51,7 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'paso', titulo: 'Maniobras que ayudan', items: ['**Pachón** (decúbito lateral izquierdo): para el **foco mitral** (soplos mitrales, R3, R4).', '**Azoulay** (sentado, inclinado hacia adelante, en espiración): para la **base** (soplos aórticos).'] },
         { t: 'maniobras', ids: ['choque-de-punta', 'dressler', 'fremitos', 'percusion-precordial', 'focos-auscultacion'] },
+        { t: 'sec', n: 4, titulo: 'Latidos patológicos y preguntas de final' },
         {
           t: 'cuadro',
           titulo: 'Latidos patológicos (Ortega pp. 149–151) — pregunta de la Dra. Rocha',
@@ -101,8 +105,11 @@ export const apunte: ApunteUnidad = {
         'Si la válvula aórtica está **estrecha**, la onda sale **pequeña y lenta** (parvus et tardus). Si **no cierra**, el ventrículo eyecta mucho volumen y la aorta se vacía hacia atrás: pulso **amplio y rápido** (magnus et celer).',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Onda de presión y expansión que se transmite a las arterias desde el ventrículo izquierdo en cada sístole, percibida al palpar una arteria superficial.' },
+        { t: 'sec', n: 2, titulo: 'Técnica' },
         { t: 'paso', titulo: 'Técnica', text: '**Radial**: con **índice, medio y anular** (nunca el pulgar), muñeca levemente flexionada, comparando ambos lados. Pulsos a explorar: temporal, **carotídeo** (de a uno), humeral, radial, femoral, poplíteo, tibial posterior y pedio.' },
+        { t: 'sec', n: 3, titulo: 'Qué se analiza' },
         {
           t: 'cuadro',
           titulo: 'Qué se analiza: AFRATIFS',
@@ -118,6 +125,7 @@ export const apunte: ApunteUnidad = {
             ['**S**imetría', 'Iguales de ambos lados', 'Asimetría: obstrucción arterial, disección'],
           ],
         },
+        { t: 'sec', n: 4, titulo: 'Pulsos patológicos' },
         {
           t: 'cuadro',
           titulo: 'Pulsos patológicos',
@@ -162,7 +170,9 @@ export const apunte: ApunteUnidad = {
         'Si el corazón derecho no evacua la sangre (insuficiencia derecha, taponamiento), la columna sube: **ingurgitación yugular**.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Técnica' },
         { t: 'paso', titulo: 'Técnica', text: 'Decúbito dorsal con la cabecera a **30–45°**, cabeza levemente rotada al lado opuesto, luz tangencial. Se mira la **yugular interna** (y externa). La altura del menisco por encima del ángulo de Louis estima la presión venosa (normal **8–12 cm H2O**).' },
+        { t: 'sec', n: 2, titulo: 'Ondas' },
         {
           t: 'cuadro',
           titulo: 'Ondas del pulso venoso',
@@ -175,6 +185,7 @@ export const apunte: ApunteUnidad = {
             ['**y** (valle)', 'Apertura de la tricúspide, vaciado auricular', 'Profundo y rápido en la pericarditis constrictiva'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Maniobras y signos' },
         {
           t: 'paso',
           titulo: 'Maniobras y signos',
@@ -186,6 +197,7 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'ojo', text: 'Cómo distinguirlo del pulso **carotídeo**: el venoso **no se palpa**, tiene **dos o tres ondas** por latido, **cambia con la posición y la respiración** y **desaparece al comprimir** la base del cuello.' },
         { t: 'maniobras', ids: ['presion-venosa-lewis', 'pulso-venoso-yugular'] },
+        { t: 'sec', n: 4, titulo: 'Venoso vs arterial y presión venosa' },
         {
           t: 'cuadro',
           titulo: 'Pulso y presión: venosos vs arteriales — pregunta de la Dra. Rocha',
@@ -235,6 +247,7 @@ export const apunte: ApunteUnidad = {
         'Si la válvula queda **muy abierta** al momento de cerrar (estenosis mitral), se cierra «de un portazo»: R1 **intenso**. Si **no cierra bien** (insuficiencia mitral), R1 **débil**.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'R1 y R2' },
         {
           t: 'cuadro',
           titulo: 'R1 y R2',
@@ -247,7 +260,9 @@ export const apunte: ApunteUnidad = {
             ['Pulso', '**Coincide con el pulso carotídeo**', 'Después del pulso'],
           ],
         },
+        { t: 'sec', n: 2, titulo: 'Silencios' },
         { t: 'paso', titulo: 'Silencios', text: '**Pequeño silencio** (entre R1 y R2) = **sístole** · **gran silencio** (entre R2 y el siguiente R1) = **diástole**.' },
+        { t: 'sec', n: 3, titulo: 'Alteraciones' },
         {
           t: 'cuadro',
           titulo: 'Alteraciones',
@@ -257,6 +272,7 @@ export const apunte: ApunteUnidad = {
             ['**R2**', 'A2: **HTA**; P2: **hipertensión pulmonar**', '**Estenosis aórtica** (válvula rígida)'],
           ],
         },
+        { t: 'sec', n: 4, titulo: 'Desdoblamiento del R2' },
         {
           t: 'paso',
           titulo: 'Desdoblamiento del R2',
@@ -297,6 +313,7 @@ export const apunte: ApunteUnidad = {
         '**R4**: al final de la diástole la **aurícula se contrae** contra un ventrículo **rígido** que no se deja llenar: R4 (hipertrofia, HTA, isquemia). Por eso **no hay R4 en la fibrilación auricular**.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'R3 y R4' },
         {
           t: 'cuadro',
           titulo: 'R3 vs R4',
@@ -343,7 +360,9 @@ export const apunte: ApunteUnidad = {
         'El **momento** dice qué válvula falla: en la **sístole** la sangre sale por las sigmoideas (estenosis aórtica) o vuelve por las AV (insuficiencia mitral); en la **diástole** entra por las AV (estenosis mitral) o vuelve por las sigmoideas (insuficiencia aórtica).',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Ruido producido por el **flujo turbulento** de la sangre en el corazón o los grandes vasos, de mayor duración que un ruido cardíaco.' },
+        { t: 'sec', n: 2, titulo: 'Cómo se describe' },
         {
           t: 'cuadro',
           titulo: 'Cómo se describe un soplo',
@@ -358,6 +377,7 @@ export const apunte: ApunteUnidad = {
             ['**Variación**', 'Con la respiración (los derechos aumentan en inspiración: **Rivero-Carvallo**), la posición, maniobras'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Los cuatro soplos clave' },
         {
           t: 'cuadro',
           titulo: 'Los cuatro soplos clave',
@@ -371,6 +391,7 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'ojo', text: '**Soplo inocente o funcional**: **sistólico**, suave (≤ 2/6), sin frémito, sin irradiación ni otros hallazgos; en niños, embarazo, fiebre, anemia. **Todo soplo diastólico es patológico.**' },
         { t: 'maniobras', ids: ['soplos-auscultacion', 'rivero-carvallo', 'fremitos'] },
+        { t: 'sec', n: 4, titulo: 'Maniobras que los modifican' },
         { t: 'paso', titulo: 'Maniobras que modifican los soplos (Ortega)', items: ['**Rivero-Carvallo**: inspiración profunda → más retorno al corazón derecho → **aumentan los soplos derechos** (insuficiencia tricuspídea, estenosis pulmonar); diferencia la IT de la IM y la EP de la EAo.', '**Valsalva**: esfuerzo como para defecar **con la glotis cerrada** → sube la presión intratorácica, **baja el retorno venoso** y el volumen sistólico (la mayoría de los soplos disminuyen); al soltar, vuelve primero el retorno a las **cavidades derechas** y después se normalizan las izquierdas.', '**Ejercicio**: acentúa los soplos (aumenta el flujo).'] },
         { t: 'final', docente: ROCHA, q: 'Semiología del soplo.', a: 'Definición (flujo turbulento por estenosis, regurgitación o hiperflujo) y descripción ordenada: **momento** (sistólico, diastólico, continuo), **foco** de máxima intensidad, **irradiación**, **intensidad** (1/6 a 6/6; ≥ 4/6 con **frémito**), **forma** (romboidal, en meseta, decreciente), **timbre** (rudo, aspirativo, rolido) y **variación** con respiración, posición y maniobras (Rivero-Carvallo, Valsalva). Cerrar con **inocente vs orgánico**: todo diastólico es patológico.' },
         { t: 'final', docente: ORTEGA, q: 'Maniobra de Valsalva.', a: 'Se pide al paciente que haga **fuerza como para defecar con la glotis cerrada**. Aumenta la **presión intratorácica**, **disminuye el retorno venoso** y el volumen sistólico; al soltar, el retorno aumenta primero hacia las **cavidades derechas** y luego se normaliza el llenado izquierdo. Se usa para modificar los soplos y estudiar su origen.' },

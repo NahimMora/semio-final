@@ -21,6 +21,7 @@ export const apunte: ApunteUnidad = {
         'Los **puntos dolorosos** de los senos se exploran comparando ambos lados: es positivo si el dolor es **desproporcionado** a la presión.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Qué se busca en cada parte' },
         {
           t: 'cuadro',
           titulo: 'Qué se busca en cada parte',
@@ -34,6 +35,7 @@ export const apunte: ApunteUnidad = {
             ['**Boca**', 'Labios, **lengua**, dientes, mucosa yugal, encías, **amígdalas**, velo del paladar, orofaringe', 'Conductos de **Stenon** y **Wharton** (cálculos), piso de la boca; percusión dentaria'],
           ],
         },
+        { t: 'sec', n: 2, titulo: 'Maniobras' },
         {
           t: 'cuadro',
           titulo: 'Maniobras de Califano',
@@ -76,7 +78,9 @@ export const apunte: ApunteUnidad = {
         'Lo superficial (conjuntivitis) **no toca la visión ni la pupila**. Lo profundo (iridociclitis, glaucoma) da **dolor, baja de la visión y pupila alterada**: esos son los que no se pueden pasar por alto.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Enrojecimiento del ojo por dilatación vascular o sangrado; uno de los motivos de consulta más frecuentes. Importa diferenciar lo **leve** (conjuntivitis, hemorragia subconjuntival) de lo **grave** (glaucoma agudo, iridociclitis).' },
+        { t: 'sec', n: 6, titulo: 'Diagnóstico diferencial' },
         {
           t: 'cuadro',
           titulo: 'Diagnóstico diferencial',
@@ -118,6 +122,7 @@ export const apunte: ApunteUnidad = {
         'Un ganglio normal es chico, blando, móvil e indoloro. Si está **duro, fijo y grande** el proceso **rompió la cápsula**: pensar en **neoplasia**. Si está **doloroso**, se distendió rápido la cápsula: pensar en **infección**.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Tejido celular subcutáneo' },
         {
           t: 'paso',
           titulo: 'Tejido celular subcutáneo',
@@ -126,6 +131,7 @@ export const apunte: ApunteUnidad = {
             '**Enfisema subcutáneo**: aire en el TCS; a la palpación da **crepitación** (como pisar nieve). Por herida, **neumotórax** o gangrena gaseosa.',
           ],
         },
+        { t: 'sec', n: 2, titulo: 'Grupos ganglionares y técnica' },
         {
           t: 'paso',
           titulo: 'Grupos ganglionares',
@@ -140,6 +146,7 @@ export const apunte: ApunteUnidad = {
             '**Valsalva** ayuda a palpar los supraclaviculares. Los **epitrocleares palpables** suelen ser patológicos.',
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Caracteres semiológicos' },
         {
           t: 'cuadro',
           titulo: 'Caracteres semiológicos',
@@ -154,6 +161,7 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'ojo', text: 'Siempre buscar también **hígado y bazo**: adenopatías + **esplenomegalia** orientan a mononucleosis, linfoma o leucemia. El **ganglio de Virchow** (supraclavicular izquierdo) sugiere un cáncer abdominal.' },
         { t: 'maniobras', ids: ['ganglios-supraclaviculares'] },
+        { t: 'sec', n: 4, titulo: 'Para la Dra. Rocha y los finales' },
         {
           t: 'cuadro',
           titulo: 'Todos los ganglios (Ortega pp. 54–56) — pregunta de la Dra. Rocha',
@@ -223,6 +231,7 @@ export const apunte: ApunteUnidad = {
         'Normalmente **no se ve ni se palpa** con claridad. Si se agranda es un **bocio** (difuso o nodular); su consistencia orienta a la causa.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cuello' },
         {
           t: 'paso',
           titulo: 'Cuello: qué se evalúa',
@@ -232,6 +241,7 @@ export const apunte: ApunteUnidad = {
             '**Auscultación**: **carótidas** (soplos), tiroides, hueco supraesternal.',
           ],
         },
+        { t: 'sec', n: 2, titulo: 'Tiroides: técnica' },
         {
           t: 'cuadro',
           titulo: 'Tiroides: cómo se explora',
@@ -243,6 +253,7 @@ export const apunte: ApunteUnidad = {
             ['**Auscultación**', 'Campana sobre los lóbulos', '**Soplo** y frémito: hiperfunción (**Graves-Basedow**)'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Tiroides: qué describo' },
         {
           t: 'cuadro',
           titulo: 'Consistencia de la tiroides',
@@ -256,6 +267,7 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'ojo', text: 'Lo que **asciende al tragar** es tiroides (o un nódulo del **conducto tirogloso**, en la línea media, a veces en la región submandibular). Un ganglio no se mueve con la deglución.' },
         { t: 'maniobras', ids: ['cuello-carotidas', 'tiroides-palpacion'] },
+        { t: 'sec', n: 4, titulo: 'Facies tiroideas y preguntas de final' },
         {
           t: 'cuadro',
           titulo: 'Facies: hipertiroidismo vs hipotiroidismo (Ortega) — pregunta de la Dra. Rocha',
