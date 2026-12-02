@@ -100,16 +100,16 @@ export const apunte: ApunteUnidad = {
         { t: 'sec', n: 2 },
         { t: 'paso', titulo: 'Causas', text: '**Alcohol** (cirrosis de Laennec) y **hepatitis B y C** (las principales), hígado graso no alcohólico, autoinmunes (cirrosis biliar primaria, hepatitis autoinmune), metabólicas (**hemocromatosis**, **Wilson**, déficit de alfa-1 antitripsina), congestivas (insuficiencia cardíaca, Budd-Chiari), criptogénica.' },
         { t: 'sec', n: 3 },
-        { t: 'paso', titulo: 'Fisiopatología', items: ['La agresión crónica destruye hepatocitos; el hígado se repara con **fibrosis** y **nódulos de regeneración**.', 'Consecuencia 1: **insuficiencia hepatocelular** — no sintetiza (albúmina, factores de coagulación), no depura (bilirrubina, **amonio**, **estrógenos**).', 'Consecuencia 2: la fibrosis aumenta la resistencia al flujo → **hipertensión portal** (várices, esplenomegalia, ascitis).'] },
+        { t: 'paso', titulo: 'Fisiopatología', items: ['La agresión crónica destruye hepatocitos; el hígado se repara con **fibrosis** y **nódulos de regeneración**.', 'Mecanismo celular (clase de Merlín): la agresión **activa las células de Ito** (estrelladas, del **espacio de Disse**), que fabrican **colágeno I y III**: tapa las fenestraciones del sinusoide y traba el intercambio entre plasma y hepatocito; además se vuelven **contráctiles** y achican el sinusoide → isquemia y nódulos.', 'Consecuencia 1: **insuficiencia hepatocelular** — no sintetiza (albúmina, factores de coagulación), no depura (bilirrubina, **amonio**, **estrógenos**).', 'Consecuencia 2: la fibrosis aumenta la resistencia al flujo → **hipertensión portal** (várices, esplenomegalia, ascitis).'] },
         { t: 'sec', n: 4 },
         {
           t: 'cuadro',
           titulo: 'Clínica',
           head: ['', 'Hallazgos'],
           filas: [
-            ['**Compensada**', 'Asintomática o inespecífica: astenia, anorexia'],
+            ['**Compensada**', 'Asintomática por años o inespecífica: astenia, anorexia. Examen (Merlín): **hepatomegalia** de borde **filoso**, **arañas vasculares**, **eritema palmar**'],
             ['**Estigmas** (examen)', '**Arañas vasculares**, **eritema palmar**, **ginecomastia**, atrofia testicular, vello ginecoide, **hipertrofia parotídea**, **Dupuytren**, uñas blancas, hígado **firme de borde filoso**'],
-            ['**Descompensada**', '**Ascitis**, **várices** (hemorragia), **encefalopatía** (asterixis, confusión), **ictericia**, PBE, síndrome hepatorrenal'],
+            ['**Descompensada**', '**Ascitis**, **várices** (hemorragia), **encefalopatía** (asterixis, confusión), **ictericia**, PBE, síndrome hepatorrenal. Hígado **chico (atrófico)**, **nodular**, indoloro, de borde filoso; **hábito de Chvostek**'],
           ],
         },
         {
@@ -155,7 +155,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Instituto Merlín, «Cirrosis» y clase grabada «Patologías hepáticas» 2 · Apunte de Ortega, pp. 393–396 · Clase de Ortega, cirrosis 2 (07:04) · Argente-Álvarez, cap. 42-13.',
+      fuentes: 'Instituto Merlín, «Cirrosis» y clases grabadas «Patologías hepáticas» 1 y 2 · Apunte de Ortega, pp. 393–396 · Clase de Ortega, cirrosis 2 (07:04) · Argente-Álvarez, cap. 42-13.',
     },
     {
       tema: 'htp',
@@ -167,6 +167,7 @@ export const apunte: ApunteUnidad = {
       ],
       bloques: [
         { t: 'sec', n: 1 },
+        { t: 'ojo', text: 'Merlín da **> 10 mmHg**; Ortega y **Argente** (cap. 44-2) dan **> 12 mmHg**. Respondé 12.' },
         { t: 'def', text: 'Aumento sostenido de la presión portal **> 12 mmHg** (normal **8–10**). La causa más frecuente es la **cirrosis**.' },
         { t: 'sec', n: 2, titulo: 'Causas: clasificación por el sitio del obstáculo' },
         {
@@ -179,6 +180,8 @@ export const apunte: ApunteUnidad = {
             ['**Poshepática**', '**Budd-Chiari** (venas suprahepáticas), insuficiencia cardíaca derecha, pericarditis constrictiva'],
           ],
         },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Por qué aparecen las colaterales', items: ['El sistema porta **no tiene válvulas**: la presión se transmite hacia atrás y busca salida por las **anastomosis portosistémicas**.', 'Sitios: **venas rectales** (hemorroides), **unión esofagogástrica** (**várices**), **retroperitoneo** y **ligamento falciforme** (vena umbilical recanalizada → **cabeza de medusa** periumbilical, que drena hacia **ambas cavas**: por arriba del ombligo hacia arriba, por debajo hacia abajo).'] },
         { t: 'sec', n: 4 },
         {
           t: 'cuadro',
@@ -206,7 +209,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Instituto Merlín, «Hipertensión portal» · Apunte de Ortega, pp. 397–398 · Clase de Ortega, HTP 2 · Argente-Álvarez, cap. 42-13.',
+      fuentes: 'Instituto Merlín, «Hipertensión portal» y clase grabada «Patologías hepáticas» 1 · Apunte de Ortega, pp. 397–398 · Clase de Ortega, HTP 2 · Argente-Álvarez, cap. 42-13.',
     },
     {
       tema: 'ascitis',
@@ -218,7 +221,14 @@ export const apunte: ApunteUnidad = {
       ],
       bloques: [
         { t: 'sec', n: 1 },
+        { t: 'ojo', text: 'Para el umbral, Merlín dice **> 200 mL** y Ortega **> 100 mL**; Argente no da cifra («acumulación patológica»). Si te lo piden, decí que el normal es escaso y citá a tu docente.' },
         { t: 'def', text: 'Acumulación patológica de líquido en la cavidad peritoneal (**> 100 ml**). El **80 %** se debe a **hipertensión portal** (cirrosis); el resto, a enfermedades del peritoneo (cáncer, tuberculosis), insuficiencia cardíaca, síndrome nefrótico, pancreatitis.' },
+        { t: 'sec', n: 2 },
+        { t: 'cuadro', titulo: 'Causas según el mecanismo (clase de Merlín)', head: ['Mecanismo', 'Causas'], filas: [['**↑ Presión hidrostática** capilar', '**Hipertensión portal** (cirrosis), **insuficiencia cardíaca** congestiva, **Budd-Chiari**'], ['**↓ Presión oncótica**', 'Cirrosis, **síndrome nefrótico**, hipoproteinemia'], ['**↑ Permeabilidad** capilar', 'Peritonitis **tuberculosa**, **carcinomatosis**, **pancreatitis**'], ['**Bloqueo linfático**', 'Tumores, parásitos']] },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Fisiopatología en el cirrótico (Argente)', items: ['La fibrosis sube la presión de los **sinusoides**: el líquido sale al intersticio hepático y la **linfa** pasa de ~1 a **20 litros por día**, más de lo que se puede drenar → se vuelca al peritoneo.', '**Vasodilatación esplácnica** (óxido nítrico, prostaglandinas): cae la presión arterial efectiva → barorreceptores → **renina-angiotensina-aldosterona**, ADH y simpático → **retención de sodio y agua** que perpetúa la ascitis.', 'La **hipoalbuminemia** (presión oncótica baja) suma.'] },
+        { t: 'sec', n: 4 },
+        { t: 'paso', titulo: 'Clínica', text: '**Aumento del perímetro abdominal** y **de peso**; con mucho volumen, disnea y saciedad precoz. Fiebre o dolor abdominal: sospechar **PBE**.' },
         { t: 'sec', n: 5 },
         {
           t: 'cuadro',
@@ -231,6 +241,7 @@ export const apunte: ApunteUnidad = {
             ['**Témpano**', 'Depresión brusca: la víscera rebota como hielo en un vaso'],
           ],
         },
+        { t: 'procedimiento', titulo: 'Matidez desplazable y onda ascítica (Argente, Merlín)', pasos: ['**Matidez desplazable**: percutir en decúbito dorsal (matidez en flancos, timpanismo arriba); pasar al **decúbito lateral** y percutir **de arriba hacia abajo** (en «rayos de sol» según Merlín) marcando el límite de la matidez; repetir en el decúbito **opuesto**.', '**Onda ascítica**: una mano apoyada en un flanco; un **ayudante** (o el propio pulgar) presiona la **línea media infraumbilical** para frenar la onda de la pared; la otra mano **percute el flanco opuesto** con la punta de los dedos.'], interpreta: ['La matidez **se desplaza a la zona declive**: el líquido está **libre** en la cavidad.', 'Se percibe la **onda líquida** en la mano apoyada: ascitis de volumen importante.', 'Si alternan zonas mates y sonoras, ascitis **tabicada** (percusión «en damero» de la peritonitis tuberculosa).'] },
         { t: 'sec', n: 6, titulo: 'Complicación principal: peritonitis bacteriana espontánea' },
         { t: 'clave', titulo: 'PBE (Merlín, Ortega)', items: ['**Infección del líquido ascítico** por **translocación bacteriana** desde el intestino, **sin foco quirúrgico**: peritonitis **primaria**, **monobacteriana**. Es la complicación más importante del cirrótico con ascitis.', 'Clínica: puede ser **asintomática**, o con **fiebre**, escalofríos, **dolor abdominal** y ruidos hidroaéreos disminuidos; a veces solo empeora la encefalopatía.', 'Diagnóstico por **paracentesis**: **PMN ≥ 250/mm³** — Merlín: «se la preguntaron a varios y no la supieron responder».'] },
         { t: 'final', docente: ORT_, q: 'Ascitis.', a: 'Definición (líquido libre en el peritoneo **> 100 mL**) → causas (**80 % hipertensión portal por cirrosis**) → mecanismo (presión sinusoidal ↑ + vasodilatación esplácnica → retención renal de Na y agua) → examen: abdomen distendido, **flancos abombados**, ombligo evertido; **matidez de concavidad superior** que **se desplaza** con el decúbito; **onda ascítica** y **signo del témpano** → paracentesis y estudio del líquido (GASA).' },
@@ -247,7 +258,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Apunte de Ortega, pp. 358–359 y 398–399 · Instituto Merlín, «Hipertensión portal».',
+      fuentes: 'Apunte de Ortega, pp. 358–359 y 398–399 · Instituto Merlín, «Hipertensión portal» y clase grabada «Patologías hepáticas» 1 · Argente-Álvarez, cap. 41 y 44-2.',
     },
     {
       tema: 'liquido-ascitico',
@@ -285,7 +296,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Apunte de Ortega, pp. 399–400 · Clase de Ortega, HTP 2 (18:49) · Instituto Merlín, «Hipertensión portal» y clase grabada «Patologías hepáticas» 2.',
+      fuentes: 'Apunte de Ortega, pp. 399–400 · Clase de Ortega, HTP 2 (18:49) · Instituto Merlín, «Hipertensión portal» y clases grabadas «Patologías hepáticas» 1 y 2 · Argente-Álvarez, cap. 41 (percusión) y 44-2.',
     },
   ],
   noOlvidar: [
