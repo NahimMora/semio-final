@@ -19,7 +19,9 @@ export const apunte: ApunteUnidad = {
         'Entonces: si sobra **indirecta** (hemólisis) no hay coluria. Si sube la **directa** (hígado enfermo u obstrucción), aparece **coluria**; y si la bilis no llega al intestino, la materia fecal queda **blanca** (acolia).',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Coloración **amarilla** de piel, mucosas y **escleróticas** cuando la bilirrubina supera **2 mg/dl** (normal: total ≈ 1, directa ≈ 0,4, indirecta ≈ 0,9). Se busca en **escleróticas**, paladar blando y frenillo lingual. **Seudoictericia**: carotenos (no tiñe escleróticas).' },
+        { t: 'sec', n: 2 },
         {
           t: 'cuadro',
           titulo: 'Clasificación',
@@ -33,8 +35,18 @@ export const apunte: ApunteUnidad = {
             ['Tono (Merlín)', '**Flavínica** (amarillo pálido)', '**Rubínica** (amarillo rojizo)', '**Verdínica** · melánica si es crónica'],
           ],
         },
+        { t: 'paso', titulo: 'Causas según la anamnesis (Ortega, Merlín)', items: ['**Edad y sexo**: mujer > 40 años con las **4 F** (*female, forty, fat, fertile*: mujer, cuarentona, obesa, multípara) → **litiasis biliar**; embarazo del **tercer trimestre** → colestasis del embarazo o hígado graso agudo.', '**Hábitos sexuales** y drogas endovenosas → hepatitis **B y C**; **alcohol** → hepatitis alcohólica y cirrosis.', '**Fármacos** hepatotóxicos: isoniacida, rifampicina, TMP-SMX, tetraciclinas, antirretrovirales.', 'Exposición laboral a tóxicos, viajes, **contacto** con otros ictéricos (hepatitis A).'] },
+        { t: 'sec', n: 3 },
+        { t: 'procedimiento', titulo: 'Metabolismo de la bilirrubina y dónde falla', pasos: ['**Hemólisis** → hemoglobina → **bilirrubina indirecta** (no conjugada, liposoluble, unida a la albúmina, **no se filtra**).', 'El hepatocito la **capta** (falla en el Gilbert), la **conjuga** con ácido glucurónico (falla en el Crigler-Najjar) y la **excreta** a la bilis como **directa** (falla en el Dubin-Johnson y el Rotor).', 'La directa llega al intestino → **estercobilina** (color de las heces) y urobilinógeno.', '**Prehepática**: sobra indirecta. **Hepática**: falla el hepatocito (sube la **total**, con directa). **Poshepática**: la bilis no sale → la **directa** refluye a la sangre, pasa a la orina (**coluria**) y no llega al intestino (**acolia**).'] },
+        { t: 'ojo', text: '**Kernícterus** (Ortega): en el neonato la bilirrubina **indirecta** atraviesa la barrera hematoencefálica inmadura y se deposita en los **núcleos de la base** → daño cerebral irreversible. Ej.: embarazada tratada con **sulfamidas** en el tercer trimestre.' },
+        { t: 'sec', n: 4 },
+        { t: 'cuadro', titulo: 'Interrogatorio dirigido (Ortega)', head: ['Dato', 'Qué orienta'], filas: [['**Comienzo brusco**', 'Hepatitis viral, drogas, **colelitiasis**'], ['**Comienzo lento, insidioso**', '**Cirrosis**, **cáncer de cabeza de páncreas**, ampuloma'], ['**Fiebre y escalofríos**', 'Hepatitis viral o alcohólica, **colelitiasis/colangitis**, tóxicos, absceso hepático'], ['**Dolor** agudo, cólico, en hipocondrio derecho y epigastrio, irradiado al dorso y hombro derecho, tras comidas grasas', '**Colelitiasis** (la más frecuente); en **hemicinturón**: pancreatitis'], ['**Prurito** (universal, palmas y plantas)', '**Colestasis** (poshepática)'], ['**Pérdida de peso**', '**Cáncer de cabeza de páncreas** (caquexia)'], ['**Orina**', 'Hemolítica: **parda con espuma blanca** · hepatocelular u obstructiva: **caoba (coluria)**'], ['**Heces**', '**Hipercólicas** (prehepática) · **normocólicas** (hepática) · **hipo/acólicas**, color masilla (poshepática)']] },
+        { t: 'paso', titulo: 'Estado general', text: 'En la **obstructiva** el paciente está **«más ictérico que enfermo»**; en la **hepatocelular**, ictericia leve a moderada con **mayor compromiso del estado general** (Ortega).' },
         { t: 'clave', titulo: 'Ley de Courvoisier-Terrier', items: ['**Ictericia progresiva + pérdida de peso + vesícula palpable no dolorosa** → obstrucción **neoplásica** (cabeza de páncreas), no litiásica.'] },
-        { t: 'paso', titulo: 'Anamnesis y examen', text: 'Edad y sexo, comienzo (brusco: hepatitis, colecistitis; insidioso: cirrosis, cáncer), alcohol, fármacos, hábitos sexuales, fiebre, dolor, **prurito**, **color de orina y heces**. Examen: escleróticas, lesiones de rascado, **estigmas de cirrosis**, hígado, bazo, vesícula, ganglio de Virchow.' },
+        { t: 'sec', n: 5 },
+        { t: 'cuadro', titulo: 'Examen físico (Ortega, Merlín)', head: ['Paso', 'Qué busco'], filas: [['**Inspección** con **luz natural**', 'Primero en **escleróticas**, conjuntivas, **paladar blando** y **frenillo lingual**; lesiones de **rascado** (colestasis); **xantelasmas** en párpados y **xantomas** en tronco y tendón de Aquiles (colestasis crónica, cirrosis biliar primaria); adenopatías generalizadas (hepatitis viral); **ganglio de Virchow** (metástasis); **hábito de Chvostek** (cirrosis): vello pubiano ginecoide en el varón, **ginecomastia**, **ascitis**, **circulación colateral**'], ['**Hígado**', '**Hepatitis viral aguda**: grande, **blando, doloroso** · **cirrosis**: **firme**, **borde filoso**, micronodular · **metástasis**: grande, **pétreo**, **macronodular**, doloroso'], ['**Bazo**', '**Esplenomegalia**: causa **hepatocelular** (hipertensión portal) o **hemolítica**'], ['**Vesícula**', 'Normalmente **no se palpa**; palpable e indolora en un ictérico = **signo de Bard y Pick**']] },
+        { t: 'clave', titulo: 'Síndromes que se arman al examen (Ortega)', items: ['**Síndrome hemolítico**: bilirrubina **indirecta** + ictericia **flavínica** + **anemia** + **esplenomegalia**.', '**Síndrome de hipertensión portal**: bilirrubina directa + **cirrosis** + **ascitis** + **esplenomegalia** + **várices esofágicas**.', '**Síndrome coledociano**: ictericia obstructiva + **coluria** + **hipocolia/acolia** (ver abajo).'] },
+        { t: 'sec', n: 6, titulo: 'Formas particulares: hereditarias y síndrome coledociano' },
         {
           t: 'cuadro',
           titulo: 'Hiperbilirrubinemias hereditarias (Ortega) — preguntas del Dr. Ortega',
@@ -47,6 +59,15 @@ export const apunte: ApunteUnidad = {
           ],
         },
         { t: 'ojo', text: 'En la lista de preguntas figura «Rotor: insuficiencia hepática/cirrosis», pero en el apunte de Ortega el **Rotor** está junto al Dubin-Johnson como **alteración de la excreción** (bilirrubina directa). Usá la versión del apunte.' },
+        { t: 'def', text: '**Síndrome coledociano**: conjunto de signos y síntomas por **obstrucción de la vía biliar extrahepática**. Tríada: **ictericia, coluria y acolia**, con **prurito**; puede haber dolor en hipocondrio derecho y fiebre. Laboratorio: **bilirrubina directa** y **fosfatasa alcalina** elevadas (Argente).' },
+        { t: 'cuadro', titulo: 'Causas del síndrome coledociano', head: ['Benignas', 'Malignas'], filas: [['**Litiasis** (coledocolitiasis)', '**Cáncer de cabeza de páncreas**'], ['Estenosis de la vía biliar', '**Ampuloma** (ampolla de Vater)'], ['Tumores benignos, quistes de colédoco', 'Colangiocarcinoma (vía biliar)'], ['Colangitis, pancreatitis', 'Cáncer de vesícula']] },
+        { t: 'paso', titulo: 'Coledocolitiasis', items: ['Pasaje de **cálculos al colédoco** con obstrucción; en el **15 %** de los pacientes con colelitiasis (Argente).', '**Secundaria** (la más común): cálculos de **colesterol** que **migran desde la vesícula** por el cístico. **Primaria**: se forman en la propia vía biliar (pigmentarios).', 'Se presenta como **colangitis** (aguda, con dolor) o como **ictericia obstructiva** indolora de curso más lento.'] },
+        { t: 'clave', titulo: 'Colangitis', items: ['Infección de la vía biliar que **requiere una obstrucción previa** (con ↑ de la presión intraductal): **emergencia**. Gérmenes: *E. coli*, *Klebsiella*, enterococo, *Clostridium* (Merlín).', '**Tríada de Charcot**: **dolor en hipocondrio derecho, ictericia y fiebre** (con escalofríos).', '**Péntada de Reynolds** (Merlín): Charcot + **hipotensión** (shock) + **alteración de la conciencia**.'] },
+        { t: 'ojo', text: 'Por la ley de Courvoisier: en el ictérico, **vesícula palpable indolora** sugiere **tumor**; la obstrucción por **cálculos no distiende** la vesícula porque su pared está fibrosada por la inflamación crónica (Ortega, Argente).' },
+        { t: 'sec', n: 7 },
+        { t: 'cuadro', titulo: 'Laboratorio (Ortega)', head: ['Grupo', 'Qué pido y qué indica'], filas: [['**Hemograma**', 'Hto ↓: hemólisis, cirrosis · **leucocitosis con neutrofilia**: hepatitis alcohólica, coledocolitiasis (colangitis) · **leucopenia con linfocitosis**: hepatitis viral · eosinofilia: fármacos'], ['**Hemólisis**', '**LDH** ↑, bilirrubina **indirecta** ↑, **reticulocitos** ↑, **haptoglobina** ↓'], ['**Necrosis hepatocelular**', '**GPT (ALT)**, más específica, y **GOT (AST)**: **GPT > GOT** → hepatitis viral; **GOT > GPT** → hepatitis **alcohólica**'], ['**Colestasis**', '**Fosfatasa alcalina**, **GGT**, 5-nucleotidasa, bilirrubina **directa** y **colesterol** ↑'], ['**Función hepática**', '**Albúmina** ↓ (normal 3,4–5,5 g/dl) con hipergammaglobulinemia; **tiempo de Quick** prolongado; factores **V** y K-dependientes (**II, VII, IX, X**)'], ['**Etiología**', 'Marcadores virales: IgM anti-VHA, **HBsAg**, anti-VHC, Epstein-Barr, CMV']] },
+        { t: 'procedimiento', titulo: 'Prueba de Koller (ictérico con Quick prolongado)', pasos: ['Se da **vitamina K 10 mg/día IM durante 3 días**.', 'Se repite el tiempo de protrombina.'], interpreta: ['**Corrige** → faltaba vitamina K por falta de absorción: **colestasis** (la bilis no llega al intestino).', '**No corrige** → el hígado no sintetiza los factores: **lesión hepatocelular** (insuficiencia hepática).'] },
+        { t: 'paso', titulo: 'Imágenes', text: '**Ecografía** primero (accesible, barata, alto rédito: dilatación de la vía biliar, cálculos); TAC y **colangiorresonancia**; **CPRE** (diagnóstica y terapéutica); colangiografía transparietohepática; **biopsia hepática**.' },
         { t: 'final', docente: ORT_, q: 'Ictericia: síndromes de Gilbert, Crigler-Najjar, Dubin-Johnson y Rotor. Ley de Courvoisier-Terrier. Signo de Bard y Pick.', a: 'Encuadrar en la clasificación de Ortega: **predominio indirecta** — prehepática (hemólisis) y hepática por **captación** (**Gilbert**, la más común) o **conjugación** (**Crigler-Najjar**); **predominio directa** — hepática por **excreción** (**Dubin-Johnson**, **Rotor**), colestasis intrahepática, y poshepática (obstructiva). **Courvoisier-Terrier**: «toda ictericia progresiva de varios meses con **vesícula palpable no dolorosa** y gran pérdida de peso es **cáncer de cabeza de páncreas** hasta que se demuestre lo contrario»; la litiasis no distiende la vesícula porque su pared está fibrosada. **Bard y Pick**: **vesícula palpable no dolorosa** en un paciente **ictérico** por **obstrucción mecánica** de la vía biliar (Ortega).' },
       ],
       oral: '«La ictericia es la coloración amarilla de piel, mucosas y escleróticas cuando la bilirrubina supera 2 miligramos por decilitro. La bilirrubina indirecta viaja unida a la albúmina y no se filtra; el hígado la conjuga en directa, que es hidrosoluble y pasa a la orina. Se clasifica en prehepática, por hemólisis, con bilirrubina indirecta, sin coluria y con heces hipercólicas; hepática o hepatocelular, por hepatitis, cirrosis o fármacos, con coluria; y poshepática u obstructiva, por litiasis o cáncer de páncreas, con bilirrubina directa, coluria, acolia y prurito. La ley de Courvoisier-Terrier dice que una ictericia progresiva con vesícula palpable e indolora sugiere un cáncer de cabeza de páncreas. En la anamnesis busco edad, comienzo, alcohol, fármacos, prurito y el color de la orina y las heces.»',
@@ -63,7 +84,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Instituto Merlín, «Ictericia» · Argente-Álvarez, cap. 13.',
+      fuentes: 'Instituto Merlín, «Ictericia» (PDF y clase grabada) · apunte de Ortega, «Ictericia» pp. 10–14 · Argente-Álvarez, cap. 13 y 42-11 (síndromes vesiculares).',
     },
     {
       tema: 'cirrosis',
@@ -74,8 +95,13 @@ export const apunte: ApunteUnidad = {
         'De ahí salen dos problemas: el hígado **funciona menos** (insuficiencia: ictericia, poca albúmina, poca coagulación, encefalopatía) y la sangre **no pasa bien** a través de él (**hipertensión portal**).',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Proceso **crónico y progresivo** de **fibrosis** del parénquima con **nódulos de regeneración** que distorsionan la arquitectura, con alteración de la circulación portal e **insuficiencia** del hepatocito.' },
+        { t: 'sec', n: 2 },
         { t: 'paso', titulo: 'Causas', text: '**Alcohol** (cirrosis de Laennec) y **hepatitis B y C** (las principales), hígado graso no alcohólico, autoinmunes (cirrosis biliar primaria, hepatitis autoinmune), metabólicas (**hemocromatosis**, **Wilson**, déficit de alfa-1 antitripsina), congestivas (insuficiencia cardíaca, Budd-Chiari), criptogénica.' },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Fisiopatología', items: ['La agresión crónica destruye hepatocitos; el hígado se repara con **fibrosis** y **nódulos de regeneración**.', 'Consecuencia 1: **insuficiencia hepatocelular** — no sintetiza (albúmina, factores de coagulación), no depura (bilirrubina, **amonio**, **estrógenos**).', 'Consecuencia 2: la fibrosis aumenta la resistencia al flujo → **hipertensión portal** (várices, esplenomegalia, ascitis).'] },
+        { t: 'sec', n: 4 },
         {
           t: 'cuadro',
           titulo: 'Clínica',
@@ -86,6 +112,21 @@ export const apunte: ApunteUnidad = {
             ['**Descompensada**', '**Ascitis**, **várices** (hemorragia), **encefalopatía** (asterixis, confusión), **ictericia**, PBE, síndrome hepatorrenal'],
           ],
         },
+        {
+          t: 'cuadro',
+          titulo: 'Insuficiencia hepática (clase de Merlín)',
+          head: ['', 'Qué es'],
+          filas: [
+            ['**Definición**', 'Incapacidad del hígado de cumplir sus funciones **metabólicas y de síntesis**; se habla de insuficiencia cuando aparece **encefalopatía**'],
+            ['**Aguda**', 'Virus (hepatitis A, B, E; CMV, adenovirus), **fármacos** (**paracetamol**, rifampicina), neoplasias'],
+            ['**Crónica**', '**Cirrosis**, hepatitis autoinmune, hepatitis B y C crónicas, hepatocarcinoma, drogas y alcohol'],
+            ['**Lesión hepática**', '**Ictericia**, **hígado chico** (en la crónica no hay hepatomegalia sino atrofia), transaminasas ↑, **albúmina ↓**, **factores de coagulación ↓**'],
+            ['**Multiorgánicas**', '**Encefalopatía**, hipertensión endocraneana (aguda), infecciones, coagulopatía'],
+            ['**Metabólicas**', '**Fetor hepático**, **hipoglucemia**, hipopotasemia, hiponatremia, hipofosfatemia, **alcalosis respiratoria**'],
+          ],
+        },
+        { t: 'paso', titulo: 'Encefalopatía hepática', text: 'Síndrome **neuropsiquiátrico** **reversible** del paciente con insuficiencia hepática y circulación **portosistémica**: el **amonio** y otras sustancias nitrogenadas que el hígado no depura (o que lo esquivan por los atajos) alteran la función de los **astrocitos**. Se ve **asterixis** (flapping), confusión, somnolencia hasta el coma.' },
+        { t: 'sec', n: 6 },
         {
           t: 'cuadro',
           titulo: 'Child-Pugh (BATEA)',
@@ -114,7 +155,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Instituto Merlín, «Cirrosis» · Apunte de Ortega, pp. 393–396 · Clase de Ortega, cirrosis 2 (07:04) · Argente-Álvarez, cap. 42-13.',
+      fuentes: 'Instituto Merlín, «Cirrosis» y clase grabada «Patologías hepáticas» 2 · Apunte de Ortega, pp. 393–396 · Clase de Ortega, cirrosis 2 (07:04) · Argente-Álvarez, cap. 42-13.',
     },
     {
       tema: 'htp',
@@ -125,7 +166,9 @@ export const apunte: ApunteUnidad = {
         'Los atajos están donde el sistema porta toca al sistema cava: **esófago** (várices esofágicas), **ombligo** (cabeza de medusa) y **recto**.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Aumento sostenido de la presión portal **> 12 mmHg** (normal **8–10**). La causa más frecuente es la **cirrosis**.' },
+        { t: 'sec', n: 2, titulo: 'Causas: clasificación por el sitio del obstáculo' },
         {
           t: 'cuadro',
           titulo: 'Clasificación por el sitio del obstáculo',
@@ -136,6 +179,7 @@ export const apunte: ApunteUnidad = {
             ['**Poshepática**', '**Budd-Chiari** (venas suprahepáticas), insuficiencia cardíaca derecha, pericarditis constrictiva'],
           ],
         },
+        { t: 'sec', n: 4 },
         {
           t: 'cuadro',
           titulo: 'Manifestaciones',
@@ -173,7 +217,9 @@ export const apunte: ApunteUnidad = {
         'El líquido **pesa y se va a lo más bajo**: por eso hay matidez en los flancos que **se desplaza** al cambiar de lado.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Acumulación patológica de líquido en la cavidad peritoneal (**> 100 ml**). El **80 %** se debe a **hipertensión portal** (cirrosis); el resto, a enfermedades del peritoneo (cáncer, tuberculosis), insuficiencia cardíaca, síndrome nefrótico, pancreatitis.' },
+        { t: 'sec', n: 5 },
         {
           t: 'cuadro',
           titulo: 'Examen',
@@ -185,6 +231,8 @@ export const apunte: ApunteUnidad = {
             ['**Témpano**', 'Depresión brusca: la víscera rebota como hielo en un vaso'],
           ],
         },
+        { t: 'sec', n: 6, titulo: 'Complicación principal: peritonitis bacteriana espontánea' },
+        { t: 'clave', titulo: 'PBE (Merlín, Ortega)', items: ['**Infección del líquido ascítico** por **translocación bacteriana** desde el intestino, **sin foco quirúrgico**: peritonitis **primaria**, **monobacteriana**. Es la complicación más importante del cirrótico con ascitis.', 'Clínica: puede ser **asintomática**, o con **fiebre**, escalofríos, **dolor abdominal** y ruidos hidroaéreos disminuidos; a veces solo empeora la encefalopatía.', 'Diagnóstico por **paracentesis**: **PMN ≥ 250/mm³** — Merlín: «se la preguntaron a varios y no la supieron responder».'] },
         { t: 'final', docente: ORT_, q: 'Ascitis.', a: 'Definición (líquido libre en el peritoneo **> 100 mL**) → causas (**80 % hipertensión portal por cirrosis**) → mecanismo (presión sinusoidal ↑ + vasodilatación esplácnica → retención renal de Na y agua) → examen: abdomen distendido, **flancos abombados**, ombligo evertido; **matidez de concavidad superior** que **se desplaza** con el decúbito; **onda ascítica** y **signo del témpano** → paracentesis y estudio del líquido (GASA).' },
       ],
       oral: '«La ascitis es la acumulación patológica de líquido en la cavidad peritoneal, más de 100 mililitros. El 80 % se debe a hipertensión portal por cirrosis: la presión sinusoidal hace que el líquido escape y la vasodilatación esplácnica hace que el riñón retenga sodio y agua. Al examen el abdomen está distendido, con flancos abombados u ombligo evertido; a la percusión hay matidez de concavidad superior que se desplaza al cambiar de decúbito; y la confirmo con la onda ascítica y el signo del témpano. Busco además estigmas de cirrosis y edemas.»',
@@ -210,6 +258,7 @@ export const apunte: ApunteUnidad = {
       ],
       bloques: [
         { t: 'paso', titulo: 'Paracentesis', text: 'Punción en la **FII** (punto de **Monro**: mitad de la línea umbilicoespinal izquierda). Se pide **aspecto**, **recuento celular**, **albúmina** (con la sérica del mismo día), proteínas, cultivo y citológico.' },
+        { t: 'procedimiento', titulo: 'Técnica de la paracentesis (clase de Merlín)', pasos: ['Paciente en decúbito dorsal; se elige la **fosa ilíaca izquierda**, entre el ombligo y la espina ilíaca anterosuperior («McBurney invertido» en la clase; punto de Monro).', '**Antisepsia** (iodopovidona) y **anestesia local** con lidocaína.', 'Punción con aguja y catéter; se **aspira con jeringa** para confirmar que se está en la cavidad (se puede guiar con ecografía).', 'La **primera jeringa** va al laboratorio (físico-químico, GASA, citológico, cultivo).', 'Si es **evacuadora**, se conecta una tubuladura a un recipiente. Merlín advierte no sacar grandes volúmenes de golpe (2–3 L en su clase) por el riesgo de **hipovolemia**.'], interpreta: ['Es **diagnóstica** y **terapéutica**: cuando la ascitis es a tensión y los diuréticos no alcanzan.'] },
         {
           t: 'cuadro',
           head: ['Dato', 'Interpretación'],
@@ -236,7 +285,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Apunte de Ortega, pp. 399–400 · Clase de Ortega, HTP 2 (18:49) · Instituto Merlín, «Hipertensión portal».',
+      fuentes: 'Apunte de Ortega, pp. 399–400 · Clase de Ortega, HTP 2 (18:49) · Instituto Merlín, «Hipertensión portal» y clase grabada «Patologías hepáticas» 2.',
     },
   ],
   noOlvidar: [

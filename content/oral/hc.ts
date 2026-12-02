@@ -20,6 +20,7 @@ export const apunte: ApunteUnidad = {
         'Cada parte tiene una **función**: el motivo de consulta orienta al aparato, la enfermedad actual cuenta la historia, los antecedentes dan el terreno y las consideraciones diagnósticas piensan.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Definición y características' },
         {
           t: 'def',
           text: 'Narración **ordenada y detallada** de los acontecimientos **psicofísicos y sociales, pasados y presentes**, de una persona, que surge de la **anamnesis**, el **examen físico** y la **elaboración intelectual del médico**, y permite emitir un **diagnóstico de salud o enfermedad**.',
@@ -29,6 +30,7 @@ export const apunte: ApunteUnidad = {
           titulo: 'Características',
           text: 'Es un documento **médico, científico, legal, económico y humano**. Debe ser objetiva, completa, ordenada, legible y coherente. **Pertenece al paciente**; el médico y la institución son sus guardianes.',
         },
+        { t: 'sec', n: 2, titulo: 'Estructura' },
         { t: 'ilustracion', id: 'hc-estructura' },
         {
           t: 'cuadro',
@@ -44,6 +46,7 @@ export const apunte: ApunteUnidad = {
           ],
           marca: 0,
         },
+        { t: 'sec', n: 3, titulo: 'Anamnesis' },
         {
           t: 'paso',
           titulo: 'Anamnesis',
@@ -60,6 +63,17 @@ export const apunte: ApunteUnidad = {
           ],
         },
         {
+          t: 'clave',
+          titulo: 'Cómo la hago (clase de Merlín)',
+          items: [
+            'Ambiente **tranquilo**, sin interrupciones; una buena HC lleva **15–20 minutos**. El médico **conduce** con preguntas para ordenar la cronología: qué apareció primero y qué molesta más.',
+            'Con el paciente, **lenguaje común** («¿el dolor empezó hoy o hace mucho?»); en la **redacción**, **vocabulario técnico**.',
+            'Los **datos positivos** pesan más que los negativos.',
+            'Edad y sexo orientan: una mujer **en edad fértil** con dolor abdominal obliga a descartar **embarazo**; un varón de 18 años, torsión testicular o apendicitis.',
+            'En el motivo de consulta pueden ir las **palabras del paciente** («chuchos» → fiebre constatada), nunca la descripción completa.',
+          ],
+        },
+        {
           t: 'cuadro',
           titulo: 'Anamnesis remota',
           head: ['', 'Qué va'],
@@ -72,10 +86,38 @@ export const apunte: ApunteUnidad = {
           ],
         },
         {
+          t: 'cuadro',
+          titulo: 'Para qué sirve cada antecedente (ejemplos de Merlín)',
+          head: ['Antecedente', 'Ejemplo'],
+          filas: [
+            ['Enfermedades de la infancia', '**Parotiditis** en la infancia → esterilidad en el adulto'],
+            ['Lugar de residencia y vivienda', 'Norte argentino, **casa de adobe** → **Chagas** (pedir serología)'],
+            ['Exposición a tóxicos', 'Zona rural con fumigaciones → intoxicación por **organofosforados**'],
+            ['Ocupación', 'Minero → enfermedad respiratoria por polvo; personal de salud → infección intrahospitalaria, pinchazo'],
+            ['Núcleo familiar', 'Violencia, abandono, conflictos: una crisis de **pánico** puede simular un infarto'],
+            ['Servicio militar, actividad física', 'Lesiones de **pies, rodillas y hombros** por sobreesfuerzo'],
+            ['Alérgicos', 'Se escriben **resaltados en la carátula** (p. ej., alergia a la amoxicilina)'],
+          ],
+        },
+        {
+          t: 'cuadro',
+          titulo: 'Hábitos: términos que preguntan (Merlín)',
+          head: ['Hábito', 'Términos'],
+          filas: [
+            ['**Apetito**', '**Hiporexia** (disminuido) · **anorexia** (pérdida del apetito) · polifagia; su pérdida con adelgazamiento obliga a buscar enfermedad orgánica (p. ej., cáncer gástrico o esofágico)'],
+            ['**Diuresis**', '≈ 1,5 L/día · **poliuria** · **oliguria** · **anuria** · **polaquiuria** (más micciones) · **nicturia** (de noche) · **disuria** (dolor o ardor al orinar: síntoma clave de la **infección urinaria**) · **hematuria** · **incontinencia**'],
+            ['**Sueño**', '≈ 8 h · **hipersomnia** (embarazo del primer trimestre, hipotiroidismo) · **insomnio de conciliación** (le cuesta dormirse: preocupaciones) o **de terminación** (se despierta temprano y no vuelve a dormirse) · somnolencia'],
+            ['**Sexuales**', 'Prácticas, métodos de protección, antecedentes de ETS'],
+          ],
+        },
+        { t: 'ojo', text: 'Identidad de género (Merlín): se **respeta** cómo se percibe el paciente y se consigna lo que dice el **documento**, aclarando la situación (p. ej., mujer trans), porque las enfermedades y el tratamiento dependen de los órganos que tiene.' },
+        {
           t: 'paso',
           titulo: 'Anamnesis sistémica',
           text: 'Interrogatorio **por aparatos y sistemas** para no omitir síntomas que el paciente no relacionó: respiratorio, cardiovascular, digestivo, nefrourológico, endocrino, hematológico, nervioso, ginecológico.',
         },
+        { t: 'sec', n: 4, titulo: 'Examen físico' },
+        { t: 'def', text: 'Acto que realiza el médico **valiéndose de sus sentidos e instrumentos** para reconocer la normalidad o las alteraciones físicas producidas por la enfermedad. Cuatro pilares: **inspección, palpación, percusión y auscultación**.' },
         {
           t: 'cuadro',
           titulo: 'Examen físico: los cuatro métodos',
@@ -85,6 +127,16 @@ export const apunte: ApunteUnidad = {
             ['**Palpación**', 'Con las manos templadas, primero **superficial** y después **profunda**.', 'Sensibilidad (dolor), **temperatura**, **forma, tamaño, consistencia y situación** (su fin principal), movimientos: vibraciones y latidos.'],
             ['**Percusión**', '**Dígito-digital**: el dedo percutor golpea en martillo sobre el **dedo plexímetro** apoyado de plano.', '**Sonoridad** (pulmón) · **matidez** (sólido o líquido) · **timpanismo** (aire en víscera hueca) · submatidez · hipersonoridad.'],
             ['**Auscultación**', 'Con el estetoscopio (mediata) en ambiente silencioso.', '**Campana**: bajas frecuencias (ruidos cardíacos, algunos soplos). **Membrana**: altas frecuencias.'],
+          ],
+        },
+        {
+          t: 'paso',
+          titulo: 'Detalles que pide Merlín',
+          items: [
+            '**Inspección general** (estado general, piel, nutrición, marcha, distribución pilosa) y **segmentaria** (cabeza a pies: asimetrías, deformaciones, **latidos patológicos**, lesiones), con la región **descubierta** y pidiendo permiso.',
+            '**Palpación** **monomanual o bimanual**, **superficial** («mano de escultor») o **profunda** (puntos dolorosos). Detecta **hiperestesia** cutánea (dolor al roce) e **hiperalgesia** profunda. La temperatura palpada **siempre se confirma con el termómetro**.',
+            '**Percusión**: dedo percutor **en garra** sobre el plexímetro, golpes firmes, no bruscos.',
+            '**Estetoscopio** (pregunta de examen): **receptor** con **campana** (bajas frecuencias) y **membrana o diafragma** (altas), **tubos** semirrígidos, **arco** y **olivas** herméticas en el conducto auditivo. Entibiar la membrana antes de apoyarla.',
           ],
         },
         {
@@ -105,12 +157,13 @@ export const apunte: ApunteUnidad = {
             '**Catarsis** normal: de 1–2 por día a 2 por semana.',
           ],
         },
+        { t: 'sec', n: 5, titulo: 'Elaboración diagnóstica, evolución y epicrisis' },
         {
           t: 'paso',
           titulo: 'Elaboración: lo que piensa el médico',
           items: [
             '**Resumen semiológico**: datos positivos; es una HC abreviada y la base de lo que sigue.',
-            '**Consideraciones diagnósticas**: la **parte más importante**. Agrupo en **síndromes**, planteo **diferenciales** y llego a un **presuntivo** (anatómico, funcional o etiológico) que orienta estudios y tratamiento hasta el definitivo.',
+            '**Consideraciones diagnósticas**: la **parte más importante**. Merlín insiste: van **síndromes** (síndrome febril, de abdomen agudo, de fosa ilíaca derecha, coledociano), no diagnósticos cerrados; «no se casen con un diagnóstico». Agrupo en **síndromes**, planteo **diferenciales** y llego a un **presuntivo** (anatómico, funcional o etiológico) que orienta estudios y tratamiento hasta el definitivo.',
             '**Evolución diaria** y **epicrisis** al alta o al fallecimiento.',
           ],
         },
@@ -118,6 +171,7 @@ export const apunte: ApunteUnidad = {
           t: 'ojo',
           text: 'Errores típicos: poner un **diagnóstico** en el motivo de consulta («neumonía») o «derivado por el Dr. X»; mezclar los **antecedentes de la enfermedad actual** (estudios y tratamientos de este problema) con los **antecedentes personales**; olvidarse del **resumen semiológico** y de la **epicrisis** al recitar la estructura.',
         },
+        { t: 'sec', n: 6, titulo: 'Preguntas reales de final' },
         { t: 'final', docente: ROCHA, q: '¿De qué habla el primer capítulo del Argente?', a: 'De la **relación médico-paciente** (Álvarez y Argente): es el **eje central** del desempeño profesional y debería llamarse **relación médico-persona**. Contrapone dos paradigmas: el **sociológico-humanista**, centrado en **cuidar la salud** y la **calidad de vida** (salud como «construcción cultural y estado progresivo de resolución de las **inequidades sociales**»), y el **biomédico-cientificista**, centrado en **atender la enfermedad**, con asimetría y «fetichismo tecnocrático». **Cuidar** es ir hacia las personas; **atender**, esperar que vengan. Cita a **Ramón Carrillo** («frente a las enfermedades de la pobreza… los gérmenes son una pobre causa de enfermedad») y concluye que **la persona del médico es el principal recurso terapéutico** y el menos costoso: «la palabra del médico puede curar como el mejor fármaco».' },
         { t: 'final', docente: ROCHA, q: 'Características de la historia clínica (médico, económico, etc.).', a: 'Según Argente (cap. 6) es un documento: **médico** (describe hallazgos, síndromes, medidas diagnósticas y terapéuticas; de su lectura surge el razonamiento), **científico** (sus observaciones sirven al conocimiento de la enfermedad), **legal** (todo lo consignado es testimonio y justificación de lo actuado), **económico** (las medidas tienen un costo que pagan la institución, la obra social o el paciente) y **humano** (refleja la relación médico-paciente; «comienza con un apretón de manos»). Además: **objetiva, completa, ordenada, legible**; pertenece al paciente.' },
         { t: 'final', docente: ROCHA, q: 'Motivo de consulta, enfermedad actual y antecedentes de la enfermedad actual.', a: '**Motivo de consulta**: el **síntoma o signo principal** con su **tiempo de evolución**, en pocas palabras; orienta al aparato afectado; nunca un diagnóstico (Merlín). **Enfermedad actual**: el relato **cronológico** desde el primer síntoma, primero **libre** y después **dirigido** (cuándo y cómo empezó, cómo evolucionó, a qué lo atribuye, repercusión general). **Antecedentes de la enfermedad actual (AEA)**: lo ya hecho **por este problema**: consultas previas, estudios, diagnósticos y tratamientos recibidos (traer la documentación para no repetir estudios); Argente agrega que los antecedentes personales **claramente relacionados** se consignan al comienzo de este apartado.' },
@@ -150,7 +204,7 @@ export const apunte: ApunteUnidad = {
           { q: 'Antecedentes fisiológicos: qué y por qué.', a: 'Nacimiento, lactancia, dentición, lenguaje, marcha; en la mujer, gineco-obstétricos.' },
         ],
       },
-      fuentes: 'Instituto Merlín, «Historia clínica» y «Generalidades» · Argente-Álvarez, Semiología Médica, cap. 6 (pp. 47–55) y cap. 7 (pp. 57–59) · Baré-Califano, Semiotecnia, cap. 1.',
+      fuentes: 'Instituto Merlín, «Historia clínica» (PDF y las tres clases grabadas) y «Generalidades» · Argente-Álvarez, Semiología Médica, cap. 6 (pp. 47–55) y cap. 7 (pp. 57–59) · Baré-Califano, Semiotecnia, cap. 1.',
     },
   ],
   noOlvidar: [
