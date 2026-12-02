@@ -19,8 +19,10 @@ export const apunte: ApunteUnidad = {
         'La **percusión** distingue **aire** (timpanismo: intestino) de **órganos macizos, líquido o tumores** (matidez). La **palpación** es el paso que más información da.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Antes de empezar: posición, regiones y orden' },
         { t: 'paso', titulo: 'Posición y topografía', text: 'Decúbito dorsal, cabeza en una almohada, brazos al costado; examinador a la **derecha**, luz tangencial. **Nueve regiones** (dos líneas horizontales: subcostal y biilíaca; dos verticales) o **cuatro cuadrantes** por el ombligo.' },
         { t: 'paso', titulo: 'Orden', ordenada: true, items: ['**Inspección** (estática y dinámica)', '**Auscultación**', '**Percusión**', '**Palpación** (superficial y profunda)'] },
+        { t: 'sec', n: 2, titulo: 'Inspección' },
         {
           t: 'cuadro',
           titulo: 'Inspección',
@@ -33,6 +35,7 @@ export const apunte: ApunteUnidad = {
             ['**Dinámica**', '«Inflar» y «hundir» el abdomen, levantar la cabeza: **hernias**, eventraciones, **diastasis de los rectos**'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Auscultación' },
         {
           t: 'cuadro',
           titulo: 'Auscultación (membrana, más de 5 minutos)',
@@ -45,7 +48,9 @@ export const apunte: ApunteUnidad = {
             ['Murmullo venoso umbilical', '**Hipertensión portal**'],
           ],
         },
+        { t: 'sec', n: 4, titulo: 'Percusión' },
         { t: 'paso', titulo: 'Percusión', text: 'Golpe único, sin rebote, en forma radiada desde el xifoides. **Timpanismo** = gas; **matidez** = órgano macizo, líquido o tumor. **Espacio de Traube** (hipocondrio izquierdo): normalmente timpánico; **mate** en esplenomegalia o derrame pleural izquierdo. Ascitis: matidez **cóncava** hacia arriba y **desplazable**; globo vesical, quiste o embarazo: **convexa**.' },
+        { t: 'sec', n: 5, titulo: 'Palpación' },
         {
           t: 'paso',
           titulo: 'Palpación',
@@ -83,6 +88,7 @@ export const apunte: ApunteUnidad = {
         'Una **hernia** sale por un orificio **que ya existía** (inguinal, crural, umbilical); una **eventración**, por uno **que se formó** (una cicatriz).',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Puntos dolorosos' },
         {
           t: 'cuadro',
           titulo: 'Puntos dolorosos más preguntados',
@@ -98,6 +104,7 @@ export const apunte: ApunteUnidad = {
             ['**Costovertebral** (Guyon)', 'Ángulo de la 12.ª costilla con la columna', 'Riñón'],
           ],
         },
+        { t: 'sec', n: 2, titulo: 'Hernias y eventraciones' },
         {
           t: 'cuadro',
           titulo: 'Hernias y eventraciones',
@@ -133,6 +140,7 @@ export const apunte: ApunteUnidad = {
         'El intestino delgado **no se palpa**. Del grueso se palpan normalmente el **ciego** y el **sigmoides**, porque están fijos y cerca de la pared, en las fosas ilíacas.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Palpación del colon' },
         {
           t: 'cuadro',
           head: ['Segmento', 'Cómo', 'Normal'],
@@ -143,6 +151,7 @@ export const apunte: ApunteUnidad = {
             ['Intestino delgado', '—', '**No se palpa**'],
           ],
         },
+        { t: 'sec', n: 2, titulo: 'Completan el examen' },
         { t: 'paso', titulo: 'Completan el examen', items: ['**Auscultación** de los ruidos hidroaéreos.', '**Tacto rectal**: esfínter, ampolla, próstata, masas, **dolor** (fondo de saco de Douglas en la peritonitis) y el **color de la materia fecal** (melena, sangre).'] },
         { t: 'maniobras', ids: ['visceras-huecas-glenard', 'tacto-rectal'] },
       ],
@@ -168,7 +177,9 @@ export const apunte: ApunteUnidad = {
         'Su **tamaño** se mide combinando dos datos: el **límite superior** (por percusión) y el **borde inferior** (por palpación).',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Percusión' },
         { t: 'paso', titulo: 'Percusión: hepatometría', text: 'En la **línea hemiclavicular**, de arriba abajo: el límite superior está en el **5.º espacio**. Entre el límite superior y el borde inferior hay normalmente **9 a 12 cm**. La matidez desaparece con aire libre (**signo de Jobert**: perforación).' },
+        { t: 'sec', n: 2, titulo: 'Palpación' },
         {
           t: 'cuadro',
           titulo: 'Palpación',
@@ -181,7 +192,9 @@ export const apunte: ApunteUnidad = {
             ['**Enganche de Mathieu**', 'Mirando hacia los pies, «engancha» el borde'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Qué describo e interpretación' },
         { t: 'paso', titulo: 'Qué describo', text: 'Borde normal: **no más de 1 cm** bajo el reborde, **romo, liso, blando, indoloro**. Describo **cuánto sobrepasa** el reborde, **borde** (romo o cortante), **superficie** (lisa o nodular), **consistencia** y **dolor**. Vesícula: **Murphy**.' },
+        { t: 'ojo', text: 'Palpable **no es** sinónimo de hepatomegalia (Argente): en cerca del **50 %** de las personas el hígado se palpa en inspiración profunda **hasta 3 cm** bajo el reborde, y un hígado **descendido** (enfisema, derrame, hígado que bascula) se palpa más abajo pero con **altura normal** por percusión (≤ 12 cm). Lo que define el tamaño es la **hepatometría**, no el borde solo. La matidez hepática **sube** con el hemidiafragma elevado y **desaparece** con aire interpuesto (**Jobert**: perforación de víscera hueca).' },
         { t: 'maniobras', ids: ['hepatometria', 'higado-monomanual-cuchara', 'higado-bimanual'] },
         { t: 'final', docente: VEGA, q: 'Maniobras del hígado: ¿cuál se hace para el hígado doloroso?', a: 'Percusión (**hepatometría** 9–12 cm en la LHC) y palpación: **monomanual** simple, **mano en cuchara**, **bimanuales** de **Chauffard** (peloteo), **Gilbert** (hígados blandos), **enganche de Mathieu** y **Güemes** (Ortega). *Ninguna de las fuentes (Ortega, Argente, Merlín) indica una maniobra específica para el hígado doloroso*: Argente pide describir en todos los casos si el borde es **doloroso**; Ortega describe la **hepatalgia de esfuerzo** (IC) y, si duele la región vesicular, la **maniobra de Murphy** (colecistitis). Si te lo pregunta, nombrá las maniobras, aclarar que la sensibilidad se evalúa con palpación **suave** y que el dolor a la palpación orienta a hígado de **estasis** (IC derecha), **hepatitis** o absceso.' },
       ],
@@ -199,7 +212,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Apunte de Ortega, pp. 365–366 · Instituto Merlín, «Práctico: hígado y vesícula biliar» · Argente-Álvarez, cap. 41.',
+      fuentes: 'Apunte de Ortega, pp. 365–366 · Instituto Merlín, «Práctico: hígado y vesícula biliar» · Argente-Álvarez, cap. 41 (interpretación de la palpación hepática).',
     },
     {
       tema: 'ef-bazo',
@@ -209,7 +222,9 @@ export const apunte: ApunteUnidad = {
         'El bazo normal **no se palpa**: está profundo, bajo las últimas costillas izquierdas. Cuando crece, lo hace **hacia abajo y hacia adelante**, hacia la fosa ilíaca **derecha**: por eso la palpación **empieza abajo** y sube hacia él.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Percusión' },
         { t: 'paso', titulo: 'Percusión', items: ['**Espacio de Traube** mate.', '**Punto de Castell**: último espacio intercostal en la línea axilar anterior; normalmente sonoro, **mate = esplenomegalia**.', 'En Schuster, matidez normal entre la **9.ª y 11.ª costilla**, línea axilar media.'] },
+        { t: 'sec', n: 2, titulo: 'Palpación' },
         {
           t: 'cuadro',
           titulo: 'Palpación',
@@ -220,7 +235,9 @@ export const apunte: ApunteUnidad = {
             ['**Schuster** (decúbito lateral derecho a 45°)', '**Naegeli**: mano en cuchara bajo el reborde · **Merlo**: sentado detrás del paciente, con Galambos'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Interpretación' },
         { t: 'ojo', text: 'Se palpa normalmente solo en la **ptosis**, el **posparto** o la **esplenomegalia**. Si se palpa, describo cuánto sobrepasa el reborde, la **escotadura**, consistencia y dolor.' },
+        { t: 'paso', titulo: 'Esplenomegalia (Argente, cap. 62-3)', items: ['**No todo bazo palpable es esplenomegalia**: más del 15 % de los bazos palpables son de tamaño normal en las imágenes. Para palparse tiene que crecer **2 a 3 veces**.', '**Masiva**: se palpa a **más de 8 cm** bajo el reborde (llega o pasa la línea biilíaca; ~10 veces su tamaño): **leucemia mieloide crónica**, otros síndromes **mieloproliferativos** y linfoproliferativos, enfermedad de Gaucher, talasemia mayor, **paludismo**.', '**Blanda y dolorosa**: proceso agudo inflamatorio o infeccioso (endocarditis) · **dura e indolora**: crónica (**cirrosis** con hipertensión portal).', 'Lo que la simula: **riñón** izquierdo grande, tumor del ángulo esplénico del colon, **lóbulo izquierdo** del hígado, tumores retroperitoneales. El bazo se reconoce por su **escotadura** y porque **desciende con la inspiración**.', 'Imagen de elección: **ecografía** (eje mayor normal **hasta 13 cm**).'] },
         { t: 'maniobras', ids: ['bazo-decubito-dorsal', 'bazo-schuster'] },
       ],
       oral: '«El bazo está profundo en el hipocondrio izquierdo y normalmente no se palpa. Lo exploro primero por percusión: el espacio de Traube mate y la matidez en el punto de Castell, el último espacio intercostal en la línea axilar anterior, indican esplenomegalia. Lo palpo en decúbito dorsal con la maniobra bimanual a la derecha del paciente, empezando desde la fosa ilíaca derecha porque crece hacia abajo y adelante, y con la mano en cuchara; y en posición de Schuster, decúbito lateral derecho a 45 grados, con las maniobras de Naegeli y de Merlo. Se palpa solo en la esplenomegalia, la ptosis o el posparto.»',
@@ -236,7 +253,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Apunte de Ortega, pp. 366–367 · Instituto Merlín, «Bazo» · Argente-Álvarez, cap. 41.',
+      fuentes: 'Apunte de Ortega, pp. 366–367 · Instituto Merlín, «Bazo» · Argente-Álvarez, cap. 41 y cap. 62-3 (cuadros 62-3-1 y 62-3-2).',
     },
   ],
   noOlvidar: [
