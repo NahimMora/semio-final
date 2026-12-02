@@ -1,5 +1,8 @@
 import type { ApunteUnidad } from './tipos';
 
+const VEGA = 'Dr. De la Vega';
+const ORTEGA = 'Dr. Ortega';
+
 /*
  * Cardiovascular: motivos de consulta — apunte para el oral.
  * Base: apunte de Ortega («Motivos de consulta del aparato cardiovascular» pp. 129–141) y Merlín
@@ -10,6 +13,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'angor',
+      grupo: 'Dolor torácico',
       titulo: 'Ángor (angina de pecho)',
       porque: [
         'Hay **isquemia** cuando el miocardio **necesita más oxígeno del que le llega**. Casi siempre por una placa de **aterosclerosis** que estrecha la coronaria: en reposo alcanza, en el **esfuerzo** no.',
@@ -53,6 +57,22 @@ export const apunte: ApunteUnidad = {
             ['**Pleural**', '**Puntada de costado**, aumenta con la respiración y la tos'],
           ],
         },
+        {
+          t: 'cuadro',
+          titulo: 'Angina vs infarto (IAM) — pregunta del Dr. De la Vega',
+          head: ['', 'Angina de pecho', 'Infarto agudo de miocardio'],
+          filas: [
+            ['Qué pasa', '**Isquemia transitoria** y reversible', '**Necrosis** por oclusión coronaria prolongada (trombo sobre placa)'],
+            ['Duración', '**3–10 min** (estable)', '**> 30 min** (Gallavardin)'],
+            ['Desencadenante', '**Esfuerzo**, emoción, frío (estable)', 'A menudo en **reposo**'],
+            ['Intensidad / acompañantes', 'Moderada', 'Intensa, **sudoración**, náuseas, vómitos, **sensación de muerte inminente**'],
+            ['Reposo y nitroglicerina', '**Ceden**', '**No ceden**'],
+            ['ECG', 'Puede ser normal en reposo; **infradesnivel del ST** en la **ergometría** (Argente)', '**Supradesnivel del ST** (oclusión total) y **onda Q** de necrosis (transmural), o sin supradesnivel (subendocárdico) — Ortega'],
+            ['Marcadores', 'Normales', '**Troponina** y enzimas cardíacas elevadas (Argente, Merlín)'],
+          ],
+        },
+        { t: 'final', docente: VEGA, q: 'Diferencia entre angina de pecho e IAM.', a: 'Ambos son cardiopatía isquémica por desequilibrio entre aporte y demanda de O2, casi siempre por **aterosclerosis**. La **angina** es **isquemia transitoria** sin necrosis: dolor retroesternal opresivo de **3–10 min**, con el esfuerzo, que **cede con reposo y nitroglicerina**. El **infarto** es **necrosis** por oclusión prolongada: dolor más intenso, **> 30 min**, a menudo en reposo, con sudoración, vómitos y sensación de muerte, que **no cede** con nitritos; se confirma con el **ECG** (supradesnivel del ST, onda Q) y la **troponina**. La **angina inestable** (de reciente comienzo, progresiva o de reposo) es el puente entre ambas (síndrome coronario agudo).' },
+        { t: 'final', docente: ORTEGA, q: 'Ángor: angina de pecho.', a: 'Definición (dolor por **isquemia miocárdica transitoria**), mecanismo (demanda > aporte), características del dolor (**retroesternal, opresivo, Levine, irradiación** a brazo izquierdo, cuello y mandíbula, **3–10 min**, **esfuerzo**, cede con **reposo y nitroglicerina**), tipos (**estable, inestable, Prinzmetal**) y diferencial (pericarditis, disección, pleural).' },
       ],
       oral: '«El ángor o angina de pecho es el dolor torácico por isquemia miocárdica transitoria, cuando la demanda de oxígeno supera al aporte, en general por una placa de aterosclerosis. Es retroesternal, opresivo, el paciente apoya el puño en el pecho —el signo de Levine—, se irradia al brazo izquierdo, cuello y mandíbula, dura de 3 a 10 minutos, lo desencadenan el esfuerzo, las emociones, el frío o las comidas copiosas y cede con el reposo y la nitroglicerina; no cambia con la posición ni con la respiración. Se acompaña de sudoración, disnea o náuseas. La angina estable aparece siempre con el mismo esfuerzo; la inestable es de reciente comienzo, progresiva o de reposo; y si el dolor dura más de 30 minutos y no cede con nitritos hay que pensar en un infarto. Se diferencia del dolor pericárdico, que mejora inclinándose hacia adelante, y de la disección aórtica, desgarrante y migratoria.»',
       repreguntas: [
@@ -61,10 +81,25 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué diferencia la angina inestable de la estable?', a: 'La inestable es de reciente comienzo, progresiva o aparece en reposo; la estable no cambia en los últimos tres meses.' },
         { q: '¿Por qué el infarto inferior da náuseas y vómitos?', a: 'Porque la isquemia de la cara diafragmática estimula el vago.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Dolor anginoso que dura > 30 min:', opciones: ['Angina estable', 'Período de alarma de Gallavardin: pensar en infarto', 'Pericarditis', 'Dolor funcional'], ok: 1, por: 'La estable dura 3–10 min.' },
+          { q: 'Angina inestable:', opciones: ['Igual esfuerzo hace meses', 'De reciente comienzo, progresiva o de reposo', 'Solo con frío', 'Por espasmo nocturno exclusivo'], ok: 1, por: 'Prinzmetal: espasmo, en reposo o de noche.' },
+          { q: 'Dolor que mejora inclinándose hacia adelante:', opciones: ['Angina', 'Pericarditis', 'Disección aórtica', 'IAM'], ok: 1, por: 'Y empeora con la inspiración.' },
+          { q: 'Signo de Levine:', opciones: ['Puño cerrado sobre el pecho', 'Dolor a la palpación', 'Dolor que migra', 'Dolor que cede con antiácidos'], ok: 0, por: 'Típico del dolor anginoso.' },
+        ],
+        desarrollo: [
+          { q: 'Describí el dolor anginoso típico.', a: 'Localización, irradiación, carácter, duración, desencadenantes, atenuantes, acompañantes.' },
+          { q: 'Diferenciá angina e IAM.', a: 'Isquemia vs necrosis; duración; nitroglicerina; ECG; troponina.' },
+          { q: 'Clasificá la cardiopatía isquémica.', a: 'Crónica (estable, silente) y SCA con o sin supradesnivel del ST.' },
+          { q: 'Diferencial del dolor torácico.', a: 'Pericarditis, disección, pleural, esofágico.' },
+        ],
+      },
       fuentes: 'Apunte de Ortega, pp. 132–136 · Instituto Merlín, «Dolor cardíaco» y «Cardiopatía isquémica» · Argente-Álvarez, cap. 27-2 y 32-1.',
     },
     {
       tema: 'mc-cardio',
+      grupo: 'Otros motivos de consulta',
       titulo: 'Disnea cardíaca, asma cardíaca, palpitaciones, edema y cianosis',
       porque: [
         'La **disnea cardíaca** es por **congestión pulmonar**: si el ventrículo izquierdo falla, la sangre se acumula en el pulmón y sube la presión capilar. Primero aparece con **esfuerzos cada vez menores**, después al **acostarse** y de noche.',
@@ -104,6 +139,7 @@ export const apunte: ApunteUnidad = {
     },
     {
       tema: 'sincope',
+      grupo: 'Otros motivos de consulta',
       titulo: 'Síncope',
       porque: [
         'El cerebro necesita un **flujo constante**: si la presión cae unos segundos (cae el gasto o cae la resistencia periférica), hay **hipoperfusión cerebral global** y se pierde la conciencia y el tono postural.',

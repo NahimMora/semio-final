@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * dig-12: clase visual de las hemorragias digestivas.
@@ -624,7 +623,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos,
   simulacroDesarrollos: ['dig12-d01', 'dig12-d02', 'dig12-d03', 'dig12-d04', 'dig12-d05'],
   anclas: {

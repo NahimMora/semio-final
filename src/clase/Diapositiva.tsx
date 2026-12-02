@@ -4,6 +4,7 @@ import { createContext, Fragment, useContext, type ComponentType, type CSSProper
 import type { BloqueDiapo, Diapositiva as D, Etapa, NodoArbol } from './tipos';
 import { Ico } from './iconos';
 import { FIGURAS } from './figuras';
+import { Interactivo } from './interactivos';
 
 /** Resuelve rutas de media/… según quien dibuja (Vite o Remotion). */
 export const AssetCtx = createContext<(p: string) => string>((p) => p);
@@ -227,6 +228,11 @@ function Bloque({ b, ap, max, resolver }: { b: BloqueDiapo; ap: (n: number) => n
         <Revela v={ver()} className="sl-prof">
           <Txt text={b.text} />
         </Revela>
+      );    case 'interactivo':
+      return (
+        <Revela v={ver()} style={{ pointerEvents: ver() < 1 ? 'none' : undefined }}>
+          <Interactivo id={b.id} />
+        </Revela>
       );
   }
 }
@@ -247,7 +253,7 @@ export function Diapositiva({ d, reloj, video = false, seccion }: PropsDiapo) {
   const Fig = d.fig ? (FIGURAS[d.fig.f] as ComponentType<Record<string, unknown>>) : null;
   const bloques = d.bloques.filter((b) => !(video && b.soloWeb));
   return (
-    <section className={`sl ${Fig ? `sl--fig sl--${d.anchoFig ?? 'media'}` : 'sl--solo'} ${d.amplio ? 'sl--amplio' : ''} ${video ? 'sl--video' : ''}`} aria-label={d.titulo}>
+    <section className={`sl ${Fig ? `sl--fig sl--${d.anchoFig ?? 'media'}` : 'sl--solo'} ${d.amplio ? 'sl--amplio' : ''} ${video ? 'sl--video' : ''} ${bloques.some((b) => b.t === 'interactivo') ? 'sl--int' : ''}`} aria-label={d.titulo}>
       <header className="sl__cab">
         {seccion && <span className="sl__kicker">{seccion}</span>}
         <h3>{d.titulo}</h3>
@@ -275,7 +281,7 @@ export function Diapositiva({ d, reloj, video = false, seccion }: PropsDiapo) {
       </div>
       {d.examen && (
         <aside className="sl__examen">
-          <span className="sl__examen-tag">❗ {d.examen.origen === 'ortega' ? 'PREGUNTA DE EXAMEN — Dr. Ortega' : 'PREGUNTERO DE EXAMEN'}</span>
+          <span className="sl__examen-tag">❗ {d.examen.origen === 'ortega' ? 'PREGUNTA DE EXAMEN — Dr. Ortega' : d.examen.origen === 'final' ? `PREGUNTA DE FINAL — ${d.examen.docente ?? ''}` : 'PREGUNTERO DE EXAMEN'}</span>
           <span className="sl__examen-txt">
             <Txt text={d.examen.texto} />
             {d.examen.cita && <q>{d.examen.cita}</q>}

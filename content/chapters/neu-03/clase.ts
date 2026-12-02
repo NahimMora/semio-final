@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * neu-03: clase visual de los pares craneales I (generalidades, I, II, III, IV y VI).
@@ -552,7 +551,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos,
   simulacroDesarrollos: ['neu03-d01', 'neu03-d02', 'neu03-d03', 'neu03-d04'],
   anclas: {

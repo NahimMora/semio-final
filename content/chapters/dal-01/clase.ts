@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * dal-01 · «Para entenderlo»: digestivo alto y hemorragia digestiva.
@@ -117,7 +116,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'da', label: 'Digestivo alto', tone: 'sky', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

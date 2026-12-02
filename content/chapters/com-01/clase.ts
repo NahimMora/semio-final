@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * com-01 · «Para entenderlo»: síndrome anémico e índices hematimétricos.
@@ -92,7 +91,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'a', label: 'Síndrome anémico', tone: 'rose', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

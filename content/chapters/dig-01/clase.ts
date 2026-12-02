@@ -1,7 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
-import repasoPrevio from './video.json';
 
 /*
  * dig-01: clase visual. Jerarquía de fuentes:
@@ -1451,8 +1449,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
-  repaso: { ...repasoPrevio, duration: '6:18' },
+  video: undefined,
   casos,
   simulacroDesarrollos: ['dig01-d01', 'dig01-d03', 'dig01-d05'],
   anclas: {

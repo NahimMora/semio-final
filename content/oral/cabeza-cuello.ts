@@ -1,5 +1,9 @@
 import type { ApunteUnidad } from './tipos';
 
+const ROCHA = 'Dra. Rocha';
+const VEGA = 'Dr. De la Vega';
+const ORTEGA = 'Dr. Ortega';
+
 /*
  * Cabeza y cuello — apunte para el oral.
  * Base: Califano cap. 2 «Semiotecnia de cabeza y cuello», Merlín «Historia clínica» p. 8, apunte de Ortega «Tiroides» pp. 323–325;
@@ -10,6 +14,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'ef-cabeza',
+      grupo: 'Cabeza',
       titulo: 'Exploración física del cráneo, ojos, oído, nariz y boca',
       porque: [
         'Se examina con los **cuatro métodos** como cualquier región: se mira, se palpa, se percute y se ausculta. La clave es saber **qué buscar** en cada estructura.',
@@ -51,10 +56,20 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cómo explorás un seno maxilar?', a: 'Presionando debajo de la órbita, al costado de la nariz, comparando con el otro lado: positivo si el dolor es desproporcionado.' },
         { q: '¿Qué es la anisocoria?', a: 'Pupilas de distinto tamaño.' },
       ],
+      practica: {
+        choice: [
+          { q: 'En la exploración de la cabeza se empieza por:', opciones: ['Auscultación', 'Inspección', 'Percusión', 'Palpación profunda'], ok: 1, por: 'Inspección y palpación son los métodos principales.' },
+        ],
+        desarrollo: [
+          { q: 'Qué evaluás en cráneo, ojos, oído, nariz y boca.', a: 'Ver el cuadro «Qué se busca en cada parte».' },
+          { q: 'Maniobras de Califano de la cabeza.', a: 'Ver el cuadro de maniobras.' },
+        ],
+      },
       fuentes: 'Baré-Califano, cap. 2 · Argente-Álvarez, cap. 25.',
     },
     {
       tema: 'ojo-rojo',
+      grupo: 'Cabeza',
       titulo: 'Síndrome de ojo rojo',
       porque: [
         'El rojo es la **dilatación de los vasos** del ojo. Donde está la inyección dice qué tan profundo es el problema: **periférica** (conjuntival) = superficial; **alrededor del iris** (periquerática o ciliar) = profundo.',
@@ -77,15 +92,26 @@ export const apunte: ApunteUnidad = {
           marca: 3,
         },
         { t: 'ojo', text: 'Las dos **graves** son el **glaucoma agudo** (dolor intenso, midriasis, ojo duro, vómitos) y la **iridociclitis** (dolor, miosis): requieren derivación urgente al oftalmólogo.' },
+        { t: 'final', docente: ORTEGA, q: 'Síndrome del ojo rojo.', a: 'Definición (enrojecimiento por dilatación vascular o sangrado) → diferenciar lo **leve** (**conjuntivitis**: inyección periférica, sin dolor ni baja de visión, con secreción; **hemorragia subconjuntival**) de lo **grave** (**iridociclitis** y **glaucoma agudo**: inyección **periquerática**, **dolor**, **baja de la visión** y **pupila alterada** — miosis en la iridociclitis, midriasis, ojo duro, náuseas y vómitos en el glaucoma). Ver el cuadro del diagnóstico diferencial.' },
       ],
       oral: '«El síndrome de ojo rojo es el enrojecimiento del ojo por dilatación vascular o sangrado. Lo importante es diferenciar lo leve de lo grave. La conjuntivitis da inyección periférica, con secreción y ardor, sin dolor, con visión y pupila normales. La hemorragia subconjuntival es una mancha roja bien delimitada, asintomática. En cambio, la iridociclitis da dolor moderado, inyección alrededor del iris, baja de la visión y miosis; y el glaucoma agudo da dolor intenso, visión mala, midriasis, ojo duro a la palpación y náuseas y vómitos. Inyección periférica indica un proceso superficial; alrededor del iris, uno profundo.»',
       repreguntas: [
         { q: '¿Qué te hace pensar que un ojo rojo es grave?', a: 'Dolor intenso, baja de la visión, pupila alterada (miosis o midriasis) e inyección alrededor del iris.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Signo de alarma en un ojo rojo:', opciones: ['Secreción', 'Baja de la visión y dolor', 'Picazón', 'Inyección periférica'], ok: 1, por: 'Orientan a iridociclitis o glaucoma agudo.' },
+          { q: 'Inyección periquerática:', opciones: ['Conjuntivitis', 'Proceso profundo (iridociclitis, glaucoma)', 'Hemorragia subconjuntival', 'Normal'], ok: 1, por: 'La periférica es superficial.' },
+        ],
+        desarrollo: [
+          { q: 'Diagnóstico diferencial del ojo rojo.', a: 'Conjuntivitis, iridociclitis, glaucoma agudo, hemorragia subconjuntival (cuadro).' },
+        ],
+      },
       fuentes: 'Argente-Álvarez, cap. 25 (cuadro 25-2).',
     },
     {
       tema: 'ef-tcs-ganglios',
+      grupo: 'Ganglios y tejido celular subcutáneo',
       titulo: 'Exploración del tejido celular subcutáneo y los ganglios linfáticos',
       porque: [
         'El **TCS** es la grasa debajo de la piel: aísla, es reserva de energía y deja que la piel se deslice. Se altera su **cantidad** (obesidad, caquexia), se **llena de líquido** (edema), de **aire** (enfisema) o aparecen **nódulos**.',
@@ -128,6 +154,43 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'ojo', text: 'Siempre buscar también **hígado y bazo**: adenopatías + **esplenomegalia** orientan a mononucleosis, linfoma o leucemia. El **ganglio de Virchow** (supraclavicular izquierdo) sugiere un cáncer abdominal.' },
         { t: 'maniobras', ids: ['ganglios-supraclaviculares'] },
+        {
+          t: 'cuadro',
+          titulo: 'Todos los ganglios (Ortega pp. 54–56) — pregunta de la Dra. Rocha',
+          head: ['Grupo', 'Dónde', 'Qué drenan'],
+          filas: [
+            ['**Occipitales**', 'Entre la protuberancia occipital externa y la mastoides', 'Cuero cabelludo'],
+            ['**Mastoideos** (retroauriculares)', 'Detrás de la oreja, sobre la mastoides', 'Pabellón, CAE, región temporal'],
+            ['**Preauriculares**', 'Delante del trago', 'Párpados y conjuntivas, región temporal, CAE'],
+            ['**Submaxilares**', 'Debajo del maxilar inferior', 'Lengua, glándula submaxilar, labios, mucosa yugal, encías'],
+            ['**Submentonianos**', 'Debajo de la unión de los maxilares', 'Labio inferior, piso de la boca, punta de la lengua'],
+            ['**Cervicales anteriores** (yugulares)', 'Borde anterior del ECM', '2/3 posteriores de la lengua, amígdalas, parótida, laringe, tiroides'],
+            ['**Cervicales posteriores**', 'Borde posterior del ECM, delante del trapecio', 'Cuero cabelludo, MMSS, región pectoral'],
+            ['**Cervicales profundos**', 'Debajo del ECM, siguiendo la yugular interna', '—'],
+            ['**Supraclaviculares**', 'Detrás de la inserción clavicular del ECM', 'Cabeza, MMSS, tórax, mama, **cavidades torácica y abdominal** (izquierdo: **Virchow**)'],
+            ['**Epitrocleares**', 'Sobre el epicóndilo, entre bíceps y tríceps', 'Mitad cubital del antebrazo y mano; **si se palpan, suelen ser patológicos**'],
+            ['**Axilares**', 'Entre pectorales, parrilla costal, subescapular, dorsal ancho y brazo', 'MMSS, pared torácica, **mama**'],
+            ['**Inguinales**', 'Horizontales (ligamento inguinal) y verticales (safena)', 'MMII, pared abdominal, genitales externos, periné, glúteo, ano'],
+            ['*Profundos*', 'Hiliares, mediastínicos, intraabdominales, retroperitoneales, pelvianos', 'No evaluables al examen (imágenes)'],
+          ],
+        },
+        {
+          t: 'cuadro',
+          titulo: 'Ganglio neoplásico vs inflamatorio — pregunta de la Dra. Rocha',
+          head: ['', 'Inflamatorio / infeccioso', 'Neoplásico'],
+          filas: [
+            ['Edad', 'Jóvenes (**60 %** de las adenomegalias son infecciosas o reactivas)', 'Más frecuente desde los **40–50 años**'],
+            ['Instalación', 'Rápida', 'Progresiva'],
+            ['Sensibilidad', '**Doloroso**', '**Indoloro**'],
+            ['Consistencia', 'Blanda o firme, elástica', '**Pétrea** (metástasis) · **gomosa**, «goma de borrar» (linfoma)'],
+            ['Movilidad', '**Móvil**', '**Adherido** entre sí, a la piel o a planos profundos'],
+            ['Piel', 'Roja, caliente; puede supurar (fístula)', 'Normal o infiltrada'],
+            ['Contexto', 'Foco infeccioso en el territorio que drena; fiebre', 'Pérdida de peso, sudoración nocturna, tumor primario; **Virchow**'],
+          ],
+        },
+        { t: 'final', docente: ROCHA, q: 'Diferencia entre ganglio neoplásico e inflamatorio. Nombrar todos los ganglios.', a: 'Empezar por los **caracteres semiológicos** (tamaño, forma, consistencia, sensibilidad, movilidad, piel) y el cuadro: el **inflamatorio** es doloroso, de instalación rápida, blando o elástico y móvil, con piel roja y un foco en su territorio; el **neoplásico** es **indoloro**, **duro o pétreo** (metástasis) o **gomoso** (linfoma) y **adherido**. Después recorrer los grupos **de arriba abajo**: occipitales, mastoideos, preauriculares, submaxilares, submentonianos, cervicales anteriores y posteriores, supraclaviculares, epitrocleares, axilares e inguinales (y los profundos, que no se palpan).' },
+        { t: 'final', docente: ORTEGA, q: 'Ganglio de Virchow.', a: 'Ganglio **supraclavicular izquierdo** agrandado (**signo de Troisier**): **metástasis de un adenocarcinoma** intraabdominal o pelviano (**gástrico**, gastrointestinal, ovario). Se explica porque el **conducto torácico**, que drena la linfa del abdomen, desemboca en la **vena innominada** en la región supraclavicular izquierda (Ortega). Se busca con el paciente sentado, examinador detrás, y **Valsalva** para hacerlo más accesible.' },
+        { t: 'final', docente: VEGA, q: 'Poliadenopatía.', a: 'Adenomegalias en **varias regiones** ganglionares (generalizada), a diferencia de la localizada, que orienta a un problema de su territorio de drenaje. Un ganglio crece por (Ortega): **proliferación linfocitaria reactiva**, **infiltración inflamatoria** (infecciones), **proliferación neoplásica** de linfocitos o macrófagos (**linfomas**, leucemias), **metástasis** o **depósito** (enfermedades de depósito). Causas de poliadenopatía: **mononucleosis** y otras virosis (hepatitis viral, HIV), **linfomas** Hodgkin y no Hodgkin, leucemias, **LES**, TBC. Siempre buscar **hígado y bazo**. Diferenciar de lo que **simula** un ganglio: glándulas salivales, quistes tiroglosos o branquiales, hioides, bocio nodular, lipomas, hernia crural, cola de Spence.' },
       ],
       oral: '«El tejido celular subcutáneo se explora con inspección y palpación: su trofismo y distribución, signos de inflamación, edema con la fóvea, nódulos y enfisema subcutáneo, que da crepitación. Los ganglios se palpan con el paciente sentado y el examinador por detrás, con los pulpejos y movimientos circulares, recorriendo los grupos: occipitales, pre y retroauriculares, submentonianos, submaxilares, cadenas yugular y espinal, supraclaviculares, axilares, epitrocleares e inguinales. De cada uno describo tamaño, consistencia, sensibilidad, movilidad y la piel. El ganglio normal mide 0,5 a 1 centímetro, es blando, indoloro y móvil. Un ganglio doloroso sugiere infección; duro, pétreo y adherido, neoplasia.»',
       repreguntas: [
@@ -135,10 +198,25 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es el ganglio de Virchow?', a: 'Un ganglio supraclavicular izquierdo agrandado, que sugiere una neoplasia abdominal (gástrica).' },
         { q: '¿Cómo reconocés un enfisema subcutáneo?', a: 'A la palpación crepita, como pisar nieve: aire en el TCS (neumotórax, trauma, gangrena gaseosa).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Ganglio de Virchow:', opciones: ['Axilar derecho', 'Supraclavicular izquierdo', 'Epitroclear', 'Preauricular'], ok: 1, por: 'Por la desembocadura del conducto torácico.' },
+          { q: 'Ganglio pétreo, indoloro y adherido:', opciones: ['Reactivo', 'Metástasis', 'Infección aguda', 'Normal'], ok: 1, por: 'El linfoma es gomoso.' },
+          { q: 'Ganglios que, si se palpan, suelen ser patológicos:', opciones: ['Inguinales', 'Epitrocleares', 'Submaxilares', 'Cervicales'], ok: 1, por: 'Los inguinales normales pueden medir hasta 2 cm.' },
+          { q: 'Los preauriculares drenan:', opciones: ['Lengua', 'Párpados y conjuntivas', 'Mama', 'Miembro inferior'], ok: 1, por: 'Conjuntivitis: adenopatía preauricular.' },
+        ],
+        desarrollo: [
+          { q: 'Nombrá todos los grupos ganglionares y su territorio.', a: 'Ver el cuadro de Ortega.' },
+          { q: 'Técnica de palpación de los ganglios del cuello.', a: 'Sentado, detrás, pulpejos, movimientos circulares, flexión de la cabeza, Valsalva.' },
+          { q: 'Ganglio neoplásico vs inflamatorio.', a: 'Dolor, consistencia, movilidad, edad, contexto.' },
+          { q: 'Poliadenopatía: causas y conducta.', a: 'Reactivas, infecciosas, linfomas, LES; buscar hígado y bazo.' },
+        ],
+      },
       fuentes: 'Argente-Álvarez, cap. 20 y cap. 22 (pp. 195–196) · Baré-Califano, cap. 2 · Instituto Merlín, «Historia clínica» p. 8.',
     },
     {
       tema: 'ef-cuello-tiroides',
+      grupo: 'Cuello y tiroides',
       titulo: 'Exploración física del cuello y la glándula tiroides',
       porque: [
         'La tiroides **asciende al tragar** porque está unida a la laringe: por eso se palpa **haciendo tragar** al paciente, y así se distingue de otras masas del cuello.',
@@ -178,6 +256,22 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'ojo', text: 'Lo que **asciende al tragar** es tiroides (o un nódulo del **conducto tirogloso**, en la línea media, a veces en la región submandibular). Un ganglio no se mueve con la deglución.' },
         { t: 'maniobras', ids: ['cuello-carotidas', 'tiroides-palpacion'] },
+        {
+          t: 'cuadro',
+          titulo: 'Facies: hipertiroidismo vs hipotiroidismo (Ortega) — pregunta de la Dra. Rocha',
+          head: ['', 'Hipertiroidismo', 'Hipotiroidismo (mixedematosa)'],
+          filas: [
+            ['Cara', '**Enrojecida**, piel húmeda, caliente y rubicunda, **sudoración**', 'Infiltrada (mucopolisacáridos), **piel seca, gruesa, fría y pálida**'],
+            ['Ojos', '**Exoftalmia**, retracción del párpado superior, lagoftalmía, falta de parpadeo y de convergencia, temblor palpebral', '**Ojos chicos y hundidos**, edema palpebral'],
+            ['Pelo y cejas', 'Pelo **fino**, alopecia', 'Pelo **grueso y quebradizo**; **signo de Levi**: caída del **tercio externo de la ceja**'],
+            ['Nariz, labios, lengua', 'Nariz afilada', 'Nariz ancha, **labios gruesos**, **seudomacroglosia**'],
+            ['Expresión', 'Mirada brillante, inquieta', '**Lentitud** intelectual, expresión apática'],
+            ['Cuello', 'Delgado, latidos arteriales, **bocio** (soplo y frémito en Graves)', '**Bocio**'],
+          ],
+        },
+        { t: 'final', docente: ROCHA, q: 'Tiroides: cómo palparla. ¿Cómo diferenciás un hipertiroideo de un hipotiroideo por la facies?', a: '**Inspección** con el cuello en leve hiperextensión, **haciendo tragar**. **Palpación** con el paciente **sentado**, haciéndolo tragar: **anterior** (Lahey, Crile) o **posterior** (De Quervain); evaluar tamaño, forma, consistencia, superficie, movilidad, sensibilidad y **craqueo traqueal**. **Auscultación**: soplo en el Graves. **Facies**: cuadro (hiper: enrojecida, húmeda, exoftalmia; hipo: mixedematosa, piel seca y fría, signo de Levi, macroglosia).' },
+        { t: 'final', docente: ORTEGA, q: 'Maniobras de Lahey, Crile y De Quervain.', a: 'Según la lista de preguntas de Ortega y su apunte (p. 324): **Lahey** — abordaje **anterior**: con **una mano** se fija o desplaza la glándula y con la **otra** se palpa el lóbulo. **Crile** — abordaje **anterior**: con una mano se **desplaza la tráquea** hacia el lado opuesto y se palpa el lóbulo con la otra. **De Quervain** — abordaje **posterior**: el examinador detrás del paciente palpa **con las dos manos** (pulgares en la nuca, dedos sobre los lóbulos), haciendo tragar. *El apunte de Ortega solo nombra el abordaje de cada una; la técnica detallada sale de la lista de preguntas y de Califano.*' },
+        { t: 'final', docente: VEGA, q: 'Describir las maniobras de cervical y tiroides.', a: '**Cuello**: inspección (forma, simetría, latidos, ingurgitación yugular, tráquea), palpación de **ganglios** (sentado, examinador detrás, pulpejos, flexión de la cabeza hacia el lado explorado, Valsalva para los supraclaviculares), glándulas salivales, **tráquea** y **carótidas de a una**; auscultación de carótidas. **Tiroides**: Lahey, Crile y De Quervain haciendo tragar; auscultación (soplo).' },
       ],
       oral: '«En el cuello evalúo por inspección forma, simetría, latidos arteriales, el pulso venoso y la posición de la tráquea; palpo ganglios, glándulas salivales, tiroides, tráquea y las carótidas de a una, y ausculto las carótidas. La tiroides se inspecciona con el cuello en leve hiperextensión pidiéndole que trague, porque asciende con la deglución. Para palparla me ubico por detrás, maniobra de De Quervain, con los pulgares en la nuca y los dedos sobre los lóbulos, y le hago tragar; o por delante, con las maniobras de Lahey o Crile, desplazando la tráquea para palpar cada lóbulo. Describo forma, tamaño, consistencia, superficie, movilidad y dolor, y ausculto buscando soplos, que indican hiperfunción como en el Graves-Basedow.»',
       repreguntas: [
@@ -185,6 +279,19 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es el signo de Pemberton?', a: 'Ingurgitación yugular y congestión facial al levantar ambos brazos, por un bocio que ocupa el estrecho superior del tórax.' },
         { q: '¿Qué significa un soplo tiroideo?', a: 'Aumento del flujo sanguíneo por hiperfunción, como en la enfermedad de Graves-Basedow.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Maniobra posterior de la tiroides:', opciones: ['Lahey', 'Crile', 'De Quervain', 'Pemberton'], ok: 2, por: 'Lahey y Crile son anteriores.' },
+          { q: 'Signo de Levi:', opciones: ['Exoftalmia', 'Caída del tercio externo de la ceja', 'Temblor palpebral', 'Retracción palpebral'], ok: 1, por: 'Hipotiroidismo (facies mixedematosa).' },
+          { q: 'Soplo tiroideo:', opciones: ['Hipotiroidismo', 'Graves-Basedow', 'Cáncer', 'Normal'], ok: 1, por: 'Hiperflujo por hiperfunción.' },
+          { q: 'Masa cervical que asciende al tragar:', opciones: ['Ganglio', 'Tiroides o quiste tirogloso', 'Lipoma', 'Glándula submaxilar'], ok: 1, por: 'Unida a la laringe.' },
+        ],
+        desarrollo: [
+          { q: 'Explicá la exploración completa de la tiroides.', a: 'Inspección, palpación anterior y posterior tragando, auscultación.' },
+          { q: 'Facies hipertiroidea vs hipotiroidea.', a: 'Ver el cuadro.' },
+          { q: 'Lahey, Crile y De Quervain.', a: 'Anteriores (fijar/desplazar tráquea) y posterior con dos manos.' },
+        ],
+      },
       fuentes: 'Apunte de Ortega, «Tiroides» pp. 323–325 · Baré-Califano, cap. 2 (fig. 2-11).',
     },
   ],

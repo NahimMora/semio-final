@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { ApunteUnidad, BloqueOral, ApunteTema } from '@content/oral/tipos';
+import { SECCIONES } from '@content/oral/tipos';
 import { MANEUVERS } from '@content/maneuvers';
 import { plain } from '@/lib/text';
 import { loadChapter } from '@/lib/useChapter';
@@ -103,6 +104,14 @@ export function bloqueTexto(b: BloqueOral): string {
       return 'Maniobras: ' + b.ids.map((id) => MANEUVERS.find((m) => m.id === id)?.name ?? id).join('; ');
     case 'ilustracion':
       return '';
+    case 'sec':
+      return `## ${b.n}. ${b.titulo ?? SECCIONES[b.n]}`;
+    case 'final':
+      return `Pregunta real de final (${b.docente}): ${plain(b.q)} → ${plain(b.a)}`;
+    case 'valores':
+      return [b.titulo ? `${b.titulo}:` : '', ...b.filas.map(([k, v]) => `- ${plain(k)}: ${plain(v)}`)].filter(Boolean).join('\n');
+    case 'procedimiento':
+      return [`${b.titulo}:`, ...b.pasos.map((x, i) => `${i + 1}. ${plain(x)}`), ...(b.interpreta ?? []).map((x) => `- ${plain(x)}`)].join('\n');
   }
 }
 
@@ -113,6 +122,14 @@ export function temaTexto(t: ApunteTema): string {
     if (s) L.push(s);
   }
   L.push(`Respuesta esperada (1 minuto): ${plain(t.oral)}`);
+  if (t.practica?.desarrollo.length) {
+    L.push('Preguntas de desarrollo:');
+    for (const r of t.practica.desarrollo) L.push(`- ${plain(r.q)} → ${plain(r.a)}`);
+  }
+  if (t.practica?.finales?.length) {
+    L.push('Preguntas reales de finales:');
+    for (const r of t.practica.finales) L.push(`- (${r.docente}) ${plain(r.q)} → ${plain(r.a)}`);
+  }
   if (t.repreguntas?.length) {
     L.push('Repreguntas probables:');
     for (const r of t.repreguntas) L.push(`- ${plain(r.q)} → ${plain(r.a)}`);

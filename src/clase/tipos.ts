@@ -26,7 +26,9 @@ export interface MapaConceptual {
 
 export interface AvisoExamen {
   /** ortega: él lo dice como pregunta de examen · preguntero: figura en el preguntero de la cátedra. */
-  origen: 'ortega' | 'preguntero';
+  origen: 'ortega' | 'preguntero' | 'final';
+  /** Con origen «final»: docente que la tomó (Dra. Rocha, Dr. De la Vega…). */
+  docente?: string;
   texto: Inline;
   cita?: string;
   ref?: SourceRef;
@@ -57,6 +59,8 @@ export type BloqueDiapo = BaseBloque &
     | { t: 'foto'; src: string; alt: string; pie?: Inline; credito: string; claro?: boolean }
     | { t: 'fotos'; items: { src: string; alt: string; pie?: Inline; credito: string }[] }
     | { t: 'prof'; text: Inline; ref?: SourceRef }
+    /** Simulador o calculadora (solo web): ver src/clase/interactivos.tsx. */
+    | { t: 'interactivo'; id: import('./interactivos').InteractivoId }
   );
 
 /** Ilustración reutilizable (src/clase/figuras). */

@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * ren-07: clase visual de la litiasis renoureteral.
@@ -387,7 +386,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos,
   simulacroDesarrollos: ['ren07-d01', 'ren07-d02', 'ren07-d03'],
   anclas: {

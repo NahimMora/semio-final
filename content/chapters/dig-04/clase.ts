@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * dig-04: clase visual. No hay una clase grabada de ictericia: el profesor remite a su apunte de motivos de consulta
@@ -832,7 +831,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos,
   simulacroDesarrollos: ['dig04-d01', 'dig04-d02', 'dig04-d05'],
   anclas: {

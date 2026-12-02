@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * cyc-01 · «Para entenderlo»: cabeza y cuello.
@@ -119,7 +118,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'cyc', label: 'Cabeza y cuello', tone: 'lilac', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

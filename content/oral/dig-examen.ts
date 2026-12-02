@@ -1,5 +1,7 @@
 import type { ApunteUnidad } from './tipos';
 
+const VEGA = 'Dr. De la Vega';
+
 /*
  * Examen físico del abdomen — apunte para el oral.
  * Base: apunte de Ortega («Examen físico del aparato digestivo» pp. 356–367) y Merlín («Práctico: hígado y vesícula», «Bazo», «Dolor abdominal»),
@@ -10,6 +12,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'ef-abdomen',
+      grupo: 'Examen del abdomen',
       titulo: 'Exploración física del abdomen',
       porque: [
         'En el abdomen se **cambia el orden**: inspección, **auscultación**, percusión y **palpación al final**. Si palpo o percuto antes, **provoco** ruidos intestinales y ya no oigo los espontáneos.',
@@ -61,10 +64,19 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es el espacio de Traube y cuándo se vuelve mate?', a: 'Zona timpánica del hipocondrio izquierdo (estómago); mate en esplenomegalia, derrame pleural izquierdo o lóbulo izquierdo hepático grande.' },
         { q: '¿Qué es el signo de Blumberg?', a: 'Dolor a la descompresión brusca localizado: irritación peritoneal.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Orden del examen abdominal:', opciones: ['Inspección, palpación, percusión, auscultación', 'Inspección, auscultación, percusión, palpación', 'Palpación primero', 'Auscultación al final'], ok: 1, por: 'Para no alterar los ruidos.' },
+          { q: 'Ruidos de lucha:', opciones: ['Íleo paralítico', 'Íleo mecánico', 'Peritonitis', 'Normal'], ok: 1, por: 'Silencio: íleo paralítico.' },
+          { q: 'Cullen y Grey-Turner:', opciones: ['Apendicitis', 'Pancreatitis', 'Colecistitis', 'Cirrosis'], ok: 1, por: 'Equimosis periumbilical y en flancos.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 356–360 · Argente-Álvarez, cap. 41.',
     },
     {
       tema: 'pared-abdominal',
+      grupo: 'Examen del abdomen',
       titulo: 'Pared abdominal: puntos dolorosos y hernias',
       porque: [
         'Un **punto doloroso** es la proyección en la pared de una víscera inflamada: cuando el peritoneo visceral se irrita, la presión con un dedo en ese lugar duele. Puede ser el comienzo de una peritonitis localizada.',
@@ -105,10 +117,17 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué diferencia una hernia de una eventración?', a: 'La hernia sale por un orificio anatómico; la eventración por uno patológico (cicatriz).' },
         { q: '¿Qué es una hernia estrangulada?', a: 'Irreductible con compromiso vascular: urgencia quirúrgica.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Hernia vs eventración:', opciones: ['Igual', 'Orificio anatómico vs cicatriz', 'Solo inguinal', 'Solo umbilical'], ok: 1, por: 'Estrangulada: urgencia.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 360–363 · Instituto Merlín, «Dolor abdominal» · Argente-Álvarez, cap. 41.',
     },
     {
       tema: 'ef-intestino',
+      grupo: 'Examen del abdomen',
       titulo: 'Exploración física del intestino',
       porque: [
         'El intestino delgado **no se palpa**. Del grueso se palpan normalmente el **ciego** y el **sigmoides**, porque están fijos y cerca de la pared, en las fosas ilíacas.',
@@ -132,10 +151,17 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué partes del intestino se palpan normalmente?', a: 'El ciego y el sigmoides.' },
         { q: '¿Qué te aporta el tacto rectal en el abdomen agudo?', a: 'Dolor en el fondo de saco de Douglas (peritonitis pelviana) y sangre o melena.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Segmentos intestinales palpables:', opciones: ['Duodeno y yeyuno', 'Ciego y sigmoides', 'Íleon', 'Transverso siempre'], ok: 1, por: 'Glénard.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 363–364 · Instituto Merlín, «Colon sigmoideo» · Argente-Álvarez, cap. 41.',
     },
     {
       tema: 'ef-higado',
+      grupo: 'Hígado y bazo',
       titulo: 'Exploración física del hígado',
       porque: [
         'El hígado está bajo las costillas derechas y **baja con la inspiración** porque lo empuja el diafragma: por eso se palpa pidiendo que el paciente **inspire hondo**, esperando su borde.',
@@ -157,6 +183,7 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'paso', titulo: 'Qué describo', text: 'Borde normal: **no más de 1 cm** bajo el reborde, **romo, liso, blando, indoloro**. Describo **cuánto sobrepasa** el reborde, **borde** (romo o cortante), **superficie** (lisa o nodular), **consistencia** y **dolor**. Vesícula: **Murphy**.' },
         { t: 'maniobras', ids: ['hepatometria', 'higado-monomanual-cuchara', 'higado-bimanual'] },
+        { t: 'final', docente: VEGA, q: 'Maniobras del hígado: ¿cuál se hace para el hígado doloroso?', a: 'Percusión (**hepatometría** 9–12 cm en la LHC) y palpación: **monomanual** simple, **mano en cuchara**, **bimanuales** de **Chauffard** (peloteo), **Gilbert** (hígados blandos), **enganche de Mathieu** y **Güemes** (Ortega). *Ninguna de las fuentes (Ortega, Argente, Merlín) indica una maniobra específica para el hígado doloroso*: Argente pide describir en todos los casos si el borde es **doloroso**; Ortega describe la **hepatalgia de esfuerzo** (IC) y, si duele la región vesicular, la **maniobra de Murphy** (colecistitis). Si te lo pregunta, nombrá las maniobras, aclarar que la sensibilidad se evalúa con palpación **suave** y que el dolor a la palpación orienta a hígado de **estasis** (IC derecha), **hepatitis** o absceso.' },
       ],
       oral: '«El hígado se explora con percusión y palpación. Por percusión, en la línea hemiclavicular, busco el límite superior en el quinto espacio intercostal; la distancia hasta el borde inferior palpatorio es normalmente de 9 a 12 centímetros. Lo palpo con maniobras monomanuales —simple desde la fosa ilíaca derecha o en cuchara— y bimanuales —Chauffard, Gilbert y el enganche de Mathieu—, siempre pidiendo una inspiración profunda para que el borde descienda. Normalmente no sobrepasa más de un centímetro el reborde y es romo, liso, blando e indoloro. Describo cuánto sobrepasa el reborde, el borde, la superficie, la consistencia y el dolor.»',
       repreguntas: [
@@ -164,10 +191,19 @@ export const apunte: ApunteUnidad = {
         { q: '¿Por qué pedís una inspiración profunda?', a: 'Porque el diafragma empuja el hígado hacia abajo y el borde llega a los dedos.' },
         { q: '¿Qué es el signo de Jobert?', a: 'Desaparición de la matidez hepática por aire libre: perforación de una víscera hueca.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Hepatometría normal en la LHC:', opciones: ['4–6 cm', '9–12 cm', '15–18 cm', '> 20 cm'], ok: 1, por: 'Límite superior en el 5.º espacio.' },
+          { q: 'Maniobra útil en hígados blandos (graso):', opciones: ['Chauffard', 'Gilbert', 'Mathieu', 'Murphy'], ok: 1, por: 'Manos en ángulo recto.' },
+          { q: 'Desaparición de la matidez hepática (Jobert):', opciones: ['Ascitis', 'Neumoperitoneo por perforación', 'Hepatomegalia', 'Cirrosis'], ok: 1, por: 'Chilaiditi: colon interpuesto.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 365–366 · Instituto Merlín, «Práctico: hígado y vesícula biliar» · Argente-Álvarez, cap. 41.',
     },
     {
       tema: 'ef-bazo',
+      grupo: 'Hígado y bazo',
       titulo: 'Exploración física del bazo',
       porque: [
         'El bazo normal **no se palpa**: está profundo, bajo las últimas costillas izquierdas. Cuando crece, lo hace **hacia abajo y hacia adelante**, hacia la fosa ilíaca **derecha**: por eso la palpación **empieza abajo** y sube hacia él.',
@@ -193,6 +229,13 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es la posición de Schuster?', a: 'Decúbito lateral derecho a 45°, pierna izquierda flexionada: facilita el descenso del bazo.' },
         { q: '¿Qué es el punto de Castell?', a: 'Último espacio intercostal en la línea axilar anterior: mate en la esplenomegalia.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Bazo normal:', opciones: ['Se palpa en inspiración', 'No se palpa', 'Se palpa en Schuster siempre', 'Mide 20 cm'], ok: 1, por: 'Se busca desde la FID.' },
+          { q: 'Punto de Castell mate:', opciones: ['Normal', 'Esplenomegalia', 'Ascitis', 'Neumoperitoneo'], ok: 1, por: 'Último EIC en la línea axilar anterior.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 366–367 · Instituto Merlín, «Bazo» · Argente-Álvarez, cap. 41.',
     },
   ],

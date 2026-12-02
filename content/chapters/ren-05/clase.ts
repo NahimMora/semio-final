@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * ren-05: clase visual de la insuficiencia renal aguda y crónica.
@@ -529,7 +528,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos,
   simulacroDesarrollos: ['ren05-d01', 'ren05-d02', 'ren05-d03', 'ren05-d04', 'ren05-d05', 'ren05-d06'],
   anclas: {

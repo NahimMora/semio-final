@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * car-02 · «Para entenderlo»: examen cardiovascular, ruidos, soplos y pulsos.
@@ -46,6 +45,7 @@ const diapos: Diapositiva[] = [
         ],
       },
     ],
+    examen: { origen: 'final', docente: 'Dr. De la Vega', texto: '«Características de R3 y R4» · «Cómo está el R2 en la estenosis aórtica; desdoblamiento del R2».' },
     voz: [
       'Hay dos ruidos que aparecen en la diástole cuando el ventrículo se llena mal. El tercero aparece al principio, durante el llenado rápido: si un ventrículo dilatado recibe mucho volumen, vibra. Es normal en chicos y jóvenes, y patológico en la insuficiencia cardíaca.',
       'El cuarto aparece al final, cuando la aurícula se contrae contra un ventrículo rígido que no se deja llenar, como en la hipertensión o la hipertrofia. Como depende de la contracción auricular, en la fibrilación auricular no existe.',
@@ -67,12 +67,44 @@ const diapos: Diapositiva[] = [
         ],
       },
       { t: 'clave', en: 1, text: '**Todo soplo diastólico es patológico.** El inocente es sistólico, suave y sin frémito.', tono: 'rose' },
+      { t: 'interactivo', en: 2, id: 'soplos' },
+      { t: 'prof', en: 3, text: 'Para describirlo: **momento · foco · irradiación · intensidad (1–6/6; ≥ 4/6 con frémito) · forma · timbre · variación** (Rivero-Carvallo: los derechos ↑ en inspiración; Valsalva: ↓ el retorno).' },
     ],
+    examen: { origen: 'final', docente: 'Dra. Rocha', texto: '«Semiología del soplo».' },
     voz: [
       'Un soplo es sangre turbulenta, y el momento en que aparece te dice qué válvula falla. En la sístole el ventrículo empuja la sangre: si sale por una aórtica estrecha, es la estenosis aórtica, que se irradia al cuello; si vuelve por una mitral que no cierra, es la insuficiencia mitral, que se irradia a la axila. En la diástole el ventrículo se llena: si entra por una mitral estrecha, es la estenosis mitral, un rolido grave; si vuelve por una aórtica que no cierra, es la insuficiencia aórtica, un soplo aspirativo.',
       'Una regla de oro: todo soplo diastólico es patológico. Los soplos inocentes son sistólicos, suaves y sin frémito.',
+      'Probalo: elegí el momento y qué le pasa a la sangre, y fijate el foco, la irradiación y lo que acompaña a cada soplo.',
+      'Rocha pide la semiología del soplo: describilo siempre en el mismo orden. Momento, foco, irradiación, intensidad de uno a seis sextos —desde cuatro se palpa como frémito—, forma, timbre y cómo cambia con la respiración y las maniobras. Rivero-Carvallo: en la inspiración profunda aumentan los soplos derechos. Valsalva: al pujar con la glotis cerrada baja el retorno venoso y la mayoría de los soplos disminuyen.',
     ],
     refs: [L('155–162')],
+  },
+  {
+    id: 'c2-punta',
+    sec: 'pulsos',
+    titulo: 'Choque de la punta: dónde, cómo y cuándo es doble',
+    bloques: [
+      { t: 'def', term: 'Choque de la punta', text: 'Impulso sistólico del **VI**: **5.º EIC izquierdo, en la línea hemiclavicular o por dentro**, **≤ 2 cm**. Levantamiento + vibración (R1). Si no se palpa: **Pachón**.', tono: 'sky' },
+      {
+        t: 'cuadro',
+        en: 1,
+        compacto: true,
+        head: ['Choque', 'Pensar en'],
+        filas: [
+          ['**En cúpula** (Bard), desplazado abajo y afuera', 'Hipertrofia / dilatación del VI'],
+          ['**Sostenido**', 'Sobrecarga de presión: **estenosis aórtica**, HTA'],
+          ['**Breve, intenso y amplio**', '**Insuficiencia mitral**'],
+          ['**En resorte**', '**Estenosis mitral**'],
+          ['**Doble** (tremor cordis de Potain)', 'Presistólico = **R4** (hipertrofia) · protodiastólico = **R3** (dilatación)'],
+        ],
+      },
+    ],
+    examen: { origen: 'final', docente: 'Dr. De la Vega · Dr. Ortega', texto: '«Choque de la punta y en qué patología hay doble choque» · «Frémito sistólico».' },
+    voz: [
+      'El choque de la punta es el impulso del ventrículo izquierdo contra la pared en la sístole: quinto espacio intercostal izquierdo, en la línea hemiclavicular o por dentro, en un área de no más de dos centímetros. Si no lo encontrás, poné al paciente en decúbito lateral izquierdo, la posición de Pachón.',
+      'Sus cambios te dicen qué pasa en el ventrículo: en cúpula y desplazado en la hipertrofia; sostenido en la estenosis aórtica; breve y amplio en la insuficiencia mitral; en resorte en la estenosis mitral. De la Vega pregunta el **doble choque**: según Argente es el tremor cordis de Potain, el galope que se palpa. Si la onda extra va antes del choque es un cuarto ruido, de un ventrículo hipertrofiado; si va después, un tercer ruido, de un ventrículo dilatado. Un frémito, en cambio, es un soplo de cuatro sextos o más que se siente con la mano.',
+    ],
+    refs: [L('143–151'), { src: 'argente-libro', p: 'cap. 29-5' }],
   },
   {
     id: 'c2-pulsos',
@@ -110,12 +142,26 @@ const diapos: Diapositiva[] = [
           '**Reflujo hepatoyugular**: comprimir el hígado → la yugular se ingurgita y se mantiene (**insuficiencia derecha**).',
         ],
       },
+      {
+        t: 'cuadro',
+        en: 4,
+        compacto: true,
+        head: ['', 'Pulso venoso', 'Pulso arterial'],
+        filas: [
+          ['Se palpa', '**No**', 'Sí'],
+          ['Ondas por latido', '**2–3**, ondulante', '1, brusca'],
+          ['Posición / respiración', '**Cambia** (baja al sentarse y en la inspiración)', 'No cambia'],
+          ['Comprimir la base del cuello', '**Desaparece**', 'Sigue'],
+        ],
+      },
     ],
+    examen: { origen: 'final', docente: 'Dr. De la Vega · Dra. Rocha', texto: '«Pulso venoso» · «Ingurgitación yugular, describir reflujo hepatoyugular» · «Pulso y presión venosa y arterial: diferenciarlos».' },
     voz: [
       'Las yugulares no tienen válvulas y están pegadas a la aurícula derecha, así que el cuello muestra lo que pasa en el corazón derecho. Con el paciente a treinta o cuarenta y cinco grados, la altura de la columna es la presión venosa.',
       'La onda a es la contracción de la aurícula: por eso desaparece en la fibrilación auricular, y se vuelve una onda en cañón cuando la aurícula se contrae contra una tricúspide cerrada, en el bloqueo completo.',
       'La onda v gigante aparece cuando la sangre vuelve por una tricúspide insuficiente.',
       'Y si al comprimir el hígado la yugular se llena y se queda llena, el corazón derecho no puede con el volumen: es el reflujo hepatoyugular de la insuficiencia derecha.',
+      'Rocha pide diferenciar pulso venoso y arterial: el venoso no se palpa, tiene dos o tres ondas por latido, cambia con la posición y la respiración, y desaparece si comprimís la base del cuello. El carotídeo se palpa, es una sola onda brusca y no cambia.',
     ],
     refs: [L('171–173')],
   },
@@ -135,7 +181,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'c2', label: 'Examen cardiovascular', tone: 'rose', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

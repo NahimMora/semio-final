@@ -29,6 +29,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'nefrotico',
+      grupo: 'Síndromes glomerulares',
       titulo: 'Síndrome nefrótico',
       porque: [
         'El glomérulo deja escapar **proteínas** → **hipoalbuminemia** → baja la presión oncótica y el agua **sale al intersticio** (edema).',
@@ -53,10 +54,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cuál es la causa más frecuente en niños? ¿Y en adultos?', a: 'Niños: cambios mínimos. Adultos: membranosa (secundaria: diabetes).' },
         { q: '¿Qué complicaciones tiene?', a: 'Infecciones (peritonitis, celulitis) y trombosis.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Síndrome nefrótico:', opciones: ['Hematuria, HTA, hiperazoemia', 'Proteinuria > 3,5 g/día, albúmina < 3, edema, hiperlipidemia', 'Poliuria y nicturia', 'Cilindros hemáticos'], ok: 1, por: 'Las 3 H son del nefrítico.' },
+          { q: 'Causa más frecuente de nefrótico en el niño:', opciones: ['Membranosa', 'Cambios mínimos', 'Diabetes', 'Postestreptocócica'], ok: 1, por: 'Adulto: membranosa; secundaria: diabetes.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 440–444 · Argente-Álvarez, cap. 48-1.',
     },
     {
       tema: 'nefritico',
+      grupo: 'Síndromes glomerulares',
       titulo: 'Síndrome nefrítico',
       porque: [
         'Los **inmunocomplejos** (tras una infección por estreptococo) se depositan en el glomérulo y lo **inflaman**: los capilares se rompen y pasan **glóbulos rojos** (hematuria) y el filtrado **cae**.',
@@ -83,10 +92,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué antecedente buscás?', a: 'Faringitis o impétigo 1–2 semanas antes (estreptococo del grupo A).' },
         { q: '¿Qué hallazgo del sedimento es característico?', a: 'Cilindros hemáticos y hematíes dismórficos.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Glomerulonefritis postestreptocócica:', opciones: ['Inmediata tras la faringitis', '1–2 semanas después; ASTO ↑, C3 ↓', 'C3 alto', 'Sin hematuria'], ok: 1, por: 'Cilindros hemáticos.' },
+          { q: 'Las 3 H del nefrítico:', opciones: ['Hematuria, HTA, hiperazoemia', 'Hipoalbuminemia, hiperlipidemia, hinchazón', 'Hematuria, hipotensión, hipokalemia', 'Hemólisis, HTA, hepatomegalia'], ok: 0, por: 'Más oliguria y edema.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Clase de Ortega, síndrome nefrítico · Argente-Álvarez, cap. 48-2.',
     },
     {
       tema: 'ira',
+      grupo: 'Insuficiencia renal',
       titulo: 'Insuficiencia renal aguda',
       porque: [
         'Pensá el riñón como una **canilla**: puede fallar **antes** (no le llega sangre: **prerrenal**), **en el riñón mismo** (se dañan los túbulos: **renal**, sobre todo necrosis tubular) o **después** (la orina no sale: **posrenal**).',
@@ -136,10 +153,19 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué significa la L de RIFLE?', a: 'Pérdida de función: IRA que persiste más de 4 semanas.' },
         { q: '¿Cuál es la complicación más peligrosa?', a: 'La hiperpotasemia: arritmias ventriculares y paro.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Causa más frecuente de IRA:', opciones: ['Posrenal', 'Prerrenal', 'Renal intrínseca', 'Vascular'], ok: 1, por: 'Prerrenal ≈ 55 %; posrenal ≈ 5 %.' },
+          { q: 'Sodio urinario < 20 mEq/L:', opciones: ['NTA', 'Prerrenal', 'Obstrucción', 'Nefritis'], ok: 1, por: 'NTA > 40.' },
+          { q: 'Indicación de diálisis urgente (AEIOU):', opciones: ['K > 7, acidosis, intoxicación, sobrecarga, uremia', 'Creatinina > 2', 'Proteinuria', 'Hematuria'], ok: 0, por: 'Acidosis, electrolitos, intoxicaciones, overload, uremia.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 429–433 · Clases de Ortega, insuficiencia renal · Argente-Álvarez, cap. 48-4.',
     },
     {
       tema: 'erc',
+      grupo: 'Insuficiencia renal',
       titulo: 'Enfermedad renal crónica e indicaciones de diálisis',
       porque: [
         'En la ERC se van perdiendo **nefronas**. Las que quedan **trabajan de más** (hiperfiltración) y eso termina dañándolas también: el proceso es **progresivo e irreversible**.',
@@ -170,6 +196,13 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cómo diferenciás IRA de ERC en la ecografía?', a: 'En la crónica los riñones son chicos (< 10 cm).' },
         { q: '¿Cuáles son las indicaciones de diálisis?', a: 'AEIOU: acidosis, electrolitos (K), intoxicaciones, sobrecarga, uremia.' },
       ],
+      practica: {
+        choice: [
+          { q: 'ERC estadio G4:', opciones: ['FG 30–59', 'FG 15–29', 'FG < 15', 'FG 60–89'], ok: 1, por: 'G5 < 15.' },
+          { q: 'Dato que orienta a ERC y no a IRA:', opciones: ['Riñones grandes', 'Riñones chicos, anemia, hipocalcemia', 'Sodio urinario bajo', 'Inicio en horas'], ok: 1, por: 'Más poliuria y nicturia.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 436–439 · Clase de Ortega, insuficiencia renal (pizarra AEIOU, 18:10) · Argente-Álvarez, cap. 48-4.',
     },
   ],

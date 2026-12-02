@@ -10,6 +10,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'ef-articulaciones',
+      grupo: 'SOMA',
       titulo: 'Exploración física de las articulaciones',
       porque: [
         'Cada maniobra **estira, comprime o tensiona** una estructura concreta (un ligamento, un menisco, una raíz nerviosa) y la respuesta —dolor o movimiento anormal— dice **qué estructura** está lesionada.',
@@ -55,6 +56,14 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué maniobras usás para el túnel carpiano?', a: 'Phalen y Tinel.' },
         { q: '¿Qué indica un Lasègue positivo?', a: 'Compromiso del nervio ciático (hernia de disco lumbar).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Prueba del cajón de la rodilla:', opciones: ['Meniscos', 'Ligamentos cruzados', 'Colaterales', 'Derrame'], ok: 1, por: 'Bostezo: colaterales · McMurray: meniscos · choque rotuliano: derrame.' },
+          { q: 'Lasègue positivo:', opciones: ['Escoliosis', 'Compromiso ciático (radicular)', 'Síndrome del túnel carpiano', 'Epicondilitis'], ok: 1, por: 'Adams: escoliosis; Phalen y Tinel: carpiano.' },
+          { q: 'Movilidad activa perdida con pasiva conservada:', opciones: ['Artrosis', 'Causa neurológica o rotura tendinosa', 'Anquilosis', 'Derrame'], ok: 1, por: 'Si se pierden ambas: problema articular.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Argente-Álvarez, cap. 23 y video 4 (sistema osteoarticulomuscular) · Clase de Ortega, meníngeo y osteoarticular (46:17).',
     },
   ],

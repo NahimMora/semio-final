@@ -11,6 +11,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'sx-anemico',
+      grupo: 'Síndrome anémico',
       titulo: 'Síndrome anémico e índices hematimétricos',
       porque: [
         'Con menos hemoglobina llega **menos oxígeno** a los tejidos. El organismo compensa: los tejidos **extraen más oxígeno** de la sangre (de un 25 % hasta un 60 %) y el corazón **late más rápido y eyecta más** (taquicardia, soplo funcional).',
@@ -89,6 +90,14 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cuál es el mejor parámetro para la ferropenia?', a: 'La ferritina sérica, baja.' },
         { q: '¿Cómo diferenciás ferropénica de trastornos crónicos?', a: 'Ferritina baja y transferrina alta en la ferropénica; ferritina normal o alta y transferrina baja en la de trastornos crónicos.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Anemia en el hombre:', opciones: ['Hb < 15', 'Hb < 13', 'Hb < 11', 'Hb < 10'], ok: 1, por: 'Mujer < 12; embarazada < 11.' },
+          { q: 'Ferropénica:', opciones: ['Macrocítica, ferritina alta', 'Microcítica hipocrómica, RDW alto, ferritina baja', 'Normocítica, reticulocitos altos', 'Con glositis de Hunter'], ok: 1, por: 'Glositis de Hunter y parestesias: B12.' },
+          { q: 'Reticulocitos altos:', opciones: ['Arregenerativa', 'Regenerativa (hemólisis o sangrado)', 'Aplasia', 'Déficit de B12'], ok: 1, por: 'Bajos = arregenerativa.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 290–294 · Argente-Álvarez, cap. 60-1 y 61-1 (hemograma).',
     },
   ],

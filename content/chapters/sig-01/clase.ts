@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * sig-01 · «Para entenderlo»: dolor, fiebre, disnea, cianosis y edema.
@@ -274,7 +273,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'signos', label: 'Signos y síntomas', tone: 'rose', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

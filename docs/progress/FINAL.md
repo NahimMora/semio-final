@@ -61,3 +61,21 @@ Las **23 unidades** (ERA 1 y ERA 2) tienen el formato de la reestructuración: *
 1. Un capítulo por vez siguiendo el cronograma (mismo formato que `content/chapters/hc-01/index.tsx`): leer Argente (OCR, citar página impresa), Califano para maniobras, apunte de Ortega (`sources/drive/book/book_text_drive.txt`), Merlín (`sources/ocr/merlin__*.txt`).
 2. Marcar el capítulo `published` en `content/curriculum.ts` y el tema `estado: 'listo'` en `temas.ts`.
 3. `npm run build && npm run check:content && npm run check:final`, `npx vite preview --port 4791`, `node scripts/smoke-test.mjs http://localhost:4791/semio-final/ <carpeta> <rutas>`.
+
+## 7. Revisión del 02/12/2026 (pedido: revisar y corregir todo el final)
+
+- **Videos generados quitados** de las 51 clases (`video: undefined`; también el «repaso» de dig-01). Los mp4 siguen en `public/media` (59 MB, 82 archivos versionados) hasta que se decida borrarlos.
+- **Diapositivas interactivas** (`src/clase/interactivos.tsx`, bloque `{ t: 'interactivo' }`): prueba broncodilatadora, gravedad del asma, CURB-65, Light, síndromes respiratorios, hipoxemia, patrones respiratorios, HTA en 3 clasificaciones, Framingham, Forrester, soplos. res-01, res-02, car-01…04 reescritas o ampliadas con avisos «PREGUNTA DE FINAL — docente».
+- **Apuntes en 9 pasos** (`sec` 1–9) reescritos: síndromes respiratorios, HTA e IC. El resto conserva su estructura y suma `grupo`, preguntas reales de final (`final`) y `practica`.
+- **Preguntas reales** (`info-nueva/Preguntas-profes.txt`) ubicadas con su docente: Rocha (HC, respiratorio, cara y cuello, cardio), De la Vega (ERA 1 y ERA 2), Ortega (cabeza y cuello, cardio, respiratorio, ictericia, edema, cianosis, conciencia, ascitis).
+- **Práctica**: choice con corrección en todos los temas de ERA 1 y ERA 2 (salvo cardio-mc «mc-cardio» y «síncope», que tienen solo repreguntas); desarrollo propio en ERA 1; en ERA 2 las repreguntas cumplen ese papel.
+- **PDF** A4 vertical regenerados (11 sistemas).
+
+### Avisos de fuentes agregados en pantalla
+- «HTA: clasificación de New York»: no existe; la NYHA es de la IC (probablemente JNC). Cortes AHA/ACC 2017 y SAC 2018 tomados de esas guías.
+- Fármacos de la IC crónica y el índice de Fine: no están en las fuentes de la cátedra (marcados como guía).
+- «INT CCQ / INT SaS» (Rocha): las abreviaturas no aparecen en ninguna fuente; se da la interpretación más probable con aviso.
+- Edades de dentición, lenguaje y marcha: hitos pediátricos generales (Argente solo pide preguntarlos).
+- «Rotor = insuficiencia hepática» (lista de preguntas) vs Ortega (alteración de la excreción): se usa Ortega.
+- Hígado doloroso: ninguna fuente nombra una maniobra específica.
+- Doble choque de la punta: respuesta de Argente (tremor cordis de Potain); el «(no lo patológico)» de la lista no se pudo aclarar.

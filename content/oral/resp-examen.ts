@@ -5,11 +5,16 @@ import type { ApunteUnidad } from './tipos';
  * Base: apunte de Ortega («Motivos de consulta del aparato respiratorio» pp. 72–77; «Examen físico del aparato respiratorio» pp. 78–89)
  * y Merlín (PDF 4 «Semiología del aparato respiratorio»), contrastados con Califano cap. 3 y Argente cap. 33 y 35.
  */
+const ROCHA = 'Dra. Rocha';
+const VEGA = 'Dr. De la Vega';
+const ORTEGA = 'Dr. Ortega';
+
 export const apunte: ApunteUnidad = {
   unidad: 'resp-examen',
   temas: [
     {
       tema: 'mc-resp',
+      grupo: 'Motivos de consulta respiratorios',
       titulo: 'Motivos de consulta respiratorios: tos y expectoración',
       porque: [
         'La **tos** es un **reflejo de defensa**: receptores de la faringe, laringe y tráquea (V, IX y X) → **centro tusígeno** del bulbo → inspiración, **cierre de la glotis**, contracción espiratoria con la glotis cerrada (sube la presión) y apertura brusca: el aire sale a ~100 m/s arrastrando lo que hay.',
@@ -45,6 +50,7 @@ export const apunte: ApunteUnidad = {
           ],
         },
         { t: 'paso', titulo: 'Dolor torácico respiratorio', text: '**Puntada de costado**: punzante, intenso, que **aumenta con la inspiración y la tos**. Aparece cuando la lesión llega a la **pleura parietal** (neumonía, pleuritis, neumotórax, infarto pulmonar por TEP).' },
+        { t: 'final', docente: ROCHA, q: '¿Cuáles son los motivos de consulta respiratorios?', a: '**Tos, expectoración, hemoptisis, disnea y dolor torácico** (puntada de costado); se agregan cianosis, sibilancias («silbidos en el pecho»), fiebre y alteraciones de la voz (disfonía). De cada uno se pregunta inicio, evolución, desencadenantes, horario y síntomas acompañantes. La disnea y su clasificación están en la unidad de signos y síntomas.' },
       ],
       oral: '«Los motivos de consulta respiratorios son la tos, la expectoración, la hemoptisis, la disnea y el dolor torácico. La tos es una espiración brusca a glotis cerrada que libera la vía aérea; es un reflejo con receptores en faringe, laringe y tráquea y centro en el bulbo. Se clasifica en seca o húmeda —productiva o no productiva—, en aguda si dura menos de 3 semanas y crónica si dura más de 8, y por sus características: quintosa, perruna, bitonal o emetizante. La causa más frecuente de tos crónica es el tabaquismo. La expectoración es la expulsión del esputo, y su aspecto orienta: serosa asalmonada en el edema agudo de pulmón, mucosa en la bronquitis crónica, purulenta en las infecciones, perlada en el asma, herrumbrosa en la neumonía neumocócica, y la vómica es la expulsión brusca de más de 300 mililitros. El dolor respiratorio es la puntada de costado, porque solo duele la pleura parietal.»',
       repreguntas: [
@@ -52,10 +58,25 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es la tos bitonal?', a: 'Tos de dos tonos por parálisis de una cuerda vocal, por compresión del nervio recurrente (tumor de mediastino).' },
         { q: '¿Qué esputo da la neumonía neumocócica?', a: 'Herrumbroso: purulento teñido de sangre, color óxido.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Tos crónica es la que dura más de:', opciones: ['1 semana', '3 semanas', '8 semanas', '6 meses'], ok: 2, por: 'Aguda < 3 semanas, subaguda 3–8, crónica > 8.' },
+          { q: 'Esputo asalmonado (seroso, espumoso, rosado):', opciones: ['Neumonía neumocócica', 'Edema agudo de pulmón', 'Asma', 'Absceso'], ok: 1, por: 'Trasudado alveolar con hematíes del edema agudo de pulmón.' },
+          { q: 'Tos bitonal:', opciones: ['Coqueluche', 'Laringitis', 'Parálisis de una cuerda vocal (recurrente)', 'Reflujo'], ok: 2, por: 'Compresión del nervio recurrente (tumor de mediastino, aneurisma).' },
+          { q: 'Vómica es la expulsión brusca de:', opciones: ['> 300 mL de pus o líquido', 'Sangre roja con la tos', 'Esputo perlado', 'Moco transparente'], ok: 0, por: 'Absceso, quiste hidatídico o empiema que se abren al bronquio.' },
+        ],
+        desarrollo: [
+          { q: 'Explicá el reflejo de la tos.', a: 'Receptores en faringe, laringe, tráquea y bronquios (V, IX, X) → centro tusígeno bulbar → inspiración, cierre glótico, contracción espiratoria a glotis cerrada, apertura brusca.' },
+          { q: 'Clasificá la tos.', a: 'Por secreciones (seca, húmeda productiva o no), tiempo (aguda, subaguda, crónica), características (quintosa, perruna, bitonal, emetizante) y momento (matinal, nocturna).' },
+          { q: 'Tipos de expectoración y qué sugiere cada uno.', a: 'Serosa asalmonada (EAP), mucosa (bronquitis crónica), purulenta (infección), perlada (asma), herrumbrosa (neumococo), hemoptoica (cáncer), vómica (absceso, hidatidosis).' },
+          { q: '¿Por qué el pulmón no duele?', a: 'El parénquima y la pleura visceral no tienen fibras de dolor; duele la pleura parietal (puntada de costado).' },
+        ],
+      },
       fuentes: 'Apunte de Ortega, pp. 72–76 · Instituto Merlín, PDF 4 · Argente-Álvarez, cap. 33.',
     },
     {
       tema: 'hemoptisis',
+      grupo: 'Motivos de consulta respiratorios',
       titulo: 'Hemoptisis',
       porque: [
         'La sangre viene del **árbol respiratorio**, por eso sale **con tos**, **roja, rutilante y espumosa** (mezclada con aire) y **alcalina**.',
@@ -77,6 +98,7 @@ export const apunte: ApunteUnidad = {
           ],
           marca: 1,
         },
+        { t: 'final', docente: VEGA, q: 'Hematemesis vs hemoptisis.', a: 'La **hemoptisis** sale **con la tos**, es **roja rutilante, espumosa** (con aire), **alcalina**, sin restos de alimento, precedida de cosquilleo y seguida de **esputos hemoptoicos**; hay antecedentes respiratorios. La **hematemesis** sale **con el vómito**, es **oscura en borra de café** (hematina ácida) o roja, **ácida**, con **restos de alimento** y se sigue de **melena**; antecedentes de úlcera, AINE, alcohol o cirrosis. Ortega: «ese cuadrito tienen que sabérselo».' },
         { t: 'ojo', text: 'Descartar también la **epistaxis** posterior y la **gingivorragia** (sangre de la nariz o las encías que se escupe o se traga).' },
         {
           t: 'cuadro',
@@ -97,10 +119,24 @@ export const apunte: ApunteUnidad = {
         { q: '¿Por qué la hemoptisis masiva mata?', a: 'Sobre todo por asfixia (la sangre inunda la vía aérea), además del shock.' },
         { q: '¿Qué causa cardíaca da hemoptisis?', a: 'La estenosis mitral, por hipertensión venocapilar pulmonar.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Dato a favor de hemoptisis:', opciones: ['Reacción ácida', 'Restos de alimento', 'Sangre roja espumosa con la tos', 'Melena posterior'], ok: 2, por: 'Lo demás es de hematemesis.' },
+          { q: 'Hemoptisis masiva:', opciones: ['> 50 mL', '> 250 mL', '> 600 mL en 24–48 h', 'Cualquier estría de sangre'], ok: 2, por: 'Mata sobre todo por asfixia.' },
+          { q: 'Causa cardíaca clásica de hemoptisis:', opciones: ['Estenosis aórtica', 'Estenosis mitral', 'Insuficiencia tricuspídea', 'Pericarditis'], ok: 1, por: 'Hipertensión venocapilar pulmonar.' },
+          { q: 'Primera causa de hemoptisis en nuestro medio:', opciones: ['Cáncer de pulmón', 'Tuberculosis', 'Bronquiectasias', 'TEP'], ok: 1, por: 'TBC, bronquitis crónica, cáncer, bronquiectasias.' },
+        ],
+        desarrollo: [
+          { q: 'Definí hemoptisis y diferenciala de hematemesis, epistaxis y gingivorragia.', a: 'Ver cuadro; epistaxis y gingivorragia: sangre de nariz o encías que se escupe o se traga, sin tos.' },
+          { q: 'Clasificá la hemoptisis por magnitud.', a: 'Leve hasta 250 mL, moderada 250–500, grave 500–600 en 24–48 h, masiva > 600.' },
+          { q: 'Causas de hemoptisis.', a: 'TBC, bronquitis crónica, cáncer, bronquiectasias; estenosis mitral, IC, TEP, coagulopatías.' },
+        ],
+      },
       fuentes: 'Apunte de Ortega, pp. 75–76 · Instituto Merlín, PDF 4 · Clase de Ortega hd-1 08:10 («ese cuadrito tienen que sabérselo»).',
     },
     {
       tema: 'ef-torax',
+      grupo: 'Examen físico del tórax',
       titulo: 'Exploración física del tórax',
       porque: [
         'Cada método detecta **qué hay debajo de la pared**: aire, líquido o tejido sólido. El pulmón normal es **aire en una esponja**: vibra bien, suena **sonoro** y se escucha el **murmullo vesicular**.',
@@ -136,6 +172,32 @@ export const apunte: ApunteUnidad = {
             ['**Disminuidas o abolidas**', 'Algo **bloquea** la transmisión', 'Atelectasia (bronquio tapado), enfisema, **derrame**, **neumotórax**, obesidad'],
           ],
         },
+        {
+          t: 'cuadro',
+          titulo: 'Inspección dinámica: frecuencia, amplitud y ritmo (Ortega pp. 78–79; Argente cap. 27)',
+          head: ['Parámetro', 'Normal', 'Alteraciones'],
+          filas: [
+            ['**Frecuencia**', '**16–24 rpm** (Ortega; otros 12–20)', '**Taquipnea** > 24 (fiebre, anemia, ansiedad) · **bradipnea** < 16 (atletas, HTE, coma, opioides)'],
+            ['**Amplitud**', '—', '**Batipnea** (profunda) · **hipopnea** (superficial y rápida) · **hiperpnea** (amplitud ↑ con FR normal: ejercicio) · **polipnea** (↑ FR y amplitud)'],
+            ['**Ritmo**', 'Inspiración : espiración : pausa = **3 : 2 : 1**', 'Ver patrones abajo'],
+          ],
+        },
+        {
+          t: 'cuadro',
+          titulo: 'Patrones respiratorios anormales — pregunta del Dr. Ortega',
+          head: ['Patrón', 'Cómo es', 'Causa / mecanismo'],
+          filas: [
+            ['**Cheyne-Stokes** (ciclopnea, respiración periódica)', 'Respiraciones de amplitud **creciente y luego decreciente**, seguidas de **apnea de 10–30 s** en la que el paciente **cierra los ojos y se adormece**; la transición es **gradual**', 'Hipofunción del centro respiratorio (isquemia o hipoxemia) con **hipersensibilidad al CO2**. **Insuficiencia cardíaca** grave (grado III–IV; mal pronóstico), ACV, meningitis, encefalitis, tumores, traumatismos. Sin valor en ancianos dormidos, en la altura o con morfina'],
+            ['**Biot**', 'Ciclos de respiraciones de **igual o distinta profundidad** que alternan **bruscamente** con **apneas de duración variable** (irregular)', '**Daño del centro bulbar**: **meningitis** (característico), HTE; su forma extrema es la respiración **atáxica**'],
+            ['**Kussmaul**', '**Inspiración amplia, profunda y ruidosa** → pausa breve → **espiración corta y quejumbrosa** → pausa larga («en guarda griega»)', '**Acidosis metabólica**: **cetoacidosis diabética**, uremia; hiperventila para eliminar CO2'],
+            ['Alternante', 'Respiraciones amplias alternadas con pequeñas', 'Caquécticos'],
+            ['Suspirosa', 'Profundas, ruidosas, con angustia y «sed de aire»', 'Ansiedad, crisis de pánico'],
+            ['**Paradójica** (tórax inestable)', 'El tórax **se hunde en la inspiración**', '**Fracturas costales múltiples** (volet costal)'],
+          ],
+        },
+        { t: 'final', docente: ORTEGA, q: 'Cheyne-Stokes, Biot y Kussmaul.', a: '**Cheyne-Stokes**: respiración periódica con amplitud creciente-decreciente y apnea de 10–30 s, con transición gradual; típica de la **insuficiencia cardíaca grave** y lesiones neurológicas (hipersensibilidad del centro al CO2). **Biot**: respiraciones irregulares que alternan bruscamente con apneas de duración variable; **lesión bulbar**, característica de la **meningitis**. **Kussmaul**: inspiración profunda y ruidosa, pausa, espiración corta y quejumbrosa; **acidosis metabólica** (cetoacidosis diabética, uremia).' },
+        { t: 'paso', titulo: 'Signos de dificultad respiratoria (Ortega)', items: ['**Aleteo nasal** (inspiratorio).', '**Tiraje**: hundimiento de los espacios intercostales, fosa supraesternal o supraclavicular en la inspiración (presión pleural muy negativa por obstrucción).', 'Uso de **músculos accesorios** (esternocleidomastoideo, escalenos) · **respiración en balancín** (paradójica toracoabdominal, fatiga diafragmática) · cabeceo · quejido espiratorio.'] },
+        { t: 'final', docente: ROCHA, q: 'Maniobras del examen respiratorio.', a: 'Por pasos: **contar costillas** desde el ángulo de Louis; **inspección** estática y dinámica; **palpación** de la **expansión** de vértices (**Ruault**), región infraclavicular (**Loewenberg**) y bases (manos en la base, pulgares en la columna), **elasticidad** y **vibraciones vocales** («33», palma, comparando); **percusión** dígito-digital comparativa, **campos de Kronig** y **excursión de las bases** (4–6 cm entre espiración e inspiración), percusión de la **columna** (sonora); **auscultación** con membrana, boca abierta, comparando, y de la voz (broncofonía, pectoriloquia, egofonía).' },
         { t: 'ojo', text: 'Normalmente hay **matidez hepática** desde el 5.º–6.º espacio derecho y **timpanismo** en el espacio semilunar de **Traube** (izquierda). Si **desaparece la matidez hepática** hay aire libre en el peritoneo (**signo de Jobert**: perforación).' },
         { t: 'maniobras', ids: ['torax-topografia', 'contar-costillas', 'torax-inspeccion-estatica', 'torax-inspeccion-dinamica', 'torax-palpacion-expansion', 'vibraciones-vocales', 'torax-percusion', 'torax-auscultacion'] },
       ],
@@ -146,10 +208,26 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es la maniobra de Ruault?', a: 'Evaluación de la expansión de los vértices: por detrás, manos sobre los trapecios con los dedos en las fosas infraclaviculares.' },
         { q: '¿Cuánto desciende normalmente la base pulmonar en inspiración?', a: 'Entre 4 y 6 cm (excursión de las bases).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Respiración de Kussmaul:', opciones: ['Apneas irregulares por lesión bulbar', 'Inspiración profunda y ruidosa, espiración corta, en la acidosis metabólica', 'Crescendo-decrescendo con apnea', 'Hundimiento del tórax en la inspiración'], ok: 1, por: 'Cetoacidosis diabética, uremia.' },
+          { q: 'Respiración característica de la meningitis (lesión bulbar):', opciones: ['Kussmaul', 'Biot', 'Suspirosa', 'Alternante'], ok: 1, por: 'Biot: ciclos irregulares con apneas de duración variable.' },
+          { q: 'Cheyne-Stokes es típica de:', opciones: ['Asma', 'Insuficiencia cardíaca grave', 'Neumotórax', 'Anemia'], ok: 1, por: 'Y lesiones neurológicas; mal pronóstico si es persistente.' },
+          { q: 'Excursión normal de las bases pulmonares:', opciones: ['1 cm', '4–6 cm', '10 cm', '2–3 mm'], ok: 1, por: 'Se reduce a 2–3 cm en el enfisema.' },
+          { q: 'Ángulo de Louis corresponde al:', opciones: ['1.er cartílago costal', '2.º cartílago costal', '4.º espacio', 'Apéndice xifoides'], ok: 1, por: 'Debajo está el 2.º espacio intercostal: desde ahí se cuenta.' },
+        ],
+        desarrollo: [
+          { q: 'Describí el examen físico completo del tórax.', a: 'Reparos; inspección estática y dinámica; palpación (expansión, elasticidad, VV); percusión (sonoridad, Kronig, excursión de bases, columna); auscultación (murmullo, soplos, agregados, voz).' },
+          { q: 'Explicá los patrones Cheyne-Stokes, Biot y Kussmaul.', a: 'Ver cuadro.' },
+          { q: '¿Qué significa que las VV estén aumentadas o abolidas?', a: 'Aumentadas: condensación con bronquio permeable. Abolidas: algo bloquea (líquido, aire, bronquio tapado).' },
+          { q: 'Signos de dificultad respiratoria.', a: 'Aleteo, tiraje, accesorios, balancín, cianosis, taquipnea.' },
+        ],
+      },
       fuentes: 'Apunte de Ortega, pp. 78–89 · Baré-Califano, cap. 3 · Argente-Álvarez, cap. 35.',
     },
     {
       tema: 'ruidos-agregados',
+      grupo: 'Examen físico del tórax',
       titulo: 'Ruidos respiratorios normales y agregados',
       porque: [
         'Los ruidos **normales** nacen del aire: turbulento en la tráquea (**soplo laringotraqueal**: áspero, agudo) y alvéolos que se distienden (**murmullo vesicular**: suave, grave, inspiratorio). El pulmón aireado **filtra** los agudos: por eso en la periferia solo se oye el murmullo.',
@@ -202,6 +280,8 @@ export const apunte: ApunteUnidad = {
             ['**Disminución**', 'Voz apagada', 'Derrame, neumotórax, atelectasia, enfisema'],
           ],
         },
+        { t: 'final', docente: VEGA, q: 'Crepitantes vs subcrepitantes · sibilancias.', a: '**Crepitantes** («secos»): discontinuos, **finos**, **al final de la inspiración**, como frotar un mechón de pelo; nacen en el **alvéolo** que se despega; **no cambian con la tos**; neumonía (inicio y resolución), IC, fibrosis. **Subcrepitantes** («húmedos», mucosos, de burbuja): más gruesos, en **ambos tiempos**, por aire que atraviesa **secreciones bronquiales**; **cambian con la tos**. **Sibilancias**: continuas, musicales, **agudas**, por **bronquios finos estrechados**, sobre todo **espiratorias** (asma: polifónicas; tumor o cuerpo extraño: monofónica fija).' },
+        { t: 'ojo', text: 'La clase grabada de Merlín lo marca como **pregunta de examen**: «los crepitantes son los secos y los subcrepitantes los húmedos; muchos profesores los preguntan con esos nombres». También el **soplo cavernoso**: cavidad grande, vacía, cerca de la pleura y **comunicada con un bronquio**.' },
         { t: 'maniobras', ids: ['torax-auscultacion'] },
       ],
       oral: '«Los ruidos normales son el soplo laringotraqueal, áspero y agudo, en la tráquea; el broncovesicular sobre los grandes bronquios; y el murmullo vesicular, suave, grave y predominantemente inspiratorio, en todo el pulmón. Los agregados se dividen en secos, continuos y musicales, por estrechez bronquial: sibilancias, agudas y espiratorias, típicas del asma, y roncus, graves, que cambian con la tos; y húmedos o discontinuos: estertores crepitantes, alveolares, al final de la inspiración, que no cambian con la tos, como en la neumonía o la insuficiencia cardíaca, y subcrepitantes, bronquiales, que sí cambian con la tos. Además el frote pleural, superficial, en ambas fases, que desaparece en apnea. También pueden aparecer soplos patológicos: tubario en la neumonía, pleurítico por encima del derrame y anfórico en el neumotórax.»',
@@ -211,6 +291,21 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es la egofonía y dónde se oye?', a: 'Voz temblorosa «de cabra», en el borde superior de un derrame pleural.' },
         { q: '¿Qué significa una sibilancia monofónica fija?', a: 'Obstrucción parcial de un bronquio por un tumor o un cuerpo extraño.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Ruido agregado que NO se modifica con la tos:', opciones: ['Roncus', 'Subcrepitantes', 'Crepitantes', 'Ninguno se modifica'], ok: 2, por: 'Los crepitantes son alveolares; roncus y subcrepitantes dependen de secreciones.' },
+          { q: 'Frote pleural:', opciones: ['Solo inspiratorio, cambia con la tos', 'Ambos tiempos, superficial, desaparece en apnea', 'Musical, espiratorio', 'Al final de la inspiración, fino'], ok: 1, por: 'Y desaparece cuando se instala el derrame.' },
+          { q: 'Soplo anfórico:', opciones: ['Neumonía', 'Derrame', 'Neumotórax o grandes cavidades', 'Asma'], ok: 2, por: 'Metálico, como soplar una botella.' },
+          { q: 'Egofonía se oye en:', opciones: ['Centro de una neumonía', 'Borde superior del derrame', 'Neumotórax', 'Enfisema'], ok: 1, por: 'Voz temblorosa «de cabra» por el pulmón comprimido.' },
+          { q: 'Estridor/cornaje indica:', opciones: ['Obstrucción alta (laringe, tráquea)', 'Edema pulmonar', 'Asma leve', 'Derrame'], ok: 0, por: 'Inspiratorio, audible a distancia.' },
+        ],
+        desarrollo: [
+          { q: 'Clasificá los ruidos respiratorios normales y agregados.', a: 'Normales: laringotraqueal, broncovesicular, murmullo. Agregados: continuos (sibilancias, roncus), discontinuos (crepitantes, subcrepitantes), frote; soplos patológicos.' },
+          { q: 'Diferenciá crepitantes, subcrepitantes y frote pleural.', a: 'Ver cuadro y pregunta de De la Vega.' },
+          { q: '¿Qué es el soplo tubario y por qué aparece?', a: 'Transmisión del ruido laringotraqueal por el parénquima condensado con bronquio permeable (neumonía).' },
+          { q: 'Auscultación de la voz: broncofonía, pectoriloquia, egofonía.', a: 'Ver cuadro.' },
+        ],
+      },
       fuentes: 'Apunte de Ortega, pp. 87–89 · Argente-Álvarez, cap. 35.',
     },
   ],

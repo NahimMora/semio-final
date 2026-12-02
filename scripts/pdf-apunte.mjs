@@ -22,7 +22,7 @@ for (const s of sistemas) {
   await page.pdf({
     path: out,
     format: 'A4',
-    landscape: true,
+    landscape: false,
     printBackground: true,
     preferCSSPageSize: true,
     displayHeaderFooter: true,

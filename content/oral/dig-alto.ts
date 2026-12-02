@@ -33,6 +33,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'disfagia',
+      grupo: 'Motivos de consulta digestivos altos',
       titulo: 'Disfagia',
       porque: [
         'Tragar tiene dos tiempos: la **transferencia** (boca y faringe → esófago, voluntaria y rápida) y el **transporte** (a lo largo del esófago, por peristaltismo). Si falla el primero, el alimento se va a la **vía aérea**: tos y aspiración. Si falla el segundo, el bolo **se traba en el pecho**.',
@@ -68,10 +69,18 @@ export const apunte: ApunteUnidad = {
         { q: 'Disfagia progresiva para sólidos en un hombre mayor fumador: ¿qué pensás?', a: 'Obstructiva: cáncer de esófago.' },
         { q: '¿Qué disfagia es para líquidos y sólidos desde el principio?', a: 'La motora: acalasia.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Disfagia para sólidos, progresiva:', opciones: ['Acalasia', 'Obstructiva (cáncer)', 'Orofaríngea', 'Funcional'], ok: 1, por: 'Sólidos y líquidos desde el inicio: motora (acalasia).' },
+          { q: 'Disfagia orofaríngea:', opciones: ['Retroesternal, tardía', 'Al iniciar la deglución, con tos y aspiración', 'Solo con líquidos fríos', 'Con pirosis'], ok: 1, por: 'Neuromuscular.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Disfagia» · Apunte de Ortega, p. 368 · Argente-Álvarez, cap. 39.',
     },
     {
       tema: 'vomitos',
+      grupo: 'Motivos de consulta digestivos altos',
       titulo: 'Náuseas y vómitos',
       porque: [
         'El vómito es un **reflejo** coordinado por el centro del vómito del tronco: lo pueden disparar el **tubo digestivo**, el **oído interno**, el **SNC** (hipertensión endocraneana), tóxicos y fármacos. Por eso hay que buscar la causa también **fuera del abdomen**.',
@@ -107,10 +116,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es el síndrome de Mallory-Weiss?', a: 'Desgarro de la mucosa de la unión esofagogástrica por vómitos intensos: hematemesis.' },
         { q: '¿Qué vómito es típico de la hipertensión endocraneana?', a: 'En chorro, sin náuseas previas, a menudo matinal.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Vómito con alimentos de horas antes y chapoteo en ayunas:', opciones: ['Gastritis', 'Estenosis pilórica', 'Embarazo', 'HTE'], ok: 1, por: 'Peristaltismo visible.' },
+          { q: 'Mallory-Weiss:', opciones: ['Úlcera duodenal', 'Desgarro esofagogástrico por vómitos', 'Várices', 'Cáncer gástrico'], ok: 1, por: 'Da hematemesis.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Náuseas y vómitos» · Argente-Álvarez, cap. 39.',
     },
     {
       tema: 'digestivo-alto',
+      grupo: 'Motivos de consulta digestivos altos',
       titulo: 'Síntomas digestivos altos y síndromes esofágico y pilórico',
       porque: [
         'El **esfínter esofágico inferior** impide que el ácido suba. Si se relaja (o hay hernia hiatal), el ácido quema el esófago: **pirosis**; empeora **acostado** y después de comer, porque se pierde el efecto de la gravedad.',
@@ -137,10 +154,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cuál es la causa más frecuente del síndrome pilórico?', a: 'La úlcera péptica (estenosis cicatrizal).' },
         { q: '¿Qué es el chapoteo gástrico y qué indica en ayunas?', a: 'Ruido de líquido al deprimir el epigastrio: estómago que retiene contenido (síndrome pilórico, atonía).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Pirosis:', opciones: ['Dolor epigástrico que calma con la comida', 'Ardor retroesternal que asciende desde el epigastrio', 'Dificultad para tragar', 'Dolor al tragar'], ok: 1, por: 'Típica del reflujo; empeora con comidas y el decúbito.' },
+          { q: 'Síndrome pilórico:', opciones: ['Vómitos biliosos precoces', 'Vómitos de alimentos de horas antes, chapoteo en ayunas, peristaltismo visible', 'Disfagia orofaríngea', 'Hematemesis'], ok: 1, por: 'El estómago no se vacía y lucha.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Síndrome esofágico», «Síndrome pilórico» y «Dispepsia» · Apunte de Ortega, pp. 368–369 y 375–376 · Argente-Álvarez, cap. 42-1 y 42-3.',
     },
     {
       tema: 'ulcera-gastritis',
+      grupo: 'Úlcera y hemorragia',
       titulo: 'Úlcera péptica y gastritis',
       porque: [
         'La mucosa resiste el ácido gracias a una **barrera** (moco, bicarbonato, flujo sanguíneo, **prostaglandinas**). La úlcera aparece cuando se rompe el equilibrio: **más agresión** (ácido) o **menos defensa**.',
@@ -176,10 +201,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cómo se manifiesta una úlcera perforada?', a: 'Dolor epigástrico brusco intenso, abdomen en tabla, signo de Jobert y neumoperitoneo.' },
         { q: '¿Qué gastritis se asocia con anemia perniciosa?', a: 'La tipo A, autoinmune, del cuerpo y fondo.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Úlcera duodenal:', opciones: ['Duele al comer', 'Calma con la comida', 'Sin relación', 'Solo con AINE'], ok: 1, por: 'Causas: H. pylori y AINE.' },
+          { q: 'Gastritis A:', opciones: ['Antral por H. pylori', 'Autoinmune del cuerpo (anemia perniciosa)', 'Por AINE', 'Por alcohol'], ok: 1, por: 'La B es antral por H. pylori.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Síndrome ulceroso» y «Gastritis» · Apunte de Ortega, pp. 370–374 · Argente-Álvarez, cap. 42-2.',
     },
     {
       tema: 'hd',
+      grupo: 'Úlcera y hemorragia',
       titulo: 'Hemorragia digestiva alta y baja',
       porque: [
         'El **ángulo de Treitz** separa la alta de la baja. La sangre que pasa tiempo en el intestino es **digerida por las bacterias** y se vuelve **negra** (melena): por eso la melena orienta a un sangrado **alto**, y la sangre roja por el ano a uno **bajo**.',
@@ -225,6 +258,14 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cuál es la causa más frecuente de HDA?', a: 'La úlcera péptica.' },
         { q: '¿Qué datos indican una hemorragia grave?', a: 'FC ≥ 120, PAS < 100, oliguria, confusión, ortostatismo.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Límite entre HD alta y baja:', opciones: ['Píloro', 'Ángulo de Treitz', 'Válvula ileocecal', 'Cardias'], ok: 1, por: 'Hematemesis y melena: alta.' },
+          { q: 'Primer paso ante una HD:', opciones: ['Endoscopia', 'Evaluar gravedad (signos vitales)', 'Colonoscopia', 'Biopsia'], ok: 1, por: 'Después localizar.' },
+          { q: 'Causa más frecuente de HDA:', opciones: ['Várices', 'Úlcera péptica', 'Mallory-Weiss', 'Cáncer'], ok: 1, por: 'HDB en mayores: divertículos y angiodisplasia.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Hemorragia digestiva» · Apunte de Ortega, pp. 389–392 · Argente-Álvarez, cap. 42-9.',
     },
   ],

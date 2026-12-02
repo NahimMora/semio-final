@@ -1,12 +1,13 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * res-01 · «Para entenderlo»: tos, hemoptisis y examen del tórax.
  * Fuentes: apunte de Ortega pp. 72–89, Merlín PDF 4, Califano cap. 3, Argente cap. 33 y 35.
  */
 const L = (p: string): SourceRef => ({ src: 'libro', p });
+const ARG = (p: string): SourceRef => ({ src: 'argente-libro', p });
+const MER = (note: string): SourceRef => ({ src: 'merlin', note });
 
 const diapos: Diapositiva[] = [
   {
@@ -50,6 +51,7 @@ const diapos: Diapositiva[] = [
       'La hemoptisis es sangre que viene del pulmón. Como sale por la vía aérea, sale con la tos, mezclada con aire: roja, rutilante y espumosa, y de reacción alcalina, sin restos de comida.',
       'La hematemesis viene del tubo digestivo: sale con el vómito, el ácido del estómago la oscurece y la vuelve ácida, trae restos de alimento, y en los días siguientes aparece melena. Ese cuadrito se pregunta siempre.',
     ],
+    examen: { origen: 'final', docente: 'Dr. De la Vega', texto: '«Hematemesis vs hemoptisis».' },
     refs: [L('75')],
   },
   {
@@ -74,6 +76,55 @@ const diapos: Diapositiva[] = [
       'Si el pulmón se vuelve sólido pero el bronquio sigue abierto, como en la neumonía, conduce mejor la voz: las vibraciones aumentan, suena mate y se oye un soplo tubario. Si hay líquido o aire entre el pulmón y la pared, la vibración no llega: se abolen. El líquido suena mate, y el aire, hipersonoro.',
     ],
     refs: [L('84–88')],
+  },
+  {
+    id: 'r-maniobras',
+    sec: 'examen',
+    titulo: 'Las maniobras en orden',
+    bloques: [
+      {
+        t: 'secuencia',
+        flechas: true,
+        items: [
+          { ico: 'ojo', t: 'Inspección', d: 'Estática (forma) y **dinámica**: FR 16–24, amplitud, ritmo, tiraje' },
+          { ico: 'mano', t: 'Palpación', d: 'Expansión: **Ruault** (vértices), **Loewenberg**, bases · elasticidad · **VV «33»**' },
+          { ico: 'mano', t: 'Percusión', d: 'Dígito-digital comparativa · **Kronig** · **excursión de bases 4–6 cm** · columna sonora' },
+          { ico: 'oreja', t: 'Auscultación', d: 'Membrana, boca abierta · murmullo · soplos · agregados · voz' },
+        ],
+      },
+      { t: 'clave', en: 1, text: 'Siempre **comparando ambos lados**, de arriba abajo, con el paciente sentado. Reparo: **ángulo de Louis** = 2.º cartílago.', tono: 'sky' },
+    ],
+    examen: { origen: 'final', docente: 'Dra. Rocha', texto: '«Maniobras del examen respiratorio».' },
+    voz: [
+      'Rocha pide las maniobras. El orden es siempre el mismo: inspección, palpación, percusión y auscultación. En la palpación nombrá las maniobras de expansión: Ruault para los vértices, Loewenberg para la región infraclavicular y la de las bases, y las vibraciones vocales haciéndole decir «33». En la percusión, los campos de Kronig, la excursión de las bases, de 4 a 6 centímetros, y la columna, que normalmente es sonora.',
+      'Y todo comparando un lado con el otro, de arriba hacia abajo. Para orientarte, el ángulo de Louis marca el segundo cartílago costal: desde ahí contás los espacios.',
+    ],
+    refs: [L('78–89'), ARG('cap. 35')],
+  },
+  {
+    id: 'r-patrones',
+    sec: 'examen',
+    titulo: 'Cheyne-Stokes, Biot y Kussmaul',
+    bloques: [
+      { t: 'interactivo', id: 'patrones-resp' },
+      {
+        t: 'cuadro',
+        en: 1,
+        compacto: true,
+        head: ['Patrón', 'Clave', 'Causa'],
+        filas: [
+          ['**Cheyne-Stokes**', 'Crece-decrece-**apnea**, gradual', '**IC grave**, lesión cerebral'],
+          ['**Biot**', 'Apneas **bruscas e irregulares**', '**Lesión bulbar**: meningitis'],
+          ['**Kussmaul**', 'Profunda, ruidosa, pausas', '**Acidosis metabólica** (cetoacidosis)'],
+        ],
+      },
+    ],
+    examen: { origen: 'final', docente: 'Dr. Ortega', texto: '«Cheyne-Stokes, Biot, Kussmaul».' },
+    voz: [
+      'Ortega los pregunta juntos. Tocá cada patrón y mirá el trazado. **Cheyne-Stokes**: la amplitud crece, después decrece, y viene una apnea de 10 a 30 segundos en la que el paciente cierra los ojos; el paso de una fase a otra es gradual. **Biot**: respiraciones parejas que se cortan de golpe con apneas de duración irregular. **Kussmaul**: inspiraciones profundas y ruidosas con pausas.',
+      'Cada uno tiene su causa: Cheyne-Stokes, la insuficiencia cardíaca grave y las lesiones cerebrales, porque el centro respiratorio está hipersensible al CO2; Biot, el daño del bulbo, típico de la meningitis; y Kussmaul, la acidosis metabólica, como la cetoacidosis diabética: el paciente hiperventila para eliminar CO2.',
+    ],
+    refs: [L('79'), ARG('cap. 27')],
   },
   {
     id: 'r-vibraciones',
@@ -116,7 +167,8 @@ const diapos: Diapositiva[] = [
       'Los ruidos agregados se entienden por su origen. Los secos son continuos y musicales: aire que pasa por un bronquio estrechado. Si el bronquio es fino suena agudo, la sibilancia del asma; si es grueso, grave, el roncus, que cambia al toser.',
       'Los húmedos son discontinuos. Los crepitantes son alvéolos que se despegan al final de la inspiración, como en la neumonía o la insuficiencia cardíaca, y no cambian con la tos; los subcrepitantes son burbujas de secreción en los bronquios. Y el frote pleural es el roce de las dos pleuras inflamadas: se oye en las dos fases y desaparece si aparece líquido.',
     ],
-    refs: [L('88–89')],
+    examen: { origen: 'final', docente: 'Dr. De la Vega', texto: '«Crepitantes vs subcrepitantes» · «Sibilancias». En Merlín: crepitantes = «secos», subcrepitantes = «húmedos».' },
+    refs: [L('88–89'), MER('clase de examen respiratorio')],
   },
 ];
 
@@ -135,7 +187,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'resp', label: 'Respiratorio', tone: 'sky', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

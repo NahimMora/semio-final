@@ -61,6 +61,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'conciencia-glasgow',
+      grupo: 'Conciencia',
       titulo: 'Orientación y escala de Glasgow',
       bloques: [
         { t: 'paso', titulo: 'Orientación', text: 'En **tiempo** (fecha, día), **espacio** (dónde está) y **persona** (quién es, quiénes lo rodean). Se pierde primero la temporal.' },
@@ -85,10 +86,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cuánto vale cada componente del Glasgow?', a: 'Ocular 4, verbal 5, motor 6: total 3 a 15.' },
         { q: '¿Qué Glasgow define el coma?', a: '8 o menos.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Glasgow máximo:', opciones: ['12', '15', '13', '18'], ok: 1, por: 'Ocular 4, verbal 5, motor 6.' },
+          { q: 'Glasgow que define coma:', opciones: ['≤ 13', '≤ 8', '≤ 10', '3'], ok: 1, por: 'Indicación de proteger la vía aérea.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Semiología del sistema nervioso» (Glasgow) · Apunte de Ortega, p. 461.',
     },
     {
       tema: 'fuerza',
+      grupo: 'Motilidad',
       titulo: 'Fuerza muscular',
       bloques: [
         { t: 'paso', titulo: 'Exploración', items: ['**Segmentaria** contra resistencia, comparando ambos lados.', '**Maniobras deficitarias** para la paresia leve: **Mingazzini** (miembros superiores extendidos con los ojos cerrados; inferiores con muslos y piernas a 90°) y **Barré**: el lado parético **cae**.'] },
@@ -101,10 +110,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es un grado 3 de fuerza?', a: 'Vence la gravedad pero no la resistencia.' },
         { q: '¿Para qué sirve el Mingazzini?', a: 'Para detectar paresias leves: el miembro parético cae.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Maniobras para paresias leves:', opciones: ['Romberg y Babinski', 'Mingazzini y Barré', 'Kernig y Brudzinski', 'Lasègue y Neri'], ok: 1, por: 'Fuerza graduada de 0 a 5.' },
+          { q: 'Fuerza 3/5:', opciones: ['Contracción sin movimiento', 'Vence la gravedad pero no la resistencia', 'Normal', 'Movimiento sin gravedad'], ok: 1, por: '0 nula, 5 normal.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 461 y 489–490 · Instituto Merlín, «Semiología del sistema nervioso».',
     },
     {
       tema: 'tono',
+      grupo: 'Motilidad',
       titulo: 'Tono y trofismo',
       bloques: [
         { t: 'paso', titulo: 'Exploración', text: '**Trofismo**: inspección y palpación comparativa de las masas musculares. **Tono**: movilizar pasivamente codos, muñecas y rodillas, y balancear los miembros.' },
@@ -122,10 +139,18 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«El tono es la resistencia del músculo a la movilización pasiva. Lo exploro moviendo pasivamente las articulaciones y balanceando los miembros, y el trofismo por inspección y palpación comparativa. La espasticidad, del síndrome piramidal, es una resistencia que cede de golpe, en navaja; la rigidez, extrapiramidal, es pareja en todo el recorrido, en rueda dentada; y la hipotonía aparece en la segunda motoneurona y el cerebelo. La atrofia es propia de la segunda motoneurona.»',
       repreguntas: [{ q: '¿Qué diferencia la espasticidad de la rigidez?', a: 'Espasticidad: cede de golpe (navaja), piramidal. Rigidez: pareja (rueda dentada), extrapiramidal.' }],
+      practica: {
+        choice: [
+          { q: 'Rigidez en rueda dentada:', opciones: ['Piramidal', 'Extrapiramidal', 'Cerebelosa', 'Periférica'], ok: 1, por: 'Navaja: piramidal.' },
+          { q: 'Hipotonía:', opciones: ['Piramidal crónico', '2.ª motoneurona o cerebelo', 'Parkinson', 'Tétanos'], ok: 1, por: 'Atonía de la triple A.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 489 y 494 · Instituto Merlín, «Semiología del sistema nervioso».',
     },
     {
       tema: 'reflejos-profundos',
+      grupo: 'Reflejos',
       titulo: 'Reflejos profundos (osteotendinosos)',
       porque: [
         'El reflejo es un **arco**: el estiramiento del tendón llega por la vía sensitiva a la médula y vuelve por la **2.ª motoneurona**. La **vía piramidal** lo **frena** desde arriba.',
@@ -141,10 +166,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué nivel explora el aquiliano?', a: 'S1.' },
         { q: '¿Qué es el clonus y qué indica?', a: 'Oscilaciones sostenidas al estirar bruscamente un músculo: lesión de la 1.ª motoneurona.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Reflejo rotuliano:', opciones: ['C5', 'L4', 'S1', 'C7'], ok: 1, por: 'Aquiliano S1, tricipital C7, bicipital C5.' },
+          { q: 'Reflejo estilorradial:', opciones: ['C5', 'C6', 'C7', 'L4'], ok: 1, por: 'Bicipital C5 · estilorradial C6 · tricipital C7.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Argente-Álvarez, cap. 23 (fig. 23-3) · Apunte de Ortega, p. 491.',
     },
     {
       tema: 'reflejos-superficiales',
+      grupo: 'Reflejos',
       titulo: 'Reflejos superficiales y Babinski',
       bloques: [
         { t: 'cuadro', head: ['Reflejo', 'Cómo', 'Normal', 'Patológico'], filas: [['**Cutaneoabdominales**', 'Estimular la piel del abdomen de afuera hacia adentro, 3 niveles', 'Contracción', '**Abolidos** en el piramidal'], ['**Cremasteriano**', 'Cara interna del muslo', 'Ascenso del testículo', 'Abolido en el piramidal'], ['**Cutaneoplantar**', 'Borde externo de la planta, del talón a los dedos', '**Flexión** de los dedos', '**Babinski**: **extensión del dedo gordo** (± abanico)']] },
@@ -154,10 +187,18 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«Los reflejos superficiales o cutáneos son los cutaneoabdominales, el cremasteriano y el cutaneoplantar. El plantar se explora estimulando el borde externo de la planta del talón hacia los dedos: lo normal es la flexión de los dedos, y la extensión del dedo gordo, con o sin abanico, es el signo de Babinski, que indica lesión piramidal. Tiene sucedáneos: Oppenheim, Gordon y Schaeffer. En el síndrome piramidal además se abolen los cutaneoabdominales y el cremasteriano.»',
       repreguntas: [{ q: '¿Qué es el signo de Babinski?', a: 'Extensión del dedo gordo al estimular la planta: lesión piramidal.' }],
+      practica: {
+        choice: [
+          { q: 'Babinski:', opciones: ['Flexión de los dedos', 'Extensión del dedo gordo', 'Abolición del cremasteriano', 'Clonus'], ok: 1, por: 'Signo piramidal.' },
+          { q: 'En el síndrome piramidal los cutaneoabdominales:', opciones: ['Aumentan', 'Se abolen', 'No cambian', 'Se invierten'], ok: 1, por: 'Igual el cremasteriano.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 489–491.',
     },
     {
       tema: 'sens-superficial',
+      grupo: 'Sensibilidad',
       titulo: 'Sensibilidad superficial',
       bloques: [
         { t: 'paso', titulo: 'Exploración', text: 'Ojos cerrados, comparando lados y por dermatomas: **táctil** (algodón), **dolorosa** (toca-pincha), **térmica** (tubos a 5 °C y 45 °C). Vía: **espinotalámica** (anterolateral).' },
@@ -167,10 +208,17 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«La sensibilidad superficial comprende la táctil, la dolorosa y la térmica, que viajan por la vía espinotalámica. La exploro con los ojos del paciente cerrados, comparando ambos lados, con algodón, con el toca-pincha y con tubos de agua fría y caliente. Las alteraciones son anestesia, hipoestesia, hiperestesia, analgesia, parestesias, disestesias y alodinia. Su distribución localiza la lesión: en guante y bota, polineuropatía; con nivel sensitivo, médula; en un hemicuerpo, tálamo; y disociada, centromedular.»',
       repreguntas: [{ q: '¿Qué es una anestesia disociada?', a: 'Pérdida del dolor y la temperatura con tacto conservado: lesión centromedular.' }],
+      practica: {
+        choice: [
+          { q: 'Vía de la sensibilidad superficial (dolor y temperatura):', opciones: ['Cordones posteriores', 'Espinotalámica', 'Piramidal', 'Espinocerebelosa'], ok: 1, por: 'Profunda: cordones posteriores.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 481–483.',
     },
     {
       tema: 'sens-profunda',
+      grupo: 'Sensibilidad',
       titulo: 'Sensibilidad profunda y combinada',
       bloques: [
         { t: 'paso', titulo: 'Profunda (cordones posteriores de Goll y Burdach)', items: ['**Palestesia**: diapasón sobre salientes óseas.', '**Batiestesia**: posición del dedo gordo; **Romberg**.', '**Barestesia** (presión) y **barognosia** (peso).'] },
@@ -180,10 +228,18 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«La sensibilidad profunda viaja por los cordones posteriores de Goll y Burdach e incluye la palestesia, que exploro con el diapasón sobre salientes óseas; la batiestesia, el sentido de posición, con el dedo gordo y el Romberg; y la barestesia. Las combinadas dependen de la corteza parietal: estereognosia, grafestesia, discriminación de dos puntos y topognosia. La lesión de los cordones posteriores da el síndrome cordonal posterior: ataxia con Romberg positivo, marcha taloneante y pérdida de la palestesia y la batiestesia, sin vértigo.»',
       repreguntas: [{ q: '¿Cómo es el Romberg en el síndrome cordonal posterior?', a: 'Positivo: cae al cerrar los ojos porque pierde la información de posición.' }],
+      practica: {
+        choice: [
+          { q: 'Vibración y posición segmentaria viajan por:', opciones: ['Espinotalámica', 'Cordones posteriores', 'Vía piramidal', 'Haz rubroespinal'], ok: 1, por: 'Se exploran con diapasón y posición.' },
+          { q: 'Alteración de sensibilidades combinadas:', opciones: ['Médula', 'Lóbulo parietal', 'Cerebelo', 'Nervio periférico'], ok: 1, por: 'Estereognosia, grafestesia, discriminación.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 481–483 · Clase de Ortega, Síndromes del SN 1 (03:28).',
     },
     {
       tema: 'taxia',
+      grupo: 'Coordinación y marcha',
       titulo: 'Taxia (coordinación)',
       porque: [
         'Para estar de pie y moverse coordinado se necesitan cuatro informaciones: la **vista**, el **vestíbulo**, la **sensibilidad profunda** y el **cerebelo**, integradas por la corteza.',
@@ -209,10 +265,17 @@ export const apunte: ApunteUnidad = {
         { q: '¿En qué ataxias el Romberg es positivo?', a: 'En la cordonal posterior y la vestibular; negativo en la cerebelosa.' },
         { q: '¿Qué elementos mantienen el equilibrio?', a: 'Vista, vestíbulo, sensibilidad profunda y cerebelo, integrados por la corteza.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Romberg positivo:', opciones: ['Cerebeloso', 'Vestibular o cordonal posterior', 'Piramidal', 'Normal'], ok: 1, por: 'En el cerebeloso el desequilibrio no cambia al cerrar los ojos.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 487–488 · Clase de Ortega, MC neurología 2 (29:56).',
     },
     {
       tema: 'gnosias-praxias',
+      grupo: 'Funciones corticales',
       titulo: 'Gnosias y praxias',
       bloques: [
         { t: 'cuadro', head: ['', 'Gnosia', 'Praxia'], filas: [['Qué es', '**Reconocer** algo por los sentidos', '**Hacer** un gesto aprendido con un fin'], ['Alteración', '**Agnosia**: no reconoce, con el sentido intacto', '**Apraxia**: no puede hacerlo, con fuerza, sensibilidad y comprensión normales'], ['Dónde', 'Corteza de **asociación**', 'Corteza frontoparietal (hemisferio dominante)']] },
@@ -225,10 +288,17 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es la astereognosia?', a: 'No reconocer un objeto por el tacto con la sensibilidad conservada: lesión parietal contralateral.' },
         { q: '¿Qué diferencia la apraxia ideomotora de la ideatoria?', a: 'Ideomotora: tiene la idea pero no la ejecuta a la orden. Ideatoria: pierde la secuencia del acto.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Gnosia:', opciones: ['Hacer un gesto aprendido', 'Reconocer un estímulo', 'Coordinar', 'Hablar'], ok: 1, por: 'Praxia: hacer un gesto aprendido.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 484–486.',
     },
     {
       tema: 'postura-marcha',
+      grupo: 'Coordinación y marcha',
       titulo: 'Postura y marcha',
       bloques: [
         {
@@ -249,6 +319,12 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«La marcha se observa pidiendo al paciente que camine, vuelva y lo haga con los ojos cerrados. Las principales son: la hemipléjica, en guadaña, en la que la pierna describe un semicírculo, del síndrome piramidal; la parkinsoniana, a pequeños pasos, en bloque y sin balanceo de los brazos; la cerebelosa o de ebrio, con base amplia; la tabética o taloneante, del síndrome cordonal posterior, que empeora con los ojos cerrados; la marcha en estrella vestibular; la steppage por pie caído en las neuropatías; la de pato de las miopatías; y la marcha en tijera de la paraparesia espástica.»',
       repreguntas: [{ q: '¿Qué marcha tiene un paciente con un ACV con hemiplejía espástica?', a: 'Hemipléjica, en guadaña o del segador.' }],
+      practica: {
+        choice: [
+          { q: 'Marcha en guadaña:', opciones: ['Cerebelosa', 'Hemiplejía piramidal', 'Parkinson', 'Tabética'], ok: 1, por: 'Ebria: cerebelosa · pequeños pasos: Parkinson.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 461 y 491 · Instituto Merlín, «Semiología del sistema nervioso».',
     },
   ],

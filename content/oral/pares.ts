@@ -1,5 +1,7 @@
 import type { ApunteUnidad } from './tipos';
 
+const VEGA = 'Dr. De la Vega';
+
 /*
  * Pares craneales — apunte para el oral.
  * Base: apunte de Ortega («Examen físico del sistema nervioso», pares craneales, pp. 461–480)
@@ -35,6 +37,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'pc-I',
+      grupo: 'Pares craneales',
       titulo: 'Par I (olfatorio)',
       bloques: [
         { t: 'paso', titulo: 'Exploración', text: 'Ojos cerrados, **cada narina por separado**, con sustancias **no irritantes** (café, menta, chocolate, vainilla; no perfumes).' },
@@ -43,10 +46,17 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«El primer par es el olfatorio, sensorial, encargado del olfato. Lo exploro con el paciente con los ojos cerrados, en cada narina por separado, con sustancias no irritantes como café o menta, no perfumes. Las alteraciones son la anosmia, la hiposmia, la parosmia, la cacosmia y las alucinaciones olfatorias de las crisis uncinadas. Las causas más frecuentes son el resfrío, los traumatismos de cráneo y los tumores.»',
       repreguntas: [{ q: '¿Qué es la cacosmia?', a: 'La percepción de malos olores.' }],
+      practica: {
+        choice: [
+          { q: 'Pares sensoriales:', opciones: ['III, IV, VI', 'I, II, VIII', 'V, VII, IX, X', 'XI, XII'], ok: 1, por: 'Mixtos: V, VII, IX, X.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, p. 462 · Instituto Merlín, «Semiología del sistema nervioso».',
     },
     {
       tema: 'pc-II',
+      grupo: 'Pares craneales',
       titulo: 'Par II (óptico)',
       porque: [
         'En el **quiasma** se cruzan solo las fibras **nasales** de la retina, que ven el campo **temporal**. Por eso un tumor de **hipófisis**, que aprieta el quiasma desde abajo, quita los dos campos temporales: **hemianopsia bitemporal**.',
@@ -70,10 +80,17 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué defecto produce un tumor de hipófisis?', a: 'Hemianopsia bitemporal (compresión del quiasma).' },
         { q: 'Lesión del lóbulo occipital derecho: ¿qué campo se pierde?', a: 'Hemianopsia homónima izquierda.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Hemianopsia bitemporal:', opciones: ['Nervio óptico', 'Quiasma (tumor de hipófisis)', 'Cintilla', 'Corteza occipital'], ok: 1, por: 'Retroquiasmática: homónima contralateral.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 462–465.',
     },
     {
       tema: 'pc-oculomotores',
+      grupo: 'Pares craneales',
       titulo: 'Pares III, IV y VI (oculomotores)',
       porque: [
         'Cada par mueve el ojo en una dirección; si se paraliza, el ojo queda tirado por el músculo **opuesto** sano y aparece **diplopía** al mirar hacia el lado del músculo débil.',
@@ -102,6 +119,7 @@ export const apunte: ApunteUnidad = {
           ],
         },
         { t: 'maniobras', ids: ['motilidad-ocular', 'reflejos-pupilares'] },
+        { t: 'final', docente: VEGA, q: 'Tercer par.', a: '**Motor ocular común**: inerva recto superior, inferior e interno, oblicuo menor y **elevador del párpado**; por su componente **parasimpático**, la **miosis** y la acomodación. Exploración: inspección (ptosis, posición del ojo), **motilidad en H** (diplopía, nistagmo) y **pupilas** (fotomotor, consensual, acomodación). **Parálisis completa**: **ptosis**, ojo **desviado hacia abajo y afuera**, **midriasis** arreactiva y diplopía. Con hemiplejía contralateral: **síndrome de Weber** (mesencéfalo).' },
       ],
       oral: '«Los pares III, IV y VI son motores y se encargan de la motilidad ocular: el III, o motor ocular común, mueve el ojo hacia arriba, abajo y adentro, eleva el párpado y produce la miosis; el IV, o patético, lleva el ojo abajo y adentro; y el VI, o motor ocular externo, hacia afuera. Exploro la inspección, la motilidad pidiendo que siga mi dedo en forma de H, buscando diplopía y nistagmo, y las pupilas con los reflejos fotomotor, consensual y de acomodación. La parálisis completa del III da ptosis, ojo desviado hacia abajo y afuera y midriasis; la del IV, diplopía al mirar abajo; la del VI, ojo desviado hacia adentro que no abduce. La miosis unilateral con ptosis es el síndrome de Claude Bernard-Horner.»',
       repreguntas: [
@@ -109,26 +127,43 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es el reflejo consensual?', a: 'La pupila contraria se contrae al iluminar un ojo.' },
         { q: '¿Qué tríada tiene el Claude Bernard-Horner?', a: 'Ptosis, miosis y enoftalmos (lesión del simpático).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Parálisis completa del III:', opciones: ['Miosis y ojo hacia adentro', 'Ptosis, ojo abajo y afuera, midriasis', 'Diplopía solo al mirar abajo', 'Enoftalmia y anhidrosis'], ok: 1, por: 'El IV da diplopía al mirar abajo; Horner: miosis, ptosis, enoftalmia.' },
+          { q: 'El VI par:', opciones: ['Abduce el ojo', 'Eleva el párpado', 'Produce miosis', 'Lleva el ojo abajo y adentro'], ok: 0, por: 'Su lesión deja el ojo desviado hacia adentro.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 465–468.',
     },
     {
       tema: 'pc-V',
+      grupo: 'Pares craneales',
       titulo: 'Par V (trigémino)',
       bloques: [
         { t: 'paso', titulo: 'Funciones', text: '**Sensitivo**: cara por sus tres ramas — **V1 oftálmica** (frente, párpado superior, **córnea**, dorso nasal), **V2 maxilar** (mejilla, labio superior), **V3 mandibular** (mentón, labio inferior, 2/3 anteriores de la lengua). **Motor**: músculos de la **masticación** (maseteros, temporales, pterigoideos).' },
         { t: 'paso', titulo: 'Exploración', items: ['**Sensibilidad** táctil, dolorosa y térmica en las tres ramas, comparando lados.', '**Motor**: palpar **maseteros y temporales** al apretar los dientes; abrir la boca.', '**Reflejo corneano** (aferencia V, eferencia VII) y **maseterino**.'] },
         { t: 'paso', titulo: 'Alteraciones', text: 'Lesión completa: **anestesia de la hemicara**, atrofia de maseteros y la **mandíbula se desvía hacia el lado enfermo** al abrir la boca. **Neuralgia del trigémino**: dolor **lancinante, paroxístico**, en el territorio de una rama, desencadenado por **zonas gatillo**.' },
         { t: 'maniobras', ids: ['trigemino-sensibilidad', 'reflejo-corneano'] },
+        { t: 'final', docente: VEGA, q: 'Quinto par.', a: '**Trigémino**, mixto. **Sensitivo**: cara por tres ramas — **oftálmica** (incluye la **córnea**), **maxilar** y **mandibular** (2/3 anteriores de la lengua, sensibilidad general). **Motor**: músculos de la **masticación**. Exploración: sensibilidad de las tres ramas comparando, palpación de **maseteros y temporales** apretando los dientes, apertura de la boca, reflejos **corneano** y **maseterino**. Lesión: anestesia de la hemicara, **mandíbula desviada hacia el lado enfermo**. **Neuralgia del trigémino**: dolor lancinante paroxístico en una rama, con **zonas gatillo**.' },
       ],
       oral: '«El quinto par, el trigémino, es mixto. Su parte sensitiva inerva la cara por tres ramas: oftálmica, que incluye la córnea; maxilar; y mandibular, que incluye los dos tercios anteriores de la lengua; su parte motora inerva los músculos de la masticación. Lo exploro con la sensibilidad de las tres ramas comparando ambos lados, palpando maseteros y temporales al apretar los dientes, y con los reflejos corneano y maseterino. Su lesión da anestesia de la hemicara y desviación de la mandíbula hacia el lado enfermo. La neuralgia del trigémino es un dolor lancinante y paroxístico en el territorio de una rama, desencadenado por zonas gatillo.»',
       repreguntas: [
         { q: '¿Qué pares participan del reflejo corneano?', a: 'Aferencia por el V (oftálmica) y eferencia por el VII.' },
         { q: '¿Hacia dónde se desvía la mandíbula en una lesión del V?', a: 'Hacia el lado enfermo.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Lesión motora del V: la mandíbula se desvía:', opciones: ['Hacia el lado sano', 'Hacia el lado enfermo', 'No se desvía', 'Hacia abajo'], ok: 1, por: 'Domina el pterigoideo sano.' },
+          { q: 'Rama que lleva la sensibilidad de la córnea:', opciones: ['Maxilar', 'Oftálmica', 'Mandibular', 'Facial'], ok: 1, por: 'Vía aferente del reflejo corneano.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 469–470 · Instituto Merlín, «Semiología del sistema nervioso».',
     },
     {
       tema: 'pc-VII',
+      grupo: 'Pares craneales',
       titulo: 'Par VII (facial)',
       porque: [
         'El núcleo del facial que maneja la **frente** recibe órdenes de **los dos hemisferios**; el de la **mitad inferior**, solo del hemisferio **opuesto**.',
@@ -153,10 +188,17 @@ export const apunte: ApunteUnidad = {
         { q: '¿Por qué en la parálisis facial central se conserva la frente?', a: 'Porque el núcleo de la parte superior recibe inervación de ambos hemisferios.' },
         { q: '¿Qué es el signo de Bell?', a: 'Del lado paralizado el paciente no puede cerrar el ojo y queda a la vista la esclerótica (parálisis periférica).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Parálisis facial central:', opciones: ['Toda la hemicara homolateral', 'Mitad inferior contralateral (respeta la frente)', 'Bilateral', 'Solo la frente'], ok: 1, por: 'Periférica (Bell): hemicara homolateral.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 471–473 · Instituto Merlín, «Semiología del sistema nervioso».',
     },
     {
       tema: 'pc-VIII',
+      grupo: 'Pares craneales',
       titulo: 'Par VIII (vestibulococlear)',
       bloques: [
         { t: 'paso', titulo: 'Rama coclear (audición)', text: 'Voz cuchicheada o reloj a 60 cm. Si hay hipoacusia, diferencio **conducción** (oído externo y medio) de **percepción** (oído interno, nervio) con el diapasón.' },
@@ -177,10 +219,17 @@ export const apunte: ApunteUnidad = {
         { q: 'Weber lateralizado a la derecha y Rinne negativo a la derecha: ¿qué hipoacusia es?', a: 'De conducción del oído derecho.' },
         { q: '¿Cómo es el Romberg laberíntico?', a: 'El paciente se inclina o cae siempre hacia el mismo lado (el del laberinto enfermo).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Hipoacusia de conducción:', opciones: ['Weber al sano, Rinne positivo', 'Weber al enfermo, Rinne negativo', 'Weber central', 'Rinne positivo bilateral'], ok: 1, por: 'Percepción: Weber al sano, Rinne positivo.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 473–476.',
     },
     {
       tema: 'pc-IX-X',
+      grupo: 'Pares craneales',
       titulo: 'Pares IX y X (glosofaríngeo y vago)',
       bloques: [
         { t: 'paso', titulo: 'Exploración', items: ['Pedir que diga «**A**» prolongada: el **velo del paladar** se eleva simétrico y la **úvula** queda en la línea media.', '**Reflejo nauseoso** (faríngeo) y **velopalatino** con un bajalengua.', '**Voz** y **deglución**; gusto del **1/3 posterior** de la lengua (IX).'] },
@@ -198,10 +247,17 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«El noveno y el décimo par se exploran juntos. Pido que abra la boca y diga «A» prolongada: normalmente el velo del paladar se eleva en forma simétrica y la úvula queda en la línea media. Exploro el reflejo nauseoso, la voz y la deglución, y el gusto del tercio posterior de la lengua para el glosofaríngeo. En la parálisis unilateral aparece el signo de la cortina, con desplazamiento de la pared faríngea hacia el lado sano, y la úvula se desvía hacia el lado sano. La parálisis bilateral da voz nasal, disfagia y regurgitación nasal, y la del recurrente, disfonía.»',
       repreguntas: [{ q: '¿Hacia dónde se desvía la úvula en una parálisis unilateral del vago?', a: 'Hacia el lado sano.' }],
+      practica: {
+        choice: [
+          { q: 'Lesión del IX–X: la úvula se desvía:', opciones: ['Al lado enfermo', 'Al lado sano', 'No se desvía', 'Hacia abajo'], ok: 1, por: 'Signo de la cortina.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 477–478.',
     },
     {
       tema: 'pc-XI',
+      grupo: 'Pares craneales',
       titulo: 'Par XI (espinal)',
       bloques: [
         { t: 'paso', titulo: 'Exploración', items: ['**Esternocleidomastoideo**: rotar la cabeza **hacia el lado opuesto** contra la resistencia de la mano en el mentón, palpando el músculo.', '**Trapecio**: **elevar los hombros** contra resistencia.'] },
@@ -210,10 +266,17 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«El undécimo par, el espinal, es motor e inerva el esternocleidomastoideo y el trapecio. Exploro el esternocleidomastoideo pidiendo que rote la cabeza hacia el lado opuesto contra la resistencia de mi mano, y el trapecio pidiendo que eleve los hombros contra resistencia. Su lesión da atrofia del esternocleidomastoideo y caída del hombro.»',
       repreguntas: [{ q: '¿Cómo explorás el ECM derecho?', a: 'Pidiendo que rote la cabeza hacia la izquierda contra resistencia, palpando el ECM derecho.' }],
+      practica: {
+        choice: [
+          { q: 'El XI inerva:', opciones: ['Lengua', 'ECM y trapecio', 'Masticación', 'Faringe'], ok: 1, por: 'Se explora contra resistencia.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, p. 479.',
     },
     {
       tema: 'pc-XII',
+      grupo: 'Pares craneales',
       titulo: 'Par XII (hipogloso)',
       porque: [
         'Cada mitad de la lengua **empuja hacia el lado opuesto**. Si una mitad está paralizada, la sana la empuja sin oposición: la lengua protruida **se desvía hacia el lado de la lesión**.',
@@ -233,6 +296,12 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«El duodécimo par, el hipogloso, es el motor de la lengua. La exploro en reposo buscando atrofia y fasciculaciones, pidiendo que la saque y la mueva, y que empuje la mejilla contra resistencia. En la lesión periférica unilateral la hemilengua está atrófica, blanda y con fasciculaciones, y al sacarla se desvía hacia el lado lesionado, porque la mitad sana la empuja; en la lesión supranuclear no hay atrofia.»',
       repreguntas: [{ q: '¿Hacia dónde se desvía la lengua en una lesión del XII?', a: 'Hacia el lado de la lesión (periférica).' }],
+      practica: {
+        choice: [
+          { q: 'Lesión del XII: la lengua se desvía:', opciones: ['Al lado sano', 'Al lado lesionado', 'No se desvía', 'Hacia arriba'], ok: 1, por: 'La empuja el geniogloso sano.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 479–480.',
     },
   ],

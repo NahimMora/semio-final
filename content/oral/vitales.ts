@@ -1,5 +1,8 @@
 import type { ApunteUnidad } from './tipos';
 
+const ROCHA = 'Dra. Rocha';
+const ORTEGA = 'Dr. Ortega';
+
 /*
  * Examen general y signos vitales — apunte para el oral.
  * Base: Merlín («Signos vitales», «Pulso arterial y venoso», «Historia clínica» p. 7) y apunte de Ortega («Examen físico» pp. 30–46,
@@ -10,6 +13,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'signos-vitales',
+      grupo: 'Signos vitales',
       titulo: 'Toma de los signos vitales',
       porque: [
         'Son **objetivos y medibles**, y de ellos depende la vida: muestran en un minuto si el paciente está estable, mejora o empeora.',
@@ -95,6 +99,7 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'paso', titulo: 'Saturación de oxígeno', text: 'Con el **oxímetro de pulso** en un dedo (sin esmalte, bien perfundido). Normal ≈ **97 %**; **< 90 %** orienta a hipoxemia significativa y obliga a pedir gases en sangre.' },
         { t: 'maniobras', ids: ['pulso-radial-afratif', 'tension-arterial', 'maniobra-osler', 'hipotension-ortostatica', 'torax-inspeccion-dinamica'] },
+        { t: 'final', docente: ROCHA, q: '¿Cómo se toma la presión?', a: 'Técnica completa (reposo 5 min, sentado, brazo a la altura del corazón, manguito adecuado 2–4 cm sobre el pliegue, **palpatorio** primero y +20–30 mmHg, desinflar 2–3 mmHg/s, **Korotkoff I = sistólica, V = diastólica**, dos tomas, ambos brazos): está desarrollada con sus errores en el tema **Hipertensión arterial** (unidad HTA e IC).' },
       ],
       oral: '«Los signos vitales son manifestaciones objetivas, medibles, de cuya integridad depende la vida: presión arterial, pulso o frecuencia cardíaca, frecuencia respiratoria y temperatura, y se agrega la saturación de oxígeno. Para la presión arterial el paciente está sentado cinco minutos, con la espalda apoyada, las piernas sin cruzar y el brazo a la altura del corazón; coloco el manguito dos o tres centímetros por encima del codo, primero palpo el pulso radial e inflo hasta que desaparece, después apoyo la membrana sobre la braquial, inflo veinte o treinta milímetros por encima y desinflo de a dos o tres por segundo: el primer ruido de Korotkoff es la sistólica y la desaparición de los ruidos, la diastólica. Lo normal es menos de 130/85 e hipertensión desde 140/90. El pulso lo tomo en la radial con índice y medio durante un minuto, evaluando frecuencia —normal 60 a 100—, ritmo, amplitud y simetría. La frecuencia respiratoria la cuento sin que el paciente lo sepa, normal 12 a 20. La temperatura axilar normal es de 36 a 37 grados, y la saturación normal ronda el 97 por ciento.»',
       repreguntas: [
@@ -104,10 +109,23 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es el déficit de pulso?', a: 'Diferencia entre la frecuencia auscultada en el corazón y la palpada en la radial: algunos latidos no llegan a la periferia (fibrilación auricular).' },
         { q: '¿Cuánto sube la frecuencia cardíaca con la fiebre?', a: 'Alrededor de 10 latidos por cada grado por encima de 37 °C (la fiebre tifoidea da bradicardia relativa).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Frecuencia respiratoria normal del adulto:', opciones: ['8–10', '12–20', '24–30', '30–40'], ok: 1, por: 'Varía según la fuente: Ortega da 16–24 en el apunte respiratorio.' },
+          { q: 'La PA diastólica es:', opciones: ['Fase I de Korotkoff', 'Fase V (desaparición)', 'El pulso radial', 'Fase III'], ok: 1, por: 'Fase I = sistólica.' },
+          { q: 'Hipotensión ortostática:', opciones: ['Caída sostenida de la sistólica > 20 mmHg al ponerse de pie, o mareos', 'Caída de 5 mmHg', 'Subida al pararse', 'Solo con taquicardia'], ok: 0, por: 'Normal: baja ~10 mmHg. Medir acostado y luego de pie.' },
+        ],
+        desarrollo: [
+          { q: 'Valores normales de los signos vitales.', a: 'Ver el cuadro.' },
+          { q: 'Técnica de la toma de la presión.', a: 'Ver HTA.' },
+          { q: 'Dónde se toma la temperatura y diferencias.', a: 'Axilar, bucal, rectal, timpánica (cuadro).' },
+        ],
+      },
       fuentes: 'Instituto Merlín, «Signos vitales» y «Pulso arterial y venoso» · Baré-Califano, cap. 10 · Argente-Álvarez, cap. 9 y 11 · apunte de Ortega, p. 21.',
     },
     {
       tema: 'examen-general',
+      grupo: 'Examen físico general',
       titulo: 'Examen físico general (impresión general)',
       porque: [
         'Es la **inspección** del paciente completo antes de ir por regiones: en segundos orienta si está grave, qué aparato está en juego y cómo vive su enfermedad.',
@@ -161,6 +179,18 @@ export const apunte: ApunteUnidad = {
             ['**Leonina**', 'Nódulos y pliegues engrosados', 'Lepra'],
           ],
         },
+        {
+          t: 'cuadro',
+          titulo: 'Estado de conciencia (Ortega p. 30)',
+          head: ['', 'Qué es', 'Cómo se evalúa'],
+          filas: [
+            ['**Definición (Hodara)**', '«Conocimiento que el sujeto posee de su **realidad perceptiva y emocional actual y de su pasado**, que le permite la **proyección ponderada al futuro** y que se caracteriza secundariamente por **actos significativos de conducta**.» (Argente: percepción de sí mismo y del ambiente y capacidad de reaccionar a estímulos.)', '—'],
+            ['**Nivel** (cuantitativo)', 'Estado de alerta; depende del **SARA** (sistema activador reticular ascendente, mesencefalopontino)', '**Vigilia → somnolencia → obnubilación → estupor → coma**'],
+            ['**Contenido** (cualitativo)', 'Calidad del pensamiento y la conducta; depende de los **hemisferios** (funciones superiores)', 'Diálogo: orientación **autopsíquica** (persona) y **alopsíquica** (tiempo y espacio)'],
+            ['**Lucidez**', 'Nivel y contenido normales', 'Vigil y **orientado en tiempo, espacio y persona (OTEP)**'],
+          ],
+        },
+        { t: 'final', docente: ORTEGA, q: 'Estado de conciencia (definición de Hodara).', a: 'Definir con **Hodara** (conocimiento de la realidad perceptiva y emocional actual y del pasado, que permite proyectarse al futuro y se expresa en actos significativos de conducta) o Argente, y separar los **dos componentes**: **nivel** (cuantitativo, **SARA**: vigilia, somnolencia, obnubilación, estupor, coma) y **contenido** (cualitativo, **hemisferios**: orientación autopsíquica y alopsíquica). Normal = **lucidez**: vigil y **OTEP**.' },
       ],
       oral: '«El examen físico general es la evaluación del paciente en su conjunto antes de examinarlo por regiones. Evalúo la conciencia, en su nivel y su contenido; la actitud, que es la relación de los segmentos entre sí; el decúbito, que puede ser activo indiferente, preferencial u obligado, o pasivo; la facies; la marcha; el hábito constitucional, longilíneo, mediolíneo o brevilíneo; el estado de nutrición con el índice de masa corporal, normal entre 18,5 y 24,9; y el de hidratación, por las mucosas y el signo del pliegue. Además piel y faneras, tejido celular subcutáneo, ganglios y SOMA, y los signos vitales.»',
       repreguntas: [
@@ -168,6 +198,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es un decúbito activo obligado? Dame un ejemplo.', a: 'El único en el que el paciente puede estar por su enfermedad: el ortopneico en la insuficiencia cardíaca o la plegaria mahometana en el derrame pericárdico.' },
         { q: '¿Cómo es la facies hipocrática?', a: 'Pálida, con sudor frío, ojos y sienes hundidos y nariz afilada: peritonitis grave o estado preagónico.' },
       ],
+      practica: {
+        choice: [
+          { q: 'El nivel de conciencia depende de:', opciones: ['Los hemisferios', 'El SARA (tronco)', 'El cerebelo', 'La médula'], ok: 1, por: 'El contenido depende de los hemisferios.' },
+          { q: 'Orientación alopsíquica:', opciones: ['En persona', 'En tiempo y espacio', 'Memoria remota', 'Lenguaje'], ok: 1, por: 'La autopsíquica es sobre sí mismo.' },
+          { q: 'Orden de profundidad creciente:', opciones: ['Estupor, somnolencia, coma', 'Somnolencia, obnubilación, estupor, coma', 'Obnubilación, coma, estupor', 'Coma, estupor'], ok: 1, por: 'Ortega.' },
+        ],
+        desarrollo: [
+          { q: 'Qué evaluás en la impresión general, en orden.', a: 'Ver el cuadro: conciencia, actitud, decúbito, facies, hábito, nutrición, hidratación.' },
+          { q: 'Definí conciencia y sus componentes.', a: 'Hodara/Argente; nivel y contenido.' },
+          { q: 'Decúbitos y facies que orientan.', a: 'Ver los cuadros.' },
+        ],
+      },
       fuentes: 'Apunte de Ortega, «Examen físico» pp. 30–46 y «Estados de nutrición» pp. 24–29 · Instituto Merlín, «Historia clínica» p. 7.',
     },
   ],

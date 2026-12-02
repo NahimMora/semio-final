@@ -1,5 +1,7 @@
 import type { ApunteUnidad } from './tipos';
 
+const VEGA = 'Dr. De la Vega';
+
 /*
  * Examen renal, orina e infección urinaria — apunte para el oral.
  * Base: apunte de Ortega («Examen físico nefrourológico» pp. 459–460, «Análisis de la orina y sedimento» pp. 415–417,
@@ -10,6 +12,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'ef-renal',
+      grupo: 'Examen renal y orina',
       titulo: 'Examen físico renal',
       porque: [
         'Los riñones son **retroperitoneales y profundos**: casi no se ven ni se palpan. Por eso se palpan **entre dos manos**, una adelante y otra en la **fosa lumbar** empujándolos hacia la primera (**peloteo**).',
@@ -38,10 +41,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué significa una puñopercusión dolorosa?', a: 'Pielonefritis, litiasis o tumor renal.' },
         { q: '¿Qué riñón se palpa normalmente?', a: 'El polo inferior del derecho, en personas delgadas.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Maniobra renal en decúbito dorsal con peloteo:', opciones: ['Israel', 'Guyon', 'Montenegro', 'Glénard'], ok: 1, por: 'Israel: lateral; Montenegro: ventral; Glénard: ptosis.' },
+          { q: 'Puñopercusión dolorosa:', opciones: ['Cistitis', 'Pielonefritis, litiasis o tumor renal', 'Prostatitis', 'Normal'], ok: 1, por: 'Por distensión o inflamación de la cápsula renal.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 459–460 · Argente-Álvarez, cap. 47.',
     },
     {
       tema: 'orina',
+      grupo: 'Examen renal y orina',
       titulo: 'Análisis de la orina',
       porque: [
         'El **glomérulo** filtra y el **túbulo** concentra. Por eso la **densidad** mide al túbulo, y lo que aparece en la orina (proteínas, hematíes deformados, cilindros) cuenta **dónde** está el daño.',
@@ -84,10 +95,19 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es la isostenuria?', a: 'Densidad fija ≈ 1,010: el riñón no concentra ni diluye (insuficiencia renal avanzada).' },
         { q: '¿Cómo diferenciás hematuria glomerular de la de vía urinaria?', a: 'Glomerular: hematíes dismórficos y cilindros hemáticos. Vía urinaria: isomórficos.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Isostenuria (densidad fija 1,010):', opciones: ['Diabetes insípida', 'Insuficiencia renal', 'Deshidratación', 'Normal'], ok: 1, por: 'Rango normal 1,001–1,035.' },
+          { q: 'Cilindros hemáticos:', opciones: ['Pielonefritis', 'Glomerulonefritis', 'NTA', 'IRC'], ok: 1, por: 'Leucocitarios: pielonefritis · epiteliales: NTA · céreos: IRC.' },
+          { q: 'Sedimento normal:', opciones: ['≤ 3 hematíes y ≤ 5 leucocitos por campo', '≤ 10 hematíes', 'Sin células', 'Cilindros granulosos'], ok: 0, por: 'Puede haber cilindros hialinos.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 415–417 · Argente-Álvarez, cap. 49-1.',
     },
     {
       tema: 'itu',
+      grupo: 'Examen renal y orina',
       titulo: 'Infecciones urinarias altas y bajas',
       porque: [
         'Casi siempre la infección **sube**: los gérmenes del intestino (**E. coli**) colonizan la uretra, llegan a la **vejiga** (cistitis) y pueden ascender por el uréter hasta el **riñón** (pielonefritis). La **uretra corta** explica por qué es más frecuente en mujeres jóvenes.',
@@ -107,6 +127,7 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'paso', titulo: 'Diagnóstico', text: 'Orina completa (**leucocituria**, nitritos, piocitos, cilindros leucocitarios en la pielonefritis) y **urocultivo** con antibiograma. **Bacteriuria asintomática**: ≥ 10⁵ en dos urocultivos, sin síntomas ni leucocituria; se trata solo en grupos de riesgo (**embarazadas**).' },
         { t: 'paso', titulo: 'Factores predisponentes', text: 'Sexo femenino (uretra corta), relaciones sexuales, embarazo, menopausia, **obstrucción** (litiasis, próstata), **reflujo vesicoureteral**, sonda vesical, diabetes.' },
+        { t: 'final', docente: VEGA, q: 'ITU (infección urinaria).', a: 'Definición (bacteriuria significativa **≥ 10⁵ UFC/mL**, o menos con síntomas y leucocituria) → etiología (vía **ascendente**, ***E. coli***; mujer por uretra corta; obstrucción, reflujo, embarazo, sonda) → clínica: **baja** (cistitis: **síndrome miccional** — disuria, polaquiuria, tenesmo, urgencia, dolor suprapúbico — **sin fiebre**) vs **alta** (pielonefritis: **fiebre > 38 °C**, escalofríos, dolor lumbar, **puñopercusión positiva**) → diagnóstico con **orina completa** (leucocituria, nitritos) y **urocultivo con antibiograma**.' },
       ],
       oral: '«La infección urinaria es la multiplicación de bacterias en el tracto urinario; se confirma con una bacteriuria significativa de 10⁵ unidades formadoras de colonias por mililitro, o menos si hay síntomas y leucocituria. La vía más frecuente es la ascendente y el germen principal, la Escherichia coli. Es más frecuente en la mujer por la uretra corta, y la favorecen la obstrucción, el reflujo, el embarazo y la sonda. La baja o cistitis se manifiesta con síndrome miccional —disuria, polaquiuria, tenesmo vesical, urgencia y dolor suprapúbico— sin fiebre. La alta o pielonefritis da fiebre mayor de 38, escalofríos, dolor lumbar y puñopercusión positiva, con leucocitosis. Se diagnostica con la orina completa, que muestra leucocituria y nitritos, y el urocultivo con antibiograma.»',
       repreguntas: [
@@ -114,6 +135,14 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cuál es la bacteriuria significativa?', a: '≥ 10⁵ UFC/ml.' },
         { q: '¿Cuándo se trata una bacteriuria asintomática?', a: 'En grupos de riesgo, sobre todo embarazadas.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Puñopercusión lumbar positiva con fiebre:', opciones: ['Cistitis', 'Pielonefritis (ITU alta)', 'Uretritis', 'Litiasis vesical'], ok: 1, por: 'La cistitis no da fiebre.' },
+          { q: 'Germen más frecuente de ITU:', opciones: ['Proteus', 'Escherichia coli', 'Klebsiella', 'Enterococo'], ok: 1, por: 'Vía ascendente.' },
+          { q: 'Bacteriuria significativa:', opciones: ['≥ 10³ UFC/mL siempre', '≥ 10⁵ UFC/mL', '≥ 10² UFC/mL', 'Cualquier germen'], ok: 1, por: 'Menos si hay síntomas y leucocituria.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 420–422 · Argente-Álvarez, cap. 48-5.',
     },
   ],

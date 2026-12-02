@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * dig-13: clase visual de la cirrosis y la hipertensión portal.
@@ -715,7 +714,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos,
   simulacroDesarrollos: ['dig13-d01', 'dig13-d02', 'dig13-d03', 'dig13-d04', 'dig13-d05'],
   anclas: {

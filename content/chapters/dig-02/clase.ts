@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * dig-02: clase visual. Jerarquía de fuentes:
@@ -1674,7 +1673,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   repaso: {
     src: 'media/dig-02/repaso-abdomen-agudo.mp4',
     poster: 'media/dig-02/repaso-abdomen-agudo.jpg',

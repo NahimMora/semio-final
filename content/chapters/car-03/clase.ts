@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * car-03 · «Para entenderlo»: valvulopatías.
@@ -46,6 +45,7 @@ const diapos: Diapositiva[] = [
         ],
       },
     ],
+    examen: { origen: 'final', docente: 'Dr. De la Vega', texto: '«Estenosis mitral y características del soplo».' },
     voz: [
       'En la estenosis mitral, casi siempre por fiebre reumática, la aurícula izquierda no logra vaciarse en el ventrículo.',
       'Su presión sube y se transmite hacia atrás, al pulmón: congestión, hipertensión pulmonar y al final falla del ventrículo derecho.',
@@ -95,6 +95,7 @@ const diapos: Diapositiva[] = [
         ],
       },
     ],
+    examen: { origen: 'final', docente: 'Dr. Ortega', texto: '«Signo de Quincke, de Müller, de Hill».' },
     voz: [
       'En la insuficiencia aórtica, la válvula no cierra y en cada diástole la sangre vuelve de la aorta al ventrículo.',
       'El ventrículo recibe ese volumen extra, se dilata y eyecta muchísima sangre: la presión sistólica sube y la diastólica cae. La presión diferencial es amplia.',
@@ -119,7 +120,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'c3', label: 'Valvulopatías', tone: 'rose', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

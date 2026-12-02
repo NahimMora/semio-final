@@ -1,5 +1,7 @@
 import type { ApunteUnidad } from './tipos';
 
+const ORT_ = 'Dr. Ortega';
+
 /*
  * Ictericia, cirrosis, hipertensión portal y ascitis — apunte para el oral.
  * Base: Merlín («Ictericia», «Cirrosis», «Hipertensión portal») y apunte de Ortega («Cirrosis e hipertensión portal»
@@ -10,6 +12,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'ictericia',
+      grupo: 'Ictericia',
       titulo: 'Ictericia',
       porque: [
         'La bilirrubina sale de la **hemoglobina**. La **indirecta** (no conjugada) viaja pegada a la albúmina, **no se filtra** por el riñón; el hígado la **conjuga** y la vuelve **directa** (hidrosoluble), que se excreta por la bilis y **sí pasa a la orina**.',
@@ -32,6 +35,19 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'clave', titulo: 'Ley de Courvoisier-Terrier', items: ['**Ictericia progresiva + pérdida de peso + vesícula palpable no dolorosa** → obstrucción **neoplásica** (cabeza de páncreas), no litiásica.'] },
         { t: 'paso', titulo: 'Anamnesis y examen', text: 'Edad y sexo, comienzo (brusco: hepatitis, colecistitis; insidioso: cirrosis, cáncer), alcohol, fármacos, hábitos sexuales, fiebre, dolor, **prurito**, **color de orina y heces**. Examen: escleróticas, lesiones de rascado, **estigmas de cirrosis**, hígado, bazo, vesícula, ganglio de Virchow.' },
+        {
+          t: 'cuadro',
+          titulo: 'Hiperbilirrubinemias hereditarias (Ortega) — preguntas del Dr. Ortega',
+          head: ['Síndrome', 'Defecto', 'Bilirrubina'],
+          filas: [
+            ['**Gilbert**', 'Alteración en la **captación** (la forma más común)', '**Indirecta**'],
+            ['**Crigler-Najjar**', 'Alteración en la **conjugación**', '**Indirecta**'],
+            ['**Dubin-Johnson**', 'Alteración en la **excreción**', '**Directa**'],
+            ['**Rotor**', 'Alteración en la **excreción**', '**Directa**'],
+          ],
+        },
+        { t: 'ojo', text: 'En la lista de preguntas figura «Rotor: insuficiencia hepática/cirrosis», pero en el apunte de Ortega el **Rotor** está junto al Dubin-Johnson como **alteración de la excreción** (bilirrubina directa). Usá la versión del apunte.' },
+        { t: 'final', docente: ORT_, q: 'Ictericia: síndromes de Gilbert, Crigler-Najjar, Dubin-Johnson y Rotor. Ley de Courvoisier-Terrier. Signo de Bard y Pick.', a: 'Encuadrar en la clasificación de Ortega: **predominio indirecta** — prehepática (hemólisis) y hepática por **captación** (**Gilbert**, la más común) o **conjugación** (**Crigler-Najjar**); **predominio directa** — hepática por **excreción** (**Dubin-Johnson**, **Rotor**), colestasis intrahepática, y poshepática (obstructiva). **Courvoisier-Terrier**: «toda ictericia progresiva de varios meses con **vesícula palpable no dolorosa** y gran pérdida de peso es **cáncer de cabeza de páncreas** hasta que se demuestre lo contrario»; la litiasis no distiende la vesícula porque su pared está fibrosada. **Bard y Pick**: **vesícula palpable no dolorosa** en un paciente **ictérico** por **obstrucción mecánica** de la vía biliar (Ortega).' },
       ],
       oral: '«La ictericia es la coloración amarilla de piel, mucosas y escleróticas cuando la bilirrubina supera 2 miligramos por decilitro. La bilirrubina indirecta viaja unida a la albúmina y no se filtra; el hígado la conjuga en directa, que es hidrosoluble y pasa a la orina. Se clasifica en prehepática, por hemólisis, con bilirrubina indirecta, sin coluria y con heces hipercólicas; hepática o hepatocelular, por hepatitis, cirrosis o fármacos, con coluria; y poshepática u obstructiva, por litiasis o cáncer de páncreas, con bilirrubina directa, coluria, acolia y prurito. La ley de Courvoisier-Terrier dice que una ictericia progresiva con vesícula palpable e indolora sugiere un cáncer de cabeza de páncreas. En la anamnesis busco edad, comienzo, alcohol, fármacos, prurito y el color de la orina y las heces.»',
       repreguntas: [
@@ -39,10 +55,19 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es la acolia y qué indica?', a: 'Heces blancas, color masilla: la bilis no llega al intestino (obstrucción).' },
         { q: '¿Qué dice la ley de Courvoisier-Terrier?', a: 'Ictericia progresiva con vesícula palpable no dolorosa: obstrucción neoplásica (cabeza de páncreas).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Síndrome de Gilbert:', opciones: ['Defecto de excreción, BD', 'Defecto de captación, BI', 'Defecto de conjugación grave', 'Obstrucción biliar'], ok: 1, por: 'Crigler-Najjar: conjugación.' },
+          { q: 'Ictericia progresiva + vesícula palpable indolora + adelgazamiento:', opciones: ['Litiasis coledociana', 'Cáncer de cabeza de páncreas', 'Hepatitis', 'Hemólisis'], ok: 1, por: 'Courvoisier-Terrier.' },
+          { q: 'Coluria indica aumento de:', opciones: ['Bilirrubina indirecta', 'Bilirrubina directa', 'Urobilinógeno solamente', 'Hemoglobina'], ok: 1, por: 'La directa es hidrosoluble y se filtra.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Ictericia» · Argente-Álvarez, cap. 13.',
     },
     {
       tema: 'cirrosis',
+      grupo: 'Cirrosis e hipertensión portal',
       titulo: 'Cirrosis',
       porque: [
         'Una agresión crónica (alcohol, virus) destruye hepatocitos; el hígado se repara con **fibrosis** y **nódulos de regeneración** que deforman su arquitectura.',
@@ -82,10 +107,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué significa un Child C?', a: '10–15 puntos: cirrosis descompensada con indicación de trasplante.' },
         { q: '¿Por qué un cirrótico tiene ginecomastia y arañas vasculares?', a: 'El hígado no degrada los estrógenos (hiperestrogenismo).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Child-Pugh C:', opciones: ['≤ 6', '7–9', '10–15', '> 20'], ok: 2, por: 'BATEA; C: evaluar trasplante.' },
+          { q: 'Estigma de cirrosis:', opciones: ['Xantelasma', 'Arañas vasculares', 'Exoftalmia', 'Coiloniquia'], ok: 1, por: 'Más eritema palmar, ginecomastia, Dupuytren.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Cirrosis» · Apunte de Ortega, pp. 393–396 · Clase de Ortega, cirrosis 2 (07:04) · Argente-Álvarez, cap. 42-13.',
     },
     {
       tema: 'htp',
+      grupo: 'Cirrosis e hipertensión portal',
       titulo: 'Síndrome de hipertensión portal',
       porque: [
         'La sangre del intestino y el bazo pasa por la **vena porta** al hígado. Si encuentra resistencia (la cirrosis es la causa más común), la presión sube **hacia atrás**: el **bazo** se agranda y se abren **atajos** hacia las venas cavas, que se dilatan como **várices**.',
@@ -122,10 +155,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Por qué aparecen várices esofágicas?', a: 'Se dilatan las anastomosis portosistémicas del esófago para descomprimir la porta.' },
         { q: '¿Qué es el hiperesplenismo?', a: 'El bazo agrandado secuestra células: pancitopenia.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Hipertensión portal:', opciones: ['> 5 mmHg', '> 12 mmHg', '> 25 mmHg', '> 40 mmHg'], ok: 1, por: 'Intrahepática: cirrosis; poshepática: Budd-Chiari.' },
+          { q: 'Consecuencia de la HTP:', opciones: ['Cabeza de medusa', 'Courvoisier', 'Murphy', 'Cullen'], ok: 0, por: 'Várices, esplenomegalia, ascitis, encefalopatía.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Hipertensión portal» · Apunte de Ortega, pp. 397–398 · Clase de Ortega, HTP 2 · Argente-Álvarez, cap. 42-13.',
     },
     {
       tema: 'ascitis',
+      grupo: 'Ascitis',
       titulo: 'Ascitis',
       porque: [
         'En la cirrosis, la presión de los **sinusoides** empuja líquido fuera del hígado más rápido de lo que la linfa lo drena, y cae a la cavidad. Además se **dilatan las arterias esplácnicas**: el riñón «cree» que falta volumen y **retiene sodio y agua**, que alimenta la ascitis.',
@@ -144,16 +185,25 @@ export const apunte: ApunteUnidad = {
             ['**Témpano**', 'Depresión brusca: la víscera rebota como hielo en un vaso'],
           ],
         },
+        { t: 'final', docente: ORT_, q: 'Ascitis.', a: 'Definición (líquido libre en el peritoneo **> 100 mL**) → causas (**80 % hipertensión portal por cirrosis**) → mecanismo (presión sinusoidal ↑ + vasodilatación esplácnica → retención renal de Na y agua) → examen: abdomen distendido, **flancos abombados**, ombligo evertido; **matidez de concavidad superior** que **se desplaza** con el decúbito; **onda ascítica** y **signo del témpano** → paracentesis y estudio del líquido (GASA).' },
       ],
       oral: '«La ascitis es la acumulación patológica de líquido en la cavidad peritoneal, más de 100 mililitros. El 80 % se debe a hipertensión portal por cirrosis: la presión sinusoidal hace que el líquido escape y la vasodilatación esplácnica hace que el riñón retenga sodio y agua. Al examen el abdomen está distendido, con flancos abombados u ombligo evertido; a la percusión hay matidez de concavidad superior que se desplaza al cambiar de decúbito; y la confirmo con la onda ascítica y el signo del témpano. Busco además estigmas de cirrosis y edemas.»',
       repreguntas: [
         { q: '¿Cómo diferenciás ascitis de un quiste de ovario gigante por percusión?', a: 'Ascitis: matidez cóncava hacia arriba y desplazable. Quiste o globo vesical: matidez convexa.' },
         { q: '¿Qué es la matidez desplazable?', a: 'La matidez de los flancos se mueve al rotar al paciente: el líquido libre se desplaza.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Causa más frecuente de ascitis:', opciones: ['Carcinomatosis', 'Hipertensión portal por cirrosis', 'TBC peritoneal', 'Insuficiencia cardíaca'], ok: 1, por: '≈ 80 %.' },
+          { q: 'Matidez de la ascitis libre:', opciones: ['Convexidad superior fija', 'Concavidad superior que se desplaza con el decúbito', 'Solo periumbilical', 'Timpanismo en flancos'], ok: 1, por: 'La convexidad superior sugiere globo vesical o tumor.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 358–359 y 398–399 · Instituto Merlín, «Hipertensión portal».',
     },
     {
       tema: 'liquido-ascitico',
+      grupo: 'Ascitis',
       titulo: 'Examen del líquido ascítico',
       porque: [
         'El **GASA** compara la albúmina de la sangre con la del líquido. Si el líquido salió **empujado por presión** (porta), sale **pobre en albúmina**: la diferencia es grande (≥ 1,1). Si salió por un peritoneo **inflamado o tumoral**, sale **rico en proteínas**: la diferencia es chica.',
@@ -179,6 +229,13 @@ export const apunte: ApunteUnidad = {
         { q: '¿Con qué valor diagnosticás una PBE?', a: 'PMN ≥ 250/mm³ en el líquido ascítico.' },
         { q: '¿Por qué el GASA es alto en la hipertensión portal?', a: 'El líquido sale por presión y es pobre en albúmina: la diferencia con la sangre es grande.' },
       ],
+      practica: {
+        choice: [
+          { q: 'GASA ≥ 1,1:', opciones: ['Carcinomatosis', 'Hipertensión portal', 'TBC', 'Pancreatitis'], ok: 1, por: '< 1,1: otra causa.' },
+          { q: 'PBE:', opciones: ['PMN ≥ 250/mm³', 'Leucocitos > 50', 'Proteínas > 3', 'Glucosa alta'], ok: 0, por: 'Peritonitis bacteriana espontánea.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 399–400 · Clase de Ortega, HTP 2 (18:49) · Instituto Merlín, «Hipertensión portal».',
     },
   ],

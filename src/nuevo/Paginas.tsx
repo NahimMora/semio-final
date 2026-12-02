@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom';
 import { CRONOGRAMA, FECHA_FINAL, type Bloque, type Dia } from '@content/final/cronograma';
 import { BOLILLERO } from '@content/final/bolillero';
@@ -7,14 +7,13 @@ import { UNIDADES, UNIDAD_POR_ID, UNIDAD_DE_TEMA, type Unidad } from '@content/f
 import { findChapter } from '@content/curriculum';
 import { Icon } from '@/components/Icon';
 import { Rich } from '@/components/Rich';
-import { VideoPlayer } from '@/components/VideoPlayer';
 import { Visor } from '@/clase/Visor';
 import { diasEntre, fechaLarga, hoyISO, setBloque, useFinal } from '@/final/store';
 import { textoBolillasDe } from '@/final/ui';
 import { armarFicha, fichaDelDia } from '@/final/ficha';
 import { cargarClase, tieneApunte, useApunte } from '@/oral/apuntes';
 import type { PlanClase } from '@/clase/tipos';
-import { IntroUnidad, NoOlvidar, TemaOral } from '@/oral/Render';
+import { IntroUnidad, NoOlvidar, TemaOral, GrupoTitulo } from '@/oral/Render';
 import '@/styles/clase.css';
 import '@/styles/nuevo.css';
 
@@ -229,7 +228,7 @@ function Entender({ u, porques }: { u: Unidad; porques?: { t: string; p: string 
   if (!u.clases.length)
     return (
       <>
-        <p className="nx-aviso">El video y las diapositivas de esta unidad todavía no están hechos. Se generan siguiendo el cronograma.</p>
+        <p className="nx-aviso">Las diapositivas de esta unidad todavía no están hechas. Se generan siguiendo el cronograma.</p>
         {porques?.length ? <Porques porques={porques} /> : null}
       </>
     );
@@ -245,11 +244,6 @@ function Entender({ u, porques }: { u: Unidad; porques?: { t: string; p: string 
               {x.title}
             </a>
           ))}
-        </div>
-      )}
-      {c?.clase?.video && (
-        <div className="nx-video">
-          <VideoPlayer video={c.clase.video} title={c.title} />
         </div>
       )}
       {c?.clase && (
@@ -320,8 +314,11 @@ function Oral({ u, apunte }: { u: Unidad; apunte: ReturnType<typeof useApunte> }
         </nav>
       )}
       <IntroUnidad a={apunte} />
-      {apunte.temas.map((t) => (
-        <TemaOral key={t.tema} t={t} />
+      {apunte.temas.map((t, k) => (
+        <Fragment key={t.tema}>
+          {t.grupo && t.grupo !== apunte.temas[k - 1]?.grupo && <GrupoTitulo grupo={t.grupo} />}
+          <TemaOral t={t} />
+        </Fragment>
       ))}
       <NoOlvidar a={apunte} />
       <div className="nx-fila" style={{ marginTop: 20 }}>
@@ -419,7 +416,7 @@ export function ApuntesNuevo() {
     <main className="nx-main">
       <h1>Apuntes</h1>
       <p className="nx-tenue" style={{ marginTop: 8 }}>
-        Un apunte por sistema para imprimir y memorizar: A4 horizontal, azul y rosa. Cada tema empieza con «Para entenderlo» y el sistema termina con «Lo que no te podés olvidar».
+        Un apunte por sistema para imprimir y memorizar: A4 vertical, azul y rosa. Cada tema empieza con «Para entenderlo» y el sistema termina con «Lo que no te podés olvidar».
       </p>
       {[1, 2].map((era) => (
         <section key={era} className="nx-sis">

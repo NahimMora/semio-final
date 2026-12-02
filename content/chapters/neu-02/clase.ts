@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * neu-02: clase visual de los motivos de consulta neurológicos II.
@@ -639,7 +638,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos,
   simulacroDesarrollos: ['neu02-d01', 'neu02-d02', 'neu02-d03', 'neu02-d04'],
   anclas: {

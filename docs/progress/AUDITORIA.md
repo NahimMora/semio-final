@@ -31,3 +31,14 @@ Respaldo del código: etiqueta git `v1-antes-reestructuracion`. El progreso guar
 | Resto de ERA 1 (signos, vitales, cabeza y cuello, respiratorio, cardio, anemia) | falta | falta |
 | ERA 2 (digestivo, renal, neuro, SOMA) | clases visuales existentes | falta el apunte conciso (mientras tanto, enlace al capítulo anterior) |
 | Apuntes PDF por sistema | — | formato nuevo, se genera a medida que cada sistema queda completo |
+
+## Auditoría del 02/12/2026: qué se contrastó con las fuentes y qué no
+
+| Material | Estado |
+|---|---|
+| Respiratorio (examen y síndromes) | Contrastado con Ortega, Argente, Merlín (PDF y clases grabadas de asma, EPOC y derrame, usadas en la sesión anterior) y Marcelo. Clases de Merlín de neumonía, neumotórax, atelectasia y semiología respiratoria 1–3: **revisadas por extractos** (no leídas completas); no aportan datos nuevos al apunte. |
+| HTA e IC | Contrastado con Ortega pp. 169–195, Argente cuadro 30-2-7, Merlín PDF 4 y 5, Marcelo (HTA, fotos IC). |
+| Examen cardiovascular, valvulopatías, ángor | Preguntas de final contrastadas con Ortega (pp. 143–162, 171–172) y Argente (cap. 29); el resto del apunte no se volvió a leer contra las fuentes. |
+| HC, signos, vitales, cabeza y cuello | Preguntas de final contrastadas con Argente (cap. 1 y 6), Merlín PDF 1–2, Ortega (disnea, edema, cianosis, conciencia, ganglios, tiroides). |
+| ERA 2 (digestivo, renal, neuro, SOMA) | Preguntas de final contrastadas con Ortega y Argente (Kernig, maniobras hepáticas, ictericia). Los choice se armaron desde el «No olvidar» de cada apunte. **No** se volvieron a escuchar las grabaciones de Ortega de la ERA 2 en esta revisión. |
+| Apunte de Marcelo | Solo las diapositivas con texto y las fotos con OCR legible; varias diapositivas son imágenes sin texto. |

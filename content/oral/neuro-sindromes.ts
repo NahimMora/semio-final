@@ -1,5 +1,7 @@
 import type { ApunteUnidad } from './tipos';
 
+const VEGA = 'Dr. De la Vega';
+
 /*
  * Síndromes motores — apunte para el oral.
  * Base: apunte de Ortega («Síndrome piramidal» pp. 489–492, «Síndrome extrapiramidal» pp. 493–496,
@@ -29,6 +31,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'sx-piramidal',
+      grupo: 'Síndromes motores',
       titulo: 'Síndrome piramidal (primera motoneurona)',
       porque: [
         'La vía piramidal **manda** el movimiento voluntario y **frena** los reflejos. Al lesionarse se pierde la fuerza y se **liberan** los reflejos: hiperreflexia, clonus, Babinski y espasticidad.',
@@ -58,6 +61,7 @@ export const apunte: ApunteUnidad = {
           ],
         },
         { t: 'ojo', text: 'Ortega: «Si yo le pregunto el examen físico de un paciente con síndrome piramidal, me tienen que decir todo eso», y la **hemiplejía alterna** (lesión en el tronco) «es pregunta de examen».' },
+        { t: 'final', docente: VEGA, q: 'Síndrome piramidal.', a: 'Lesión de la **primera motoneurona** (ACV, tumor, trauma). **Paresia o plejía contralateral**, **espasticidad** (signo de la **navaja**; fláccida al inicio), **hiperreflexia** con **clonus**, **abolición de cutaneoabdominales y cremasteriano**, **Babinski**, sincinesias, sin atrofia (salvo por desuso). Hemiplejía: brazo en flexión, pierna en extensión, **marcha en guadaña**, **parálisis facial central**. **Directa** (hemisférica) vs **alterna** (par craneal homolateral + hemiplejía contralateral: tronco — **Weber**, **Millard-Gubler**). Comparar con la **segunda motoneurona** (flaccidez, arreflexia, atrofia, fasciculaciones).' },
       ],
       oral: '«El síndrome piramidal es la lesión de la primera motoneurona en cualquier punto de su recorrido, sobre todo por ACV, tumores o traumatismos. Se caracteriza por paresia o plejía contralateral, espasticidad con signo de la navaja —al principio es fláccida—, hiperreflexia profunda con clonus, abolición de los reflejos cutaneoabdominales y cremasteriano, signo de Babinski y sincinesias, sin atrofia salvo por desuso. La hemiplejía espástica tiene el brazo en flexión, la pierna en extensión, marcha en guadaña y parálisis facial central. Si es directa, la lesión es hemisférica; si es alterna —un par craneal del mismo lado y hemiplejía del lado opuesto, como el síndrome de Weber o el de Millard-Gubler— la lesión está en el tronco encefálico.»',
       repreguntas: [
@@ -65,10 +69,19 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué es una hemiplejía alterna?', a: 'Par craneal homolateral + hemiplejía contralateral: lesión del tronco (Weber, Millard-Gubler).' },
         { q: '¿Cómo es el tono al principio de un ACV?', a: 'Fláccido; después se vuelve espástico.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Signo de primera motoneurona:', opciones: ['Fasciculaciones', 'Babinski', 'Atrofia precoz', 'Arreflexia'], ok: 1, por: 'Los otros son de segunda motoneurona.' },
+          { q: 'Hemiplejía alterna:', opciones: ['Lesión cortical', 'Par craneal homolateral + hemiplejía contralateral: tronco', 'Lesión medular', 'Lesión periférica'], ok: 1, por: 'Weber (III), Millard-Gubler (VI-VII).' },
+          { q: 'Espasticidad piramidal:', opciones: ['En rueda dentada', 'En navaja', 'Plástica', 'Ausente'], ok: 1, por: 'La rueda dentada es extrapiramidal (Parkinson).' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 489–492 · Clase de Ortega, reunión del 24/10 (13:57, 33:12).',
     },
     {
       tema: 'segunda-motoneurona',
+      grupo: 'Síndromes motores',
       titulo: 'Síndrome de segunda motoneurona',
       porque: [
         'La 2.ª motoneurona es **la última vía** hacia el músculo y parte del **arco reflejo**. Si se lesiona, el músculo queda **sin orden, sin tono y sin trofismo**: la «**triple A**».',
@@ -80,10 +93,17 @@ export const apunte: ApunteUnidad = {
       ],
       oral: '«El síndrome de la segunda motoneurona es la lesión de la neurona del asta anterior, de los núcleos de los pares craneales, de la raíz o del nervio. Produce una parálisis fláccida en el territorio afectado con la triple A: atonía, arreflexia y atrofia, más fasciculaciones, y sin signo de Babinski. Se ve en la poliomielitis, la ELA, las radiculopatías, las polineuropatías y el Guillain-Barré. Se diferencia del piramidal, que tiene espasticidad, hiperreflexia, Babinski y no tiene atrofia.»',
       repreguntas: [{ q: '¿Qué es la triple A?', a: 'Atonía, arreflexia y atrofia: segunda motoneurona.' }],
+      practica: {
+        choice: [
+          { q: 'Segunda motoneurona:', opciones: ['Espasticidad e hiperreflexia', 'Atonía, arreflexia, atrofia y fasciculaciones', 'Babinski', 'Clonus'], ok: 1, por: 'Triple A; sin Babinski.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 507–509.',
     },
     {
       tema: 'parkinson',
+      grupo: 'Síndromes extrapiramidal y cerebeloso',
       titulo: 'Síndrome extrapiramidal hipertónico-hipocinético (Parkinson)',
       porque: [
         'En la **sustancia negra** mueren las neuronas que fabrican **dopamina**; en los núcleos de la base predomina la **acetilcolina**. Resultado: movimientos **lentos y pobres** (hipocinesia), **rigidez** y **temblor**.',
@@ -100,10 +120,18 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué estructura se lesiona?', a: 'La sustancia negra (pars compacta): falta dopamina.' },
         { q: '¿Cómo diferenciás el temblor parkinsoniano del cerebeloso?', a: 'Parkinson: de reposo. Cerebeloso: intencional (al moverse).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Tríada del Parkinson:', opciones: ['Ataxia, dismetría, nistagmo', 'Bradicinesia, rigidez en rueda dentada, temblor de reposo', 'Paresia, espasticidad, Babinski', 'Cefalea, vómitos, papiledema'], ok: 1, por: 'Lesión de la sustancia negra.' },
+          { q: 'Temblor del Parkinson:', opciones: ['Intencional', 'De reposo', 'Postural fino', 'Aleteo'], ok: 1, por: 'El intencional es cerebeloso.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 493–496 · Clase de Ortega, reunión del 24/10 (1:02:37).',
     },
     {
       tema: 'sx-cerebeloso',
+      grupo: 'Síndromes extrapiramidal y cerebeloso',
       titulo: 'Síndrome cerebeloso',
       porque: [
         'El cerebelo **mide y coordina** el movimiento y regula el tono. Si falla, el movimiento sale **mal medido** (dismetría), **descompuesto** (asinergia) y **temblando al acercarse al objetivo** (temblor intencional), con **hipotonía**.',
@@ -132,6 +160,12 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cómo es el Romberg en el cerebeloso?', a: 'Negativo: ya es inestable con los ojos abiertos.' },
         { q: '¿Qué es la dismetría?', a: 'Error en la medida del movimiento: se pasa o no llega (índice-nariz).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Síndrome cerebeloso:', opciones: ['Romberg positivo', 'Dismetría, adiadococinesia, temblor intencional, marcha de ebrio', 'Rueda dentada', 'Babinski'], ok: 1, por: 'Romberg negativo.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, p. 488 · Clases de Ortega, Síndromes del SN 4 (18:21) y reunión del 24/10.',
     },
   ],

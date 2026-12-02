@@ -1,12 +1,12 @@
-/* Apunte impreso: A4 horizontal, dos columnas, azul y rosa, sin depender de tinta negra (texto azul marino). */
-@page { size: A4 landscape; margin: 11mm 12mm 13mm; }
+/* Apunte impreso: A4 VERTICAL, dos columnas con cuadros a todo el ancho, azul y rosa (texto azul marino). */
+@page { size: A4 portrait; margin: 9mm 9mm 11mm; }
 html[data-tema='impreso'], html[data-tema='impreso'] body { background: #fff; }
 .pr {
   --ap-fondo: #ffffff; --ap-tinta: #1b2a4e; --ap-tinta-2: #4f5f86; --ap-azul: #2c5fb0; --ap-rosa: #c2436e; --ap-lila: #6c4fb0;
   --nx-tinta: #1b2a4e; --nx-tinta-2: #4f5f86; --nx-tinta-3: #7482a3; --nx-azul: #2c5fb0; --nx-azul-2: #234c8f; --nx-rosa: #c2436e; --nx-rosa-2: #9c2d55; --nx-oro: #8a5d00; --nx-capa: #f2f6fd; --nx-capa-2: #e6eefb; --nx-linea: #cfdaf0;
-  font: 10pt/1.38 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  font: 8.9pt/1.32 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
   color: #1b2a4e;
-  max-width: 277mm;
+  max-width: 192mm;
   margin: 0 auto;
 }
 .pr b, .pr strong { color: #13234a; }
@@ -17,7 +17,7 @@ html[data-tema='impreso'], html[data-tema='impreso'] body { background: #fff; }
 .pr-como { font-size: 9.5pt; color: #4f5f86; margin: 0; }
 
 /* Cada tema arranca en página nueva y fluye en dos columnas: el orden de lectura es columna izquierda → derecha. */
-.pr-tema { column-count: 2; column-gap: 9mm; column-rule: 1px solid #e4eaf6; break-before: page; }
+.pr-tema { column-count: 2; column-gap: 6mm; column-rule: 1px solid #e4eaf6; break-before: page; }
 .pr-tema:first-of-type { break-before: auto; }
 .pr .ap-tema { padding: 0; border: 0; }
 .pr .ap-tema__head { column-span: all; display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #2c5fb0; margin-bottom: 3mm; padding-bottom: 1mm; }
@@ -31,11 +31,11 @@ html[data-tema='impreso'], html[data-tema='impreso'] body { background: #fff; }
 .pr .ap-paso h4 { break-after: avoid; }
 .pr .ap-paso p { margin: 0; }
 .pr .ap-paso ul, .pr .ap-paso ol, .pr .ap-clave ul, .pr .ap-mani ol { margin: 0; padding-left: 5mm; }
-.pr .ap-cuadro { margin: 0 0 3mm; }
+.pr .ap-cuadro { margin: 0 0 2.5mm; column-span: all; }
 .pr .ap-cuadro tr, .pr .ap-cuadro h4 { break-inside: avoid; break-after: avoid-column; }
 .pr .ap-cuadro tr { break-after: auto; }
 .pr .ap-scroll { overflow: visible; border: 0; }
-.pr .ap-cuadro table { width: 100%; min-width: 0; border-collapse: collapse; font-size: 9.3pt; }
+.pr .ap-cuadro table { width: 100%; min-width: 0; border-collapse: collapse; font-size: 8.4pt; }
 .pr .ap-cuadro th { background: #234c8f; color: #fff; text-align: left; padding: 1.2mm 2mm; font-size: 8pt; text-transform: uppercase; letter-spacing: 0.04em; }
 .pr .ap-cuadro td { border-bottom: 1px solid #d9e3f4; padding: 1.3mm 2mm; vertical-align: top; }
 .pr .ap-cuadro tr:nth-child(even) td { background: #f6f9fe; }
@@ -62,3 +62,34 @@ html[data-tema='impreso'], html[data-tema='impreso'] body { background: #fff; }
 .pr-tema.pr-final { break-before: auto; margin-top: 7mm; padding-top: 4mm; border-top: 3px solid #c2436e; }
 .pr .ap-ilus__v { display: none !important; } .pr .ap-ilus__h { display: block !important; }
 .pr-intro { break-before: page; } .pr-intro .ap-cuadro table { font-size: 9pt; } .pr-intro .ap-tema__head { margin-bottom: 3mm; }
+
+/* ── Formato de 9 pasos (02/12) ── */
+.pr .ap-sec { column-span: none; display: flex; align-items: center; gap: 1.6mm; font-size: 8.4pt; color: #c2436e; border-bottom: 1px solid #f0c9d6; padding-bottom: .6mm; margin: 2.4mm 0 1.4mm; break-after: avoid; }
+.pr .ap-sec__n { display: inline-grid; place-items: center; width: 4.2mm; height: 4.2mm; border-radius: 50%; background: #c2436e; color: #fff; font-size: 7.5pt; }
+.pr .ap-def { font-size: 9.6pt; margin-bottom: 2mm; }
+.pr .ap-paso, .pr .ap-clave, .pr .ap-ojo, .pr .ap-ejemplo, .pr .ap-oral { margin-bottom: 2mm; }
+.pr .ap-final { border: 1.5px solid #2c5fb0; border-radius: 2.5mm; padding: 1.8mm 2.6mm; margin: 0 0 2mm; break-inside: avoid; background: #f2f6fd; }
+.pr .ap-final__doc { font-size: 7.4pt; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: #2c5fb0; display: inline-block; padding: .3mm 1.8mm; border-radius: 1.5mm; margin-bottom: 1mm; }
+.pr .ap-final p { margin: 0 0 .8mm; }
+.pr .ap-final__q { font-weight: 700; color: #234c8f; }
+.pr .ap-valores { margin: 0 0 2mm; break-inside: avoid; }
+.pr .ap-valores dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .4mm 2.5mm; }
+.pr .ap-valores dl > div { display: contents; }
+.pr .ap-valores dt { font-weight: 700; color: #234c8f; }
+.pr .ap-valores dd { margin: 0; }
+.pr .ap-proc { background: #f6f9fe; border-radius: 2mm; padding: 1.8mm 2.6mm; margin: 0 0 2mm; break-inside: avoid; }
+.pr .ap-proc ol, .pr .ap-proc ul { margin: 0; padding-left: 4.5mm; }
+.pr .ap-proc__int { margin-top: 1mm !important; border-top: 1px dotted #c5d3ee; padding-top: 1mm; }
+.pr .ap-practica { column-span: all; columns: 2; column-gap: 6mm; border-top: 2px dashed #c2436e; margin-top: 2.5mm; padding-top: 1.5mm; }
+.pr .ap-practica__tit { column-span: all; color: #c2436e; font-size: 9pt; }
+.pr .ap-practica h5 { font-size: 7.8pt; text-transform: uppercase; letter-spacing: .06em; color: #2c5fb0; margin: 1.5mm 0 .8mm; break-after: avoid; }
+.pr .ap-choice-pr { margin: 0; padding-left: 4.5mm; font-size: 8.2pt; }
+.pr .ap-choice-pr > li { break-inside: avoid; margin-bottom: 1mm; }
+.pr .ap-choice-pr ol { margin: .3mm 0 0; padding-left: 4mm; }
+.pr .ap-claves { font-size: 7.6pt; color: #4f5f86; margin: 1mm 0; }
+.pr .ap-des { font-size: 8.2pt; margin: 0 0 1.2mm; break-inside: avoid; }
+.pr .ap-doc { font-size: 7pt; font-weight: 800; color: #fff; background: #c2436e; border-radius: 1.2mm; padding: .2mm 1.4mm; }
+.pr-grupo { break-before: page; }
+.pr-grupo + .pr-tema { break-before: auto; }
+.pr .ap-grupo { font: 800 15pt/1 'Big Shoulders Display Variable', 'Arial Narrow', sans-serif; color: #fff; background: #234c8f; padding: 2mm 3mm; border-radius: 2mm; margin: 0 0 3mm; text-transform: uppercase; letter-spacing: .04em; }
+.pr .ap-tema__head h3 { font-size: 17pt; }

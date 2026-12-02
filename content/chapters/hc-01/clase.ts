@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * hc-01 · «Para entenderlo»: diapositivas y video (voz de Tomás).
@@ -228,7 +227,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'hc', label: 'Historia clínica', tone: 'sky', hijos: [] }] },
   fisio,
   teoria,
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

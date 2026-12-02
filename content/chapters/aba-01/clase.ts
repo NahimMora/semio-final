@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * aba-01 · «Para entenderlo»: abdomen agudo y peritonitis.
@@ -94,7 +93,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'aa', label: 'Abdomen agudo', tone: 'sky', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

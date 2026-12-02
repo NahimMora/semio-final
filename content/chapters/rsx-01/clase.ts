@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * rsx-01 · «Para entenderlo»: nefrótico, nefrítico, IRA y ERC.
@@ -90,7 +89,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'rs', label: 'Síndromes renales', tone: 'sky', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

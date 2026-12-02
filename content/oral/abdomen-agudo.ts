@@ -10,6 +10,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'abdomen-agudo',
+      grupo: 'Abdomen agudo',
       titulo: 'Paciente con dolor abdominal agudo',
       porque: [
         'Hay tres dolores. El **visceral** viene del órgano (distensión, isquemia, inflamación): llega por fibras C, es **vago, mal localizado, en la línea media**, con náuseas y sudoración. El **somático** viene del **peritoneo parietal**: es **preciso, localizado** y empeora al moverse. El **referido** se siente lejos del órgano porque sus nervios entran al mismo segmento medular.',
@@ -50,10 +51,19 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué abdomen agudo sospechás con dolor intenso y un abdomen blando?', a: 'El vascular: isquemia mesentérica (dolor desproporcionado al examen).' },
         { q: '¿Qué pedís siempre en una mujer en edad fértil con dolor abdominal?', a: 'Prueba de embarazo (embarazo ectópico).' },
       ],
+      practica: {
+        choice: [
+          { q: 'Dolor desproporcionado con abdomen blando:', opciones: ['Perforativo', 'Vascular (isquemia mesentérica)', 'Obstructivo', 'Inflamatorio'], ok: 1, por: 'Los signos aparecen cuando se necrosa.' },
+          { q: 'Abdomen en tabla, silencio y Jobert:', opciones: ['Obstructivo', 'Perforativo', 'Hemorrágico', 'Vascular'], ok: 1, por: 'Neumoperitoneo.' },
+          { q: 'Alvarado probable:', opciones: ['≥ 3', '≥ 5', '≥ 7', '10'], ok: 2, por: 'FID y leucocitosis valen 2 puntos.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Dolor», «Dolor abdominal» y «Apendicitis» · Argente-Álvarez, cap. 39-4 y 44-1.',
     },
     {
       tema: 'peritonitis',
+      grupo: 'Abdomen agudo',
       titulo: 'Peritonitis',
       porque: [
         'El peritoneo es **estéril**. Cuando una víscera se perfora o se inflama, llegan gérmenes; el peritoneo responde con **inflamación y exudado**, y el intestino se **paraliza** (íleo paralítico: silencio).',
@@ -92,6 +102,13 @@ export const apunte: ApunteUnidad = {
         { q: '¿Por qué hay silencio abdominal?', a: 'La inflamación del peritoneo paraliza el intestino: íleo paralítico.' },
         { q: '¿Qué es el signo de Gueneau de Mussy?', a: 'Dolor a la descompresión en todo el abdomen: peritonitis generalizada.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Peritonitis más frecuente:', opciones: ['Primaria (PBE)', 'Secundaria (perforación)', 'Terciaria', 'Tuberculosa'], ok: 1, por: 'Es quirúrgica.' },
+          { q: 'Signo de peritonitis generalizada:', opciones: ['Murphy', 'Gueneau de Mussy', 'McBurney', 'Courvoisier'], ok: 1, por: 'Blumberg: localizada.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Apunte de Ortega, pp. 383–384 · Instituto Merlín, «Íleo, SMA y peritonitis» · Argente-Álvarez, cap. 42-10.',
     },
   ],

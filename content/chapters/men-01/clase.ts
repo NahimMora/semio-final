@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * men-01 · «Para entenderlo»: HTE, síndrome meníngeo y LCR.
@@ -94,7 +93,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'mn', label: 'Meninges y HTE', tone: 'lilac', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

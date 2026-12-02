@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { CasoClase, Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * neu-06: clase visual de otros síndromes neurológicos: sensibilidad, hipertensión endocraneana y síndrome meníngeo.
@@ -476,7 +475,7 @@ export const clase: PlanClase = {
   },
   fisio,
   teoria,
-  video: video.src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos,
   simulacroDesarrollos: ['neu06-d01', 'neu06-d02', 'neu06-d03', 'neu06-d04'],
   anclas: {

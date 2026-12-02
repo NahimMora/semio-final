@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * car-01 · «Para entenderlo»: ángor, disnea cardíaca, palpitaciones y síncope.
@@ -49,6 +48,7 @@ const diapos: Diapositiva[] = [
         ],
       },
     ],
+    examen: { origen: 'final', docente: 'Dr. De la Vega', texto: '«Diferencia entre angina de pecho e IAM».' },
     voz: [
       'Según cómo se comporta, la angina es estable si aparece siempre con el mismo esfuerzo y no cambió en los últimos tres meses; es inestable si es de reciente comienzo, si aparece con esfuerzos cada vez menores o en reposo. Y si dura más de treinta minutos y la nitroglicerina no la calma, es un infarto. La inestable es la que más internaciones genera, porque puede terminar en infarto.',
     ],
@@ -124,7 +124,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'c1', label: 'Cardio: motivos de consulta', tone: 'rose', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

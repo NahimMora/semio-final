@@ -1,6 +1,5 @@
 
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * con-01 · «Para entenderlo»: constipación.
@@ -66,7 +65,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'cn', label: 'Constipación', tone: 'sky', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},

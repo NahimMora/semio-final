@@ -223,3 +223,47 @@
   .visor__narracion { font-size: 1rem; padding: 10px 12px; }
   .visor__btn { padding: 8px 12px; }
 }
+
+/* Interactivos dentro de las diapositivas (solo web) */
+.sl-int { margin-top: 10px; padding: 12px 14px; border-radius: 12px; border: 1.5px dashed var(--rose-300, #f0a3bf); background: color-mix(in srgb, var(--rose-50, #fff1f6) 60%, transparent); font-size: 15px; line-height: 1.4; }
+.sl-int__tit { font-weight: 750; letter-spacing: .04em; text-transform: uppercase; font-size: 12px; color: var(--rose-700, #b0245a); margin-bottom: 8px; }
+.sl-int__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 16px; }
+.sl-int__num { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: center; font-size: 13.5px; }
+.sl-int__num input { grid-column: 1 / -1; width: 100%; accent-color: var(--sky-600, #2b7bbf); }
+.sl-int__num b { color: var(--sky-700, #1d5f97); }
+.sl-int__ver { margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: var(--v-line, rgba(127,127,127,.15)); }
+.sl-int__ver.is-rosa { background: var(--rose-100, #ffe0ec); color: var(--rose-800, #8a1a45); }
+.sl-int__ver.is-azul { background: var(--sky-100, #dcefff); color: var(--sky-800, #164a75); }
+.sl-int__chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+.sl-int__chips button { font: inherit; font-size: 13.5px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--v-line, #ccd); background: transparent; color: inherit; cursor: pointer; }
+.sl-int__chips button.is-on { background: var(--sky-600, #2b7bbf); border-color: var(--sky-600, #2b7bbf); color: #fff; }
+.sl-int__chips button.is-ok { background: #1f9d6b; border-color: #1f9d6b; color: #fff; }
+.sl-int__chips button.is-mal { background: var(--rose-600, #d23a74); border-color: var(--rose-600, #d23a74); color: #fff; }
+.sl-int__chips button:disabled { cursor: default; }
+.sl-int__fila { display: grid; grid-template-columns: 140px 1fr; gap: 8px; align-items: center; }
+.sl-int__fila > span { font-size: 13px; font-weight: 650; }
+.sl-int__barra { position: relative; height: 14px; border-radius: 7px; background: var(--v-line, rgba(127,127,127,.2)); margin: 12px 0 4px; }
+.sl-int__barra > div { height: 100%; border-radius: 7px; transition: width .2s; }
+.sl-int__barra > div.is-azul { background: var(--sky-500, #3d8fd6); }
+.sl-int__barra > div.is-rosa { background: var(--rose-500, #e0578b); }
+.sl-int__corte { position: absolute; top: -16px; transform: translateX(-50%); font-size: 11px; font-weight: 700; }
+.sl-int__corte::after { content: ''; position: absolute; left: 50%; top: 14px; height: 18px; border-left: 2px solid currentColor; }
+.sl-int__lista { margin: 8px 0 0; padding-left: 18px; font-size: 14px; }
+.sl-int__lista li.is-si { font-weight: 700; color: var(--rose-700, #b0245a); }
+.sl-int__caso { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--v-line, #ccd); }
+.sl-int__caso p { margin: 0 0 4px; }
+.sl-int__link { font: inherit; background: none; border: 0; color: var(--sky-700, #1d5f97); text-decoration: underline; cursor: pointer; padding: 0; }
+@media (max-width: 640px) { .sl-int__fila { grid-template-columns: 1fr; } }
+/* Diapositiva con interactivo: crece con su contenido en vez de recortarse al 16:9 */
+.sl.sl--int { aspect-ratio: auto; min-height: 56cqw; overflow: visible; }
+.sl.sl--int .sl__cuerpo { align-items: start; }
+.sl-int__chips button.is-on { background: var(--sky-700, #1d5f97); border-color: var(--sky-700, #1d5f97); color: #fff; }
+.sl-int__ver.is-rosa { background: rgba(224, 87, 139, 0.16); color: inherit; border-left: 4px solid #e0578b; }
+.sl-int__ver.is-azul { background: rgba(61, 143, 214, 0.16); color: inherit; border-left: 4px solid #3d8fd6; }
+.sl-int__lista li.is-si { color: #e0578b; }
+.sl-int__traza { width: 100%; height: auto; display: block; margin: 4px 0; }
+.sl-int__traza .eje { stroke: var(--v-line, rgba(127,127,127,.35)); stroke-dasharray: 4 4; }
+.sl-int__traza .onda { fill: none; stroke: #e0578b; stroke-width: 2.5; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: sl-traza 3.2s ease-out forwards; }
+@keyframes sl-traza { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .sl-int__traza .onda { animation: none; stroke-dashoffset: 0; } }
+.sl-int__chips button.is-on { background: #1d5f97; border-color: #1d5f97; color: #fff; }

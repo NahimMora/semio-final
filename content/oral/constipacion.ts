@@ -10,6 +10,7 @@ export const apunte: ApunteUnidad = {
   temas: [
     {
       tema: 'constipacion',
+      grupo: 'Constipación',
       titulo: 'Constipación',
       porque: [
         'Defecar requiere tres cosas: materia fecal de **buena consistencia**, un colon que la **empuje** y un recto y piso pelviano que la **evacuen**. La constipación aparece cuando falla cualquiera de las tres.',
@@ -52,6 +53,13 @@ export const apunte: ApunteUnidad = {
         { q: '¿Cuándo pedís una colonoscopia?', a: 'Con signos de alarma: más de 50 años, pérdida de peso, anemia o sangre.' },
         { q: 'Nombrá dos fármacos que constipan.', a: 'Opioides y anticolinérgicos.' },
       ],
+      practica: {
+        choice: [
+          { q: 'Bristol 1–2:', opciones: ['Normal', 'Constipación', 'Diarrea', 'Esteatorrea'], ok: 1, por: '3–4 normal; 5–7 diarrea.' },
+          { q: 'Signo de alarma en la constipación:', opciones: ['Edad < 30', 'Pérdida de peso, anemia o sangre en > 50 años', 'Dieta pobre en fibra', 'Sedentarismo'], ok: 1, por: 'Indican colonoscopia.' },
+        ],
+        desarrollo: [],
+      },
       fuentes: 'Instituto Merlín, «Constipación» · Clase de Ortega, MC digestivo (parte 6) · Argente-Álvarez, cap. 39.',
     },
   ],

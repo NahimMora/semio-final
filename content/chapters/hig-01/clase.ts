@@ -1,6 +1,5 @@
 import type { SourceRef } from '@/types';
 import type { Diapositiva, Mazo, PlanClase } from '@/clase/tipos';
-import video from './clase-video.json';
 
 /*
  * hig-01 · «Para entenderlo»: ictericia, cirrosis, hipertensión portal y ascitis.
@@ -91,7 +90,7 @@ export const clase: PlanClase = {
   mapa: { raices: [{ id: 'hg', label: 'Hígado', tone: 'sky', hijos: [] }] },
   fisio,
   teoria: { id: 'teoria', secciones: [], diapos: [] },
-  video: (video as { src?: string }).src ? (video as PlanClase['video']) : undefined,
+  video: undefined,
   casos: [],
   simulacroDesarrollos: [],
   anclas: {},
