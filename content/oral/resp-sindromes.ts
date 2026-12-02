@@ -465,6 +465,8 @@ export const apunte: ApunteUnidad = {
         { t: 'final', docente: ROCHA, q: 'Síndromes de condensación: ¿cómo se ven y cómo se diferencian al examen físico? Fisiopatología.', a: 'Condensación = alvéolo lleno con **bronquio permeable**: VV **↑**, matidez, **soplo tubario**, crepitantes, broncofonía, mediastino **central**, Rx con **broncograma aéreo**. Atelectasia = bronquio **tapado**, aire reabsorbido, **pérdida de volumen**: **retracción**, VV **abolidas**, matidez, **silencio auscultatorio**, mediastino **hacia el lado enfermo**, Rx **sin broncograma**. La diferencia fisiopatológica (bronquio abierto o cerrado) explica todos los hallazgos.' },
         { t: 'final', docente: VEGA, q: 'Crepitantes y subcrepitantes.', a: '**Crepitantes**: ruidos agregados **discontinuos, finos, de fin de inspiración**, como frotar un mechón de pelo junto al oído; se producen por el **despegamiento de alvéolos** con exudado o trasudado; **no se modifican con la tos**. Típicos de **neumonía** (inicio y resolución), **edema pulmonar** (bases, bilaterales) y **fibrosis** (secos, «tipo velcro»). **Subcrepitantes** (estertores de burbuja): **discontinuos, más gruesos**, en **ambos tiempos** respiratorios, por aire que burbujea en **secreciones de bronquios** medianos o finos; **se modifican con la tos**. Típicos de **bronquitis**, bronquiectasias, bronconeumonía. La clase de Merlín avisa que muchos profesores usan los otros nombres: crepitantes = estertores **«secos»**; subcrepitantes = estertores **«húmedos», mucosos o de burbuja**.' },
 
+        { t: 'paso', titulo: 'Lo que suma la clase grabada de Merlín', items: ['Pregunta típica del final: **por qué la neumonía es un síndrome de condensación** → porque el aire alveolar es **reemplazado por exudado** con el bronquio permeable.', 'Para que el neumococo cause neumonía suele hacer falta una puerta: **inmunodepresión** o una **infección viral previa** que daña el epitelio. Entra por **inhalación o microaspiración**, el macrófago alveolar no logra destruirlo y el exudado rico en proteínas llena el alvéolo.', 'Neumonía **intrahospitalaria**: aparece **después de las 48–72 h** de internado por otra causa, o en los días que siguen al **alta** (Merlín da el ejemplo de *Pseudomonas*).', 'Atípica: además del cuadro respiratorio pobre, **síntomas digestivos** (vómitos, diarrea) y mialgias; en la Rx, infiltrado **bilateral** en **vidrio esmerilado**, sin el «bloque neumónico» de la típica.', 'Tratamiento ambulatorio que da como ejemplo: **amoxicilina** (± clavulánico) **7–10 días**.'] },
+        { t: 'ojo', text: 'Corregí con Argente estas afirmaciones de la clase de neumonía de Merlín: la **puntada de costado** es dolor de la **pleura costal** (nervios **intercostales**); el **frénico** inerva la pleura **diafragmática** y su dolor se refiere al **hombro y cuello**. Las **vibraciones vocales aumentadas** no son exclusivas de la neumonía: aparecen en **toda condensación con bronquio permeable** (y en cavidades grandes). La «C» del CURB-65 es la **confusión** o desorientación nueva, no un Glasgow < 8. Con **2 puntos** se interna en sala y con **≥ 3** se piensa en UTI (no «1 a 2 se interna»). Y llamar «secos» a los crepitantes confunde: en la nomenclatura clásica los **secos** son roncus y sibilancias; los crepitantes son **finos** y los subcrepitantes, **gruesos**. Argente asocia el **herpes labial** a las infecciones neumocócicas, pero no le da lado.' },
         { t: 'sec', n: 6 },
         {
           t: 'cuadro',
@@ -533,7 +535,7 @@ export const apunte: ApunteUnidad = {
           { q: '¿Qué complicaciones tiene la neumonía?', a: 'Derrame paraneumónico, empiema, absceso, bacteriemia, sepsis, insuficiencia respiratoria.' },
         ],
       },
-      fuentes: 'Argente-Álvarez cap. 36-2 (pp. 578–580; caso 36-2-1) · Instituto Merlín PDF 8 «Neumonía» (CURB-65) · Diapositivas de Marcelo «Sx parenquimatoso» · Apunte de Ortega pp. 109–111. Fine (PSI): Fine MJ et al., NEJM 1997 (no figura en las fuentes de la cátedra).',
+      fuentes: 'Argente-Álvarez cap. 36-2 (pp. 578–580; caso 36-2-1) · Instituto Merlín PDF 8 «Neumonía» (CURB-65) y clase grabada «Neumonía» · Diapositivas de Marcelo «Sx parenquimatoso» · Apunte de Ortega pp. 109–111. Fine (PSI): Fine MJ et al., NEJM 1997 (no figura en las fuentes de la cátedra).',
     },
     {
       tema: 'sx-atelectasia',
@@ -612,6 +614,7 @@ export const apunte: ApunteUnidad = {
             ['', '**Hiperinsuflación compensadora** del resto del pulmón; **signo del raquis desnudo** (vértebras visibles en atelectasia del lóbulo inferior izquierdo)'],
           ],
         },
+        { t: 'ojo', text: 'En la clase grabada de atelectasia, Merlín la llama «la novia celosa porque se trae todo» (bien: la atelectasia **atrae** tráquea, mediastino y diafragma **hacia el lado enfermo**), pero en el mismo razonamiento y al mostrar la Rx dice que la tráquea y el mediastino se van **hacia el lado sano** y que las costillas quedan «horizontalizadas». Es al revés: en la atelectasia todo se desplaza **hacia el lado afectado**, los espacios intercostales se **estrechan** y las costillas se **aproximan**. Lo que se va hacia el lado sano es el **derrame grande** y el **neumotórax a tensión**. La pregunta de examen que remarca es la diferencia con la neumonía: **reabsorción** del aire con **volumen reducido** y **vibraciones abolidas** (atelectasia) frente a **reemplazo** con volumen conservado y **vibraciones aumentadas** (neumonía).' },
         { t: 'paso', titulo: 'Otros estudios', text: '**TC** de tórax (causa, masa, adenopatías) y **fibrobroncoscopia** (ve y toma biopsia de la lesión endobronquial, extrae cuerpos extraños o tapones) — Argente caso 36-2-2.' },
 
         { t: 'sec', n: 8 },
@@ -632,7 +635,7 @@ export const apunte: ApunteUnidad = {
           { q: 'Enumerá los signos radiológicos de atelectasia.', a: 'Directos: cisura, opacidad sin broncograma, apelotonamiento. Indirectos: diafragma elevado, mediastino y tráquea hacia el lado, retracción costal, hiperinsuflación compensadora, raquis desnudo.' },
         ],
       },
-      fuentes: 'Argente-Álvarez cap. 36-2 (pp. 578–580; caso 36-2-2) · Instituto Merlín PDF 9 «Atelectasia» · Diapositivas de Marcelo «Sx parenquimatoso» · Apunte de Ortega pp. 111–112.',
+      fuentes: 'Argente-Álvarez cap. 36-2 (pp. 578–580; caso 36-2-2) · Instituto Merlín PDF 9 «Atelectasia» y clase grabada · Diapositivas de Marcelo «Sx parenquimatoso» · Apunte de Ortega pp. 111–112.',
     },
 
     // ═══════════════════════ SÍNDROMES PLEURALES ═══════════════════════
@@ -676,6 +679,8 @@ export const apunte: ApunteUnidad = {
         { t: 'sec', n: 4 },
         { t: 'paso', titulo: 'Síntomas', items: ['Pequeños: **asintomáticos** (hallazgo radiológico).', '**Disnea**: proporcional al tamaño y a la causa (más intensa en la IC).', '**Tos seca, irritativa** (inflamación pleural o compresión bronquial).', '**Dolor pleurítico** (puntada de costado): intenso, localizado, empeora con la tos, el estornudo y la inspiración profunda; aparece con la **pleuritis** y **desaparece cuando se instala el derrame** (las hojas dejan de rozar). Solo la **pleura parietal** tiene inervación; la diafragmática da **dolor referido al hombro**.', 'Fiebre si hay infección (empiema).'] },
         { t: 'paso', titulo: 'Anamnesis orientada a la causa (Argente)', text: 'Disnea, ortopnea, palpitaciones (**IC**) · hepatitis B o alcohol (**cirrosis**) · edemas, diabetes (**nefrótico**) · contacto con **TBC** · **tabaco y pérdida de peso** (neoplasia) · **asbesto** · dolores articulares (**colagenopatía**) · fármacos · várices, reposo, cirugía, embarazo, anticonceptivos (**TEP**) · **trauma** (hemotórax).' },
+        { t: 'clave', titulo: 'Lo que Merlín pide de memoria (clases grabadas «Derrame pleural» 2–4)', items: ['Las tres serosas: **pleura, pericardio y peritoneo**.', 'Trasudado = proceso **pasivo** por una enfermedad **sistémica** (IC, cirrosis, nefrótico); exudado = proceso **activo** de la **pleura** (infección, TBC, neoplasia).', 'Tener a mano **varias causas de cada uno**: lo preguntan (cuadro del paso 2).', 'Algoritmo: Rx frente y perfil → si es dudosa, **decúbito lateral** → si sigue negativa, **ecografía** (derrames pequeños).', 'Se punza un derrame **> 10 mm en el decúbito lateral sin causa aparente**, o el de una **IC unilateral** que no responde al diurético.'] },
+        { t: 'ojo', text: 'Corregí con Argente estos datos de las clases de derrame de Merlín: 200–400 mL **no** es un derrame «masivo»; es lo que hace falta para que **se vea en la Rx de frente y al examen**. Masivo es el que ocupa casi todo el hemitórax (> 1.500 mL) y desplaza el **mediastino** (no «el esternón») hacia el lado sano. La pleura **costal** duele por los nervios **intercostales**; el **frénico** lleva el dolor de la pleura **diafragmática** al hombro. El exudado no se debe a que «se producen más proteínas»: la pleura inflamada se vuelve **más permeable** y deja pasar proteínas, o se **bloquea el drenaje linfático**. Y la línea de **Damoiseau** es el límite superior de **cualquier derrame libre** de mediano tamaño, no solo del masivo.' },
         { t: 'final', docente: ORTEGA, q: 'Síndrome pleurítico.', a: 'Es la **inflamación de la pleura sin derrame** (pleuritis seca) o la etapa previa al derrame: **dolor en puntada de costado** que aumenta con la inspiración y la tos, respiración superficial con **inmovilidad** del hemitórax, decúbito sobre el lado **sano** al principio, y el signo clave a la palpación y auscultación: el **frote pleural** (ruido de cuero nuevo, en ambos tiempos, que no cambia con la tos y desaparece al instalarse el derrame).' },
 
         { t: 'sec', n: 5 },
@@ -731,7 +736,7 @@ export const apunte: ApunteUnidad = {
           { q: '¿Qué es el síndrome pleurítico?', a: 'Pleuritis seca: dolor en puntada de costado, inmovilidad del hemitórax, frote pleural.' },
         ],
       },
-      fuentes: 'Argente-Álvarez cap. 36-3 (pp. 586–590; fig. 36-3-4 y 36-3-7) · Instituto Merlín PDF 10 «Derrame pleural» · Apunte de Marcelo (sx pleural, derrame, hemotórax) · Apunte de Ortega pp. 117–120.',
+      fuentes: 'Argente-Álvarez cap. 36-3 (pp. 586–590; fig. 36-3-4 y 36-3-7) · Instituto Merlín PDF 10 «Derrame pleural» y clases grabadas «Derrame pleural» 2–4 · Apunte de Marcelo (sx pleural, derrame, hemotórax) · Apunte de Ortega pp. 117–120.',
     },
     {
       tema: 'liquido-pleural',
@@ -894,6 +899,8 @@ export const apunte: ApunteUnidad = {
             ['**Completo** (≈ 70 % o más)', 'Pulmón reducido a un **muñón del tamaño de un puño** en el hilio', 'VV **abolidas**, hipersonoridad, **silencio**, **soplo anfórico**'],
           ],
         },
+        { t: 'clave', titulo: 'Tríada de Gaillard (Ortega p. 115; Merlín, clase grabada)', items: ['**Vibraciones vocales disminuidas o abolidas**', '**Hipersonoridad** o timpanismo', '**Murmullo vesicular disminuido o abolido**'] },
+        { t: 'ojo', text: 'En la clase grabada de neumotórax, Merlín explica la causa como un «aumento de la presión negativa». Es al revés: al entrar aire, la presión pleural **pierde su negatividad** (se iguala a la atmosférica o, a tensión, se vuelve **positiva**) y el pulmón se retrae por su propia elasticidad. Para medir el tamaño en la clase usa la **línea medioclavicular** (pequeño por fuera, mediano a su altura, completo por dentro); en el oral es más seguro dar la clasificación de arriba y los métodos de Light, Collins o Rhea.' },
         { t: 'paso', titulo: 'Simple vs complicado', text: '**Complicados**: **a tensión** (hipertensivo), **hemoneumotórax**, **hidroneumotórax** (nivel hidroaéreo; 20 % se asocia a derrame), **pioneumotórax**, **abierto** (comunicación con la atmósfera: herida soplante). Otras complicaciones: **edema por reexpansión**, **fístula broncopleural** (pérdida de aire > 5–7 días → cirugía), **enfisema subcutáneo**, neumomediastino.' },
         { t: 'paso', titulo: 'Medición en la Rx (Merlín)', items: ['**Light**: distancia del borde pulmonar a la pared: **< 2 cm pequeño**, **≥ 2 cm grande**.', '**Collins**: % ≈ 4,2 + 4,7 × (A + B + C).', '**Rhea**: promedio de 3 distancias interpleurales llevado a un nomograma.'] },
 
@@ -929,7 +936,7 @@ export const apunte: ApunteUnidad = {
           { q: '¿Qué muestra la Rx de un neumotórax?', a: 'Línea pleural visceral, hiperclaridad sin trama, muñón; a tensión: mediastino desplazado, diafragma descendido, EIC ensanchados.' },
         ],
       },
-      fuentes: 'Argente-Álvarez cap. 36-3 (pp. 583–586; cuadro 36-3-1) · Instituto Merlín PDF 11 «Neumotórax» · Apunte de Marcelo (neumotórax, a tensión) · Apunte de Ortega pp. 115–117.',
+      fuentes: 'Argente-Álvarez cap. 36-3 (pp. 583–586; cuadro 36-3-1) · Instituto Merlín PDF 11 «Neumotórax» y clase grabada · Apunte de Marcelo (neumotórax, a tensión) · Apunte de Ortega pp. 115–117.',
     },
 
     // ═══════════════════════ INSUFICIENCIA RESPIRATORIA ═══════════════════════
