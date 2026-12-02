@@ -66,7 +66,19 @@ export const apunte: ApunteUnidad = {
       bloques: [
         { t: 'sec', n: 1, titulo: 'Orientación y niveles de conciencia' },
         { t: 'paso', titulo: 'Orientación', text: 'En **tiempo** (fecha, día), **espacio** (dónde está) y **persona** (quién es, quiénes lo rodean). Se pierde primero la temporal.' },
-        { t: 'paso', titulo: 'Niveles de conciencia', text: '**Vigil** → **obnubilación** (somnoliento, responde lento) → **estupor** (despierta solo con estímulos intensos) → **coma** (no despierta).' },
+        { t: 'paso', titulo: 'Nivel y contenido (Ortega pp. 30–31)', items: ['**Nivel** de conciencia: estado de alerta, **cuantitativo**; depende del **SARA** (sistema activador reticular ascendente, mesencéfalo-protuberancia). **Contenido**: calidad del pensamiento, **cualitativo**; depende de los **hemisferios**.', '**Lucidez** = vigil + orientado en tiempo, espacio y persona (**OTEP**).', 'Niveles en orden: **vigilia → somnolencia → obnubilación → estupor → coma**.'] },
+        {
+          t: 'cuadro',
+          titulo: 'Los niveles, uno por uno (Ortega pp. 30–31)',
+          head: ['Nivel', 'Cómo está el paciente', 'Con qué despierta'],
+          filas: [
+            ['**Somnolencia** (letargo, sopor)', 'No piensa con la claridad ni la rapidez habituales; alteración de la orientación, la **atención** y la **memoria**', 'Responde'],
+            ['**Obnubilación**', 'Tendencia al sueño, con mínima disminución de la percepción y la atención; **conserva** orientación, memoria y cálculo', '**Estímulo verbal**; al retirarlo **vuelve a dormirse**'],
+            ['**Estupor**', 'Alterados **nivel y contenido**, pero no por completo; abre los ojos **transitoriamente** y vuelve al sueño', '**No** responde al verbal: solo a **estímulos dolorosos y repetidos**'],
+            ['**Coma**', 'Pérdida **total** de la conciencia; inmóvil, ojos cerrados, funciones vegetativas y reflejas conservadas en grado variable', '**No despierta** (ni verbal ni dolor)'],
+          ],
+        },
+        { t: 'paso', titulo: 'Confusión (alteración «en menos» del contenido)', text: 'Vigil pero **no lúcido**: alteración de la atención, la orientación (OTEP) y la memoria, lenguaje incoherente, responde poco a los estímulos verbales (Ortega).' },
         { t: 'sec', n: 2, titulo: 'Escala de Glasgow' },
         {
           t: 'cuadro',
@@ -84,12 +96,14 @@ export const apunte: ApunteUnidad = {
         { t: 'sec', n: 3, titulo: 'Posturas anormales' },
         { t: 'cuadro', titulo: 'Posturas anormales en el coma (Argente, cap. 68-1)', head: ['', 'Decorticación', 'Descerebración'], filas: [['Postura', 'Miembros superiores en **flexión**, inferiores en **extensión**', '**Extensión y pronación** de los cuatro miembros, mandíbula contraída, cuello retraído'], ['Lesión', '**Supratentorial** (hemisferios, cápsula interna): por encima del mesencéfalo', '**Infratentorial** (tronco: mesencéfalo y protuberancia) o hemisférica profunda'], ['Glasgow motor', '**3** (flexión anormal)', '**2** (extensión)'], ['Pronóstico', 'Grave', '**Peor**']] },
         { t: 'ojo', text: 'En la clase «Síndrome piramidal» 2 de Merlín se describe la decorticación como el paciente «hiperextendido con las manos flexionadas», se dice que la descerebración «se considera muerte cerebral» y la decorticación «es el ACV». Usá lo de Argente: la decorticación tiene los **brazos flexionados** y las piernas extendidas (lesión **por encima** del tronco), la descerebración **todo extendido** (lesión del **tronco**) y es de **peor pronóstico**, pero **no es muerte cerebral**. Pueden sucederse en el mismo paciente.' },
-        { t: 'clave', titulo: 'Interpretación', items: ['15 normal · **≤ 8 = coma** (proteger la vía aérea) · mínimo 3.'] },
+        { t: 'valores', titulo: 'Puntaje y nivel de conciencia (Ortega p. 32)', filas: [['**15**', '**Lúcido**'], ['**14 a 11**', '**Obnubilación**'], ['**10 a 9**', '**Estupor**'], ['**8 a 4**', '**Coma superficial**'], ['**3**', '**Coma profundo** (estado vegetativo)']] },
+        { t: 'clave', titulo: 'Para recordar', items: ['De **14 a 9** hay **alteración de la conciencia** sin coma; **8 o menos es coma** (proteger la vía aérea).', 'No se valora la **apertura ocular** si hay estallido de ojo, la **verbal** si está intubado o traqueostomizado, ni la **motora** con fracturas, paresias o plejías o síndrome de **enclaustramiento** (Ortega).', 'Ortega no le asigna un puntaje propio a la somnolencia.'] },
       ],
-      oral: '«Evalúo la orientación en tiempo, espacio y persona, y el nivel de conciencia: vigil, obnubilación, estupor y coma. Lo cuantifico con la escala de Glasgow, que suma apertura ocular, de 1 a 4; respuesta verbal, de 1 a 5; y respuesta motora, de 1 a 6. El total va de 3 a 15; 15 es normal y 8 o menos define el coma. En la respuesta motora, la flexión anormal corresponde a la decorticación y la extensión a la descerebración.»',
+      oral: '«Evalúo la orientación en tiempo, espacio y persona, y el nivel de conciencia: vigil, obnubilación, estupor y coma. Lo cuantifico con la escala de Glasgow, que suma apertura ocular, de 1 a 4; respuesta verbal, de 1 a 5; y respuesta motora, de 1 a 6. El total va de 3 a 15; Según Ortega, 15 es lúcido; de 14 a 11, obnubilación; de 10 a 9, estupor; de 8 a 4, coma superficial, y 3, coma profundo. En la respuesta motora, la flexión anormal corresponde a la decorticación y la extensión a la descerebración.»',
       repreguntas: [
         { q: '¿Cuánto vale cada componente del Glasgow?', a: 'Ocular 4, verbal 5, motor 6: total 3 a 15.' },
         { q: '¿Qué Glasgow define el coma?', a: '8 o menos.' },
+        { q: '¿Qué puntaje corresponde al estupor?', a: '10 a 9 (Ortega); la obnubilación es 14 a 11.' },
       ],
       practica: {
         choice: [
@@ -98,7 +112,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Instituto Merlín, «Semiología del sistema nervioso» (Glasgow) · Apunte de Ortega, p. 461.',
+      fuentes: 'Apunte de Ortega, «Estado de conciencia», pp. 30–32 (niveles y puntaje del Glasgow) y p. 461 · Instituto Merlín, «Semiología del sistema nervioso» (Glasgow).',
     },
     {
       tema: 'fuerza',
