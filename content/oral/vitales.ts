@@ -144,6 +144,7 @@ export const apunte: ApunteUnidad = {
         'Muchas posturas son **defensas**: el paciente elige la posición que le alivia el dolor o la falta de aire (ortopnea, plegaria mahometana, gatillo de fusil).',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Qué se evalúa, en orden' },
         { t: 'def', text: 'Evaluación del paciente **en su conjunto** antes del examen por regiones: **conciencia, actitud, decúbito, facies, marcha, hábito constitucional, estado de nutrición e hidratación**, más piel y faneras, TCS, ganglios y SOMA.' },
         {
           t: 'cuadro',
@@ -160,6 +161,7 @@ export const apunte: ApunteUnidad = {
             ['**Hidratación**', 'Mucosas, piel, pliegue', 'Mucosas secas, **signo del pliegue**, ojos hundidos, sed, oliguria'],
           ],
         },
+        { t: 'sec', n: 2, titulo: 'Decúbitos' },
         {
           t: 'cuadro',
           titulo: 'Decúbitos que orientan',
@@ -175,6 +177,7 @@ export const apunte: ApunteUnidad = {
             ['**Opistótonos**', 'Tétanos'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Facies' },
         {
           t: 'cuadro',
           titulo: 'Facies para reconocer',
@@ -191,6 +194,7 @@ export const apunte: ApunteUnidad = {
             ['**Leonina**', 'Nódulos y pliegues engrosados', 'Lepra'],
           ],
         },
+        { t: 'sec', n: 4, titulo: 'Estado de conciencia' },
         {
           t: 'cuadro',
           titulo: 'Estado de conciencia (Ortega p. 30)',

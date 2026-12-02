@@ -196,6 +196,14 @@ export const apunte: ApunteUnidad = {
             ['**Encefalopatía**', 'Sustancias que evitan el hígado por los atajos'],
           ],
         },
+        { t: 'sec', n: 5 },
+        { t: 'cuadro', titulo: 'El examen cambia según dónde está el obstáculo (Argente, fig. 42-13-1)', head: ['', 'Prehepática (trombosis portal)', 'Hepática (cirrosis)', 'Suprahepática (Budd-Chiari, IC, pericarditis)'], filas: [['Hígado', '**Sano**', '**Enfermo desde el inicio**', 'Sano al comienzo; **hepatomegalia dolorosa**'], ['Bazo', '**Esplenomegalia**', 'Hepatoesplenomegalia', '—'], ['Ascitis', '**No hay**', '**Sí**', '**Sí**'], ['Circulación colateral superficial', '**No hay**', '**Sí**', 'Sí'], ['Otros', 'Hemorragia por várices', 'Várices, hemorragia digestiva', '**Ingurgitación yugular** si la causa es cardíaca']] },
+        { t: 'paso', titulo: 'Circulación colateral superficial (Ortega, Argente)', items: ['**Portocava superior** (la más común): nace en la región **umbilical** y sube por el hemiabdomen superior hacia la base del tórax.', '**Cabeza de medusa**: cuando las anastomosis van por gruesos troncos umbilicales y paraumbilicales se forma una **ampolla varicosa umbilical** y la sangre se desvía **hacia ambas cavas**.', 'La **profunda** no se ve: **várices esofágicas** (vena coronaria estomáquica y gástricas cortas), **hemorroides** (mesentérica inferior), colaterales esplenorrenales.'] },
+        { t: 'sec', n: 6 },
+        { t: 'paso', titulo: 'Subtipos de la hepática (Argente)', items: ['**Presinusoidal**: esquistosomiasis, linfomas, fibrosis hepática congénita.', '**Sinusoidal**: **cirrosis**, hepatitis crónica.', '**Postsinusoidal**: enfermedad venooclusiva.'] },
+        { t: 'sec', n: 7, titulo: 'Diagnóstico y gravedad' },
+        { t: 'valores', titulo: 'Várices esofágicas (Ortega p. 397, Argente)', filas: [['Frecuencia', '**30 %** de las cirrosis compensadas y **60 %** de las descompensadas'], ['Hemorragia', 'Emergencia: muere el **20 %**; sin tratamiento, el **70 %** de los que sobreviven **resangra en un año**'], ['Riesgo de sangrado', '**Tamaño > 5 mm**, **signo rojo** y **gravedad de la disfunción hepática**'], ['Gastropatía congestiva', 'Mucosa gástrica friable que sangra **lento** (no masivo)']] },
+        { t: 'paso', titulo: 'Qué confirma la hipertensión portal', text: 'En la ascitis, un **GASA ≥ 1,1** tiene una certeza cercana al **97 %** para hipertensión portal (Argente). Ortega y Argente insisten en el **diagnóstico precoz** de las várices para prevenir el sangrado; si sangran, se estudian con **endoscopía** (ver hemorragia digestiva). Las complicaciones a vigilar: **peritonitis bacteriana espontánea**, **síndrome hepatopulmonar** (platipnea y ortodesoxia) y **hepatorrenal**.' },
       ],
       oral: '«La hipertensión portal es el aumento sostenido de la presión de la vena porta por encima de 12 milímetros de mercurio; lo normal es 8 a 10. Se clasifica según dónde está el obstáculo en prehepática, como la trombosis portal; intrahepática, la cirrosis, que es la causa más común; y poshepática, como el Budd-Chiari o la insuficiencia cardíaca derecha. La presión se transmite hacia atrás y se abren anastomosis portosistémicas: aparecen circulación colateral en la pared, con cabeza de medusa, várices esofágicas que pueden sangrar, esplenomegalia con hiperesplenismo, ascitis y encefalopatía.»',
       repreguntas: [
@@ -210,7 +218,7 @@ export const apunte: ApunteUnidad = {
         ],
         desarrollo: [],
       },
-      fuentes: 'Instituto Merlín, «Hipertensión portal» y clase grabada «Patologías hepáticas» 1 · Apunte de Ortega, pp. 397–398 · Clase de Ortega, HTP 2 · Argente-Álvarez, cap. 42-13.',
+      fuentes: 'Instituto Merlín, «Hipertensión portal» y clase grabada «Patologías hepáticas» 1 · Apunte de Ortega, pp. 397–398 · Clase de Ortega, HTP 2 · Argente-Álvarez, cap. 42-13 (fig. 42-13-1 a 42-13-3) y 44-2.',
     },
     {
       tema: 'ascitis',
@@ -269,8 +277,10 @@ export const apunte: ApunteUnidad = {
         'El **GASA** compara la albúmina de la sangre con la del líquido. Si el líquido salió **empujado por presión** (porta), sale **pobre en albúmina**: la diferencia es grande (≥ 1,1). Si salió por un peritoneo **inflamado o tumoral**, sale **rico en proteínas**: la diferencia es chica.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se obtiene' },
         { t: 'paso', titulo: 'Paracentesis', text: 'Punción en la **FII** (punto de **Monro**: mitad de la línea umbilicoespinal izquierda). Se pide **aspecto**, **recuento celular**, **albúmina** (con la sérica del mismo día), proteínas, cultivo y citológico.' },
         { t: 'procedimiento', titulo: 'Técnica de la paracentesis (clase de Merlín)', pasos: ['Paciente en decúbito dorsal; se elige la **fosa ilíaca izquierda**, entre el ombligo y la espina ilíaca anterosuperior («McBurney invertido» en la clase; punto de Monro).', '**Antisepsia** (iodopovidona) y **anestesia local** con lidocaína.', 'Punción con aguja y catéter; se **aspira con jeringa** para confirmar que se está en la cavidad (se puede guiar con ecografía).', 'La **primera jeringa** va al laboratorio (físico-químico, GASA, citológico, cultivo).', 'Si es **evacuadora**, se conecta una tubuladura a un recipiente. Merlín advierte no sacar grandes volúmenes de golpe (2–3 L en su clase) por el riesgo de **hipovolemia**.'], interpreta: ['Es **diagnóstica** y **terapéutica**: cuando la ascitis es a tensión y los diuréticos no alcanzan.'] },
+        { t: 'sec', n: 2, titulo: 'Cómo se interpreta' },
         {
           t: 'cuadro',
           head: ['Dato', 'Interpretación'],
