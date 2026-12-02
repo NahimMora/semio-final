@@ -43,10 +43,12 @@ const diapos: Diapositiva[] = [
           { titulo: 'Signos de alarma', tono: 'rose', items: ['**> 50 años**', '**Pérdida de peso**, **anemia**, **sangre**', '→ **colonoscopia** (cáncer de colon)'] },
         ],
       },
+      { t: 'interactivo', en: 2, id: 'constipacion' },
     ],
     voz: [
       'La mayoría de las constipaciones son por una dieta pobre en fibra, por fármacos como los opioides, por hipotiroidismo o funcionales.',
       'Pero hay que buscar siempre los signos de alarma: más de cincuenta años, pérdida de peso, anemia o sangre. Con cualquiera de ellos se pide una colonoscopia, para no pasar por alto un cáncer de colon.',
+      'Marcá los datos del paciente: con un solo signo de alarma ya hay que descartar un cáncer de colon.',
     ],
     refs: [{ src: 'mc-dig-6', t: '02:07' }],
   },

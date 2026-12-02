@@ -21,10 +21,12 @@ const diapos: Diapositiva[] = [
           { titulo: 'Nefrítico: el capilar se rompe', tono: 'rose', items: ['**Hematuria**, cilindros hemáticos', '**HTA**, **oliguria**', '**Hiperazoemia**', 'Faringitis 1–2 semanas antes'] },
         ],
       },
+      { t: 'interactivo', en: 2, id: 'nefro' },
     ],
     voz: [
       'Los dos síndromes glomerulares se entienden pensando en el glomérulo como un filtro. En el nefrótico el filtro deja pasar proteínas: se pierden más de tres gramos y medio por día, la albúmina baja, el agua sale de los vasos y aparece un edema masivo, con hiperlipidemia. No hay sangre en la orina.',
       'En el nefrítico, en cambio, el capilar glomerular se inflama y se rompe: pasan glóbulos rojos, hay hematuria con cilindros hemáticos, y como cae el filtrado, el riñón retiene sal y agua y aparecen hipertensión, oliguria y aumento de la urea. El típico es el postestreptocócico, una o dos semanas después de una faringitis.',
+      'Marcá los hallazgos de un paciente y fijate hacia qué síndrome se inclina. La proteinuria mayor de 3,5 gramos define el nefrótico; los cilindros hemáticos, el nefrítico.',
     ],
     refs: [L('440–441')],
   },

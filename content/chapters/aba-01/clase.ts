@@ -22,10 +22,12 @@ const diapos: Diapositiva[] = [
         ],
       },
       { t: 'clave', en: 1, text: 'Apendicitis: empieza **periumbilical** (visceral) y **migra a la FID** (somático).', tono: 'lilac' },
+      { t: 'interactivo', en: 2, id: 'dolor-abd' },
     ],
     voz: [
       'El dolor abdominal tiene dos orígenes. El visceral nace en el órgano, cuando se distiende, se isquemia o se inflama. Llega por fibras lentas, es difuso, en la línea media, y el paciente está inquieto, con náuseas y sudor.',
       'El somático nace en el peritoneo parietal cuando se irrita: es preciso, localizado, y el paciente se queda quieto porque moverse duele. La apendicitis tiene los dos: empieza alrededor del ombligo, cuando el apéndice se distiende, y después migra a la fosa ilíaca derecha, cuando se inflama el peritoneo de al lado.',
+      'Probalo: elegí cómo es el dolor y cómo está el paciente.',
     ],
     refs: [{ src: 'merlin', p: 'Dolor' }],
   },

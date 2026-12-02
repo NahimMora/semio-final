@@ -18,10 +18,12 @@ const diapos: Diapositiva[] = [
           { titulo: 'Activa perdida, pasiva normal', tono: 'rose', items: ['La articulación está bien; falla **quien la mueve**', '**Paresia** o **tendón roto** (manguito rotador)'] },
         ],
       },
+      { t: 'interactivo', en: 2, id: 'activa-pasiva' },
     ],
     voz: [
       'La exploración de una articulación sigue siempre el mismo orden: inspección comparando con el otro lado, palpación, movilidad y maniobras.',
       'Y hay un truco clave: comparar la movilidad activa, la que hace el paciente, con la pasiva, la que hace el médico. Si las dos están limitadas, el problema es de la articulación misma. Si el paciente no puede moverla pero vos sí, la articulación está bien: falla el que la mueve, un nervio o un tendón roto.',
+      'Probalo: si las dos están limitadas, es la articulación; si solo falla la activa, es el nervio o el tendón.',
     ],
     refs: [{ src: 'argente-libro', p: 'cap. 23' }],
   },

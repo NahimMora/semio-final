@@ -100,7 +100,8 @@ export function Bloque({ b, impreso }: { b: BloqueOral; impreso?: boolean }) {
         </p>
       );
     case 'maniobras':
-      return <Maniobras ids={b.ids} impreso={impreso} />;
+      // El PDF no lleva maniobras: se ven en la web (con el video).
+      return impreso ? null : <Maniobras ids={b.ids} impreso={impreso} />;
     case 'ilustracion':
       return <Ilustracion id={b.id} pie={b.pie} />;
     case 'sec':
@@ -206,12 +207,13 @@ function finalesDe(t: ApunteTema) {
 }
 
 export function PracticaTema({ t, impreso }: { t: ApunteTema; impreso?: boolean }) {
-  const p = t.practica;
+  // El PDF no lleva choice ni desarrollo: se practican en la web.
+  const p = impreso ? undefined : t.practica;
   const fin = finalesDe(t);
   if (!p && !fin.length) return null;
   return (
     <section className="ap-practica">
-      <h4 className="ap-practica__tit">Práctica · {t.titulo}</h4>
+      <h4 className="ap-practica__tit">{impreso ? 'Preguntas de finales' : 'Práctica'} · {t.titulo}</h4>
       {p?.choice.length ? (
         <div className="ap-practica__bloque">
           <h5>Choice</h5>

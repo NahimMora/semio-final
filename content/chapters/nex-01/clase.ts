@@ -69,11 +69,13 @@ const diapos: Diapositiva[] = [
           ['**Cerebelosa**', '**Ya inestable**', 'Igual', '**Negativo**'],
         ],
       },
+      { t: 'interactivo', en: 3, id: 'romberg' },
     ],
     voz: [
       'El equilibrio usa cuatro informaciones: la vista, el vestíbulo, la sensibilidad profunda y el cerebelo. El Romberg le saca la vista al paciente.',
       'Si el problema es de la sensibilidad profunda o del vestíbulo, la vista estaba compensando: al cerrar los ojos, el paciente cae. Romberg positivo; en el vestibular, siempre hacia el mismo lado.',
       'Si el problema es el cerebelo, el paciente ya es inestable con los ojos abiertos, y cerrarlos no cambia nada: Romberg negativo. Ortega lo marca como pregunta segura.',
+      'Probalo: primero si está firme con los ojos abiertos, después qué pasa al cerrarlos.',
     ],
     refs: [{ src: 'mc-neu-2', t: '29:56' }],
   },

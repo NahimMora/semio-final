@@ -48,10 +48,12 @@ const diapos: Diapositiva[] = [
         ],
       },
       { t: 'clave', en: 0, text: 'Lo que viene **dentro de un cilindro** viene **del riñón**, no de la vía urinaria.', tono: 'lilac' },
+      { t: 'interactivo', en: 2, id: 'cilindros' },
     ],
     voz: [
       'Un cilindro se forma dentro del túbulo, como un molde de gelatina. Lo que quede atrapado adentro viene sí o sí del riñón, no de la vejiga ni de la uretra.',
       'Por eso los cilindros hemáticos indican sangre que sale del glomérulo, una glomerulonefritis; los leucocitarios, una infección del riñón, la pielonefritis; los epiteliales, células del túbulo que se desprenden en la necrosis tubular; y los anchos y céreos, túbulos dilatados de un riñón crónico.',
+      'Tocá cada cilindro y mirá qué te dice de dónde está el daño.',
     ],
     refs: [L('416–417')],
   },

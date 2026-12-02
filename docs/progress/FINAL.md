@@ -100,3 +100,8 @@ No hay clase grabada de Merlín de: examen abdominal, examen renal y síndromes 
 **PDF**: los 11 apuntes regenerados en **A4 vertical**, dos columnas, sin páginas a medio llenar (chequeado con PyMuPDF: ninguna página, salvo la última, termina antes del 60 % de la hoja).
 
 **Vista imprimible en el celular**: tenía desborde horizontal; se agregó una regla de pantalla angosta (una columna, cuadros con desplazamiento) que no afecta al PDF.
+
+## 9. 03/12/2026: interactivos de la ERA 2 y PDF sin práctica
+
+- **15 diapositivas interactivas nuevas** en las 12 clases de la ERA 2 (`src/clase/interactivos.tsx`), con datos tomados de los apuntes (Ortega, Argente): ictericia por orina y heces, Child-Pugh, GASA y PBE (hig-01); gravedad y origen de la hemorragia digestiva, cuadro 42-9-1 (dal-01); LCR, cuadro 66-2-1 (men-01); cilindros (rex-01); nefrótico vs nefrítico (rsx-01); activa vs pasiva (som-01); facial central vs periférica y Weber/Rinne (par-01); Romberg (nex-01); síndromes motores (nsx-01); dolor visceral vs somático (aba-01); signos de alarma de la constipación (con-01); ruidos hidroaéreos (dex-01). Probadas en el navegador: todas aparecen y responden, sin errores.
+- **PDF de los apuntes sin maniobras, choice ni desarrollos** (pedido del usuario: los practica en la web). Se mantienen las preguntas reales de finales. En la web el apunte sigue igual.

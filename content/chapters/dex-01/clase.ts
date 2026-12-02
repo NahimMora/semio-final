@@ -47,10 +47,12 @@ const diapos: Diapositiva[] = [
           { titulo: 'Silencio abdominal', tono: 'rose', items: ['El intestino **se paraliza**', 'Peritoneo inflamado', '**Íleo paralítico**: peritonitis'] },
         ],
       },
+      { t: 'interactivo', en: 2, id: 'ruidos' },
     ],
     voz: [
       'Los ruidos te cuentan qué hace el intestino. Si hay un obstáculo, el intestino lucha para vencerlo: los ruidos se vuelven intensos, metálicos, acompañados de cólico. Es el íleo mecánico, la obstrucción.',
       'Si el peritoneo está inflamado, el intestino se paraliza y deja de sonar: el silencio abdominal del íleo paralítico es una señal de alarma de peritonitis.',
+      'Mové la cantidad de ruidos por minuto: de cinco a treinta es normal.',
     ],
     refs: [L('358')],
   },

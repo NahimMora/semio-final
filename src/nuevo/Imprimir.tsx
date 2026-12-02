@@ -33,7 +33,7 @@ export function ImprimirApunte() {
           </ol>
         )}
         <p className="pr-como">
-          Cómo leerlo: cada patología sigue siempre el mismo orden (1 definición · 2 etiología · 3 fisiopatología · 4 clínica · 5 examen físico · 6 clasificación y gravedad · 7 diagnóstico · 8 tratamiento · 9 cómo empiezo en el oral) y cierra con su <b>práctica</b> (choice con respuestas, desarrollo y preguntas reales de finales). Al final del sistema: <b>Lo que no te podés olvidar</b>.
+          Cómo leerlo: cada patología sigue siempre el mismo orden (1 definición · 2 etiología · 3 fisiopatología · 4 clínica · 5 examen físico · 6 clasificación y gravedad · 7 diagnóstico · 8 tratamiento · 9 cómo empiezo en el oral) y cierra con las preguntas reales de finales. Las maniobras, el choice y los desarrollos están en la web. Al final del sistema: <b>Lo que no te podés olvidar</b>.
         </p>
       </header>
       {aps.map((a) => (

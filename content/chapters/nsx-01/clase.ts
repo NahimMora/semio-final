@@ -21,10 +21,12 @@ const diapos: Diapositiva[] = [
           { titulo: '2.ª motoneurona', tono: 'sky', items: ['Se corta la **última vía**', '**Atonía, arreflexia, atrofia**', '**Fasciculaciones**', 'Sin Babinski'] },
         ],
       },
+      { t: 'interactivo', en: 2, id: 'motores' },
     ],
     voz: [
       'Los dos grandes síndromes motores se distinguen por qué neurona se lesiona. En el piramidal, la primera motoneurona, se pierde el freno que la corteza ejerce sobre los reflejos: aparecen espasticidad, hiperreflexia, clonus y Babinski, sin atrofia. Y como la vía se cruza en el bulbo, la parálisis es del lado opuesto a la lesión.',
       'En la segunda motoneurona se corta la última vía hacia el músculo: el músculo queda sin orden, sin tono y sin trofismo. Es la triple A: atonía, arreflexia y atrofia, con fasciculaciones y sin Babinski.',
+      'Marcá los hallazgos del examen y mirá qué síndrome motor arman. Ojo con la hipotonía: está en la segunda motoneurona y en el cerebelo.',
     ],
     refs: [L('489–491')],
   },

@@ -69,11 +69,13 @@ const diapos: Diapositiva[] = [
         ],
       },
       { t: 'clave', en: 0, text: 'Antes de punzar: **fondo de ojo**. Con edema de papila, **no**.', tono: 'rose' },
+      { t: 'interactivo', en: 3, id: 'lcr' },
     ],
     voz: [
       'En la meningitis bacteriana el líquido es turbio, con neutrófilos y glucosa baja.',
       'La viral es la más benigna: líquido claro, linfocitos y glucosa normal. Y la tuberculosa es la trampa: claro y con linfocitos como la viral, pero con glucosa baja y cloruros bajos.',
       'Y antes de punzar, siempre fondo de ojo: con edema de papila la punción está contraindicada, por riesgo de enclavamiento.',
+      'Armá el LCR: aspecto, células, glucosa y cloruros. La glucosa baja separa la bacteriana y la tuberculosa de la viral; los cloruros bajos y el velo de novia apuntan a la tuberculosa.',
     ],
     refs: [{ src: 'neu-rec-1026', t: '41:26' }],
   },
