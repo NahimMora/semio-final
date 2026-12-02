@@ -322,6 +322,8 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'final', docente: ORTEGA, q: '¿Qué es el signo de Hoover?', a: 'Es el **desplazamiento hacia adentro de las últimas costillas durante la inspiración**, porque el diafragma **aplanado** por la hiperinsuflación, al contraerse, tracciona las costillas hacia la línea media. Junto con el **signo de Litten** (retracción inspiratoria de los últimos espacios intercostales) indica **hiperinsuflación importante**, habitual en el **enfisema grave**. (Ojo: el apunte de Marcelo tiene las definiciones de Hoover y Litten cambiadas; vale Argente.)' },
 
+        { t: 'paso', titulo: 'Lo que suma la clase de Merlín (EPOC 1–3)', items: ['Examen de **todo** EPOC, antes de hablar de enfisema o bronquitis: **signos de tabaquismo activo** (dedos y dientes amarillos, olor a tabaco), **espiración prolongada**, sibilancias, cianosis, respiración rápida y superficial, músculos accesorios, taquipnea.', 'Merlín los llama **tipo A** (enfisematoso, «soplador rosado»: delgado o caquéctico, ansioso, tórax en tonel, labios fruncidos, rosado por vasodilatación) y **tipo B** (bronquítico, «abotagado azul»: obeso por el sedentarismo que impone la disnea, facies abotagada, cianosis central, edemas por IC derecha).', 'Tos del EPOC: **matinal**, «de perro», con la expectoración acumulada en la noche.'] },
+        { t: 'ojo', text: 'Corregí estas afirmaciones de las clases de EPOC de Merlín con Argente: el enfisema y la bronquitis crónica **no son complicaciones** que aparecen después de la EPOC: son las **dos formas** que la componen. La **α1-antitripsina** es una **antiproteasa** que frena la elastasa de los neutrófilos, no la que «da elasticidad» ni fabrica surfactante. El enfisema del tabaco (**centroacinar**) predomina en los **vértices**; el **panacinar** (déficit de α1-antitripsina), en las bases. El **paraseptal** no es «el más grave con fibrosis»: está junto a la pleura y forma **bullas** (neumotórax). La **hipercapnia** y la **poliglobulia** precoces son del **bronquítico**; el enfisematoso mantiene la PaCO2 normal hasta etapas avanzadas. El edema agudo de pulmón **no** es un signo radiológico de hipertensión pulmonar. Y en la EPOC no hay que asociar «siempre» el β2 a un corticoide: los corticoides inhalados se reservan para las exacerbaciones frecuentes.' },
         { t: 'sec', n: 6 },
         {
           t: 'cuadro',
@@ -383,7 +385,7 @@ export const apunte: ApunteUnidad = {
           { q: '¿Cómo se clasifica la EPOC?', a: 'GOLD 1–4 por VEF1 (≥ 80, 50–79, 30–49, < 30 %) con VEF1/CVF < 0,70 post-BD; grupos A, B, E por mMRC/CAT y exacerbaciones.' },
         ],
       },
-      fuentes: 'Argente-Álvarez cap. 36-1 (pp. 573–577; cuadro 36-1-3; fig. 36-1-1 Litten-Hoover) · Instituto Merlín PDF 6 «EPOC» · Apunte de Marcelo (EPOC, GOLD, ABE, espirometría) · Apunte de Ortega pp. 101–105.',
+      fuentes: 'Argente-Álvarez cap. 36-1 (pp. 573–577; cuadro 36-1-3; fig. 36-1-1 Litten-Hoover) · Instituto Merlín PDF 6 «EPOC» y clases grabadas «EPOC» 1, 2 y 3 · Apunte de Marcelo (EPOC, GOLD, ABE, espirometría) · Apunte de Ortega pp. 101–105.',
     },
 
     // ═══════════════════════ SÍNDROMES PARENQUIMATOSOS ═══════════════════════
