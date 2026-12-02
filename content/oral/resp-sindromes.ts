@@ -743,7 +743,7 @@ export const apunte: ApunteUnidad = {
         { t: 'paso', titulo: 'Indicaciones', items: ['**Derrame sin causa clara** (Argente): todo derrame se punza salvo la anasarca de causa conocida que responde al tratamiento.', 'Merlín: derrame **> 10 mm** en la Rx sin causa; IC con derrame **unilateral**, **sin respuesta a diuréticos** o > 48 h.', '**Evacuadora** en derrames masivos con disnea; alivio inicial del **neumotórax hipertensivo** (Ortega).'] },
         { t: 'paso', titulo: 'Contraindicaciones (Argente, Ortega)', items: ['**Trastornos de coagulación** no corregibles (tiempo > 2 veces el normal) y **plaquetopenia** (< 25.000–50.000).', 'Derrame muy pequeño (< 1 cm), infección de la piel en el sitio, ventilación mecánica (relativa).'] },
 
-        { t: 'sec', n: 3, titulo: 'Por qué trasudado y exudado son distintos' },
+        { t: 'sec', n: 3, titulo: 'Fisiopatología: por qué trasudado y exudado son distintos' },
         { t: 'paso', titulo: 'Fundamento', items: ['**Trasudado**: pleura **sana**, el líquido sale **pasivamente** por un problema de **presiones** → ultrafiltrado del plasma: **pocas proteínas, poca LDH, pocas células**.', '**Exudado**: pleura **enferma** (inflamada, infectada, tumoral) que se vuelve **permeable** o tiene el drenaje linfático bloqueado → líquido **rico en proteínas, LDH y células**.'] },
 
         { t: 'sec', n: 5, titulo: 'Técnica de la toracocentesis (procedimiento)' },

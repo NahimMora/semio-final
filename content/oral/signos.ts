@@ -22,19 +22,11 @@ export const apunte: ApunteUnidad = {
         'El **referido** se explica por **convergencia**: la víscera y la piel del mismo segmento llegan a la misma neurona del asta dorsal, y el cerebro lo proyecta a la piel.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Sensación **molesta o aflictiva** de una parte del cuerpo, por causa interior o exterior, asociada a un **daño tisular real o potencial**. Es **subjetiva** y funciona como **mecanismo de defensa**.' },
-        {
-          t: 'cuadro',
-          titulo: 'Clasificación',
-          head: ['Tipo', 'Fibras y origen', 'Cómo es', 'Mecanismo / ejemplo'],
-          filas: [
-            ['**Somático**', 'Aδ · piel (superficial), músculo, hueso, articulación (profundo)', 'Agudo, punzante, **bien localizado**, empieza y termina rápido', 'Traumatismo, temperatura extrema, inflamación'],
-            ['**Visceral**', 'C · órganos internos', 'Sordo, **vago**, tardío, **mal localizado**, con síntomas autonómicos (náuseas, sudoración)', '**Distensión** (cólico), **isquemia**, inflamación'],
-            ['**Referido**', 'Convergencia en el asta dorsal', 'Se siente en piel **alejada** del órgano', 'Infarto inferior → epigastrio; vesícula → hombro derecho'],
-            ['**Neuropático**', 'Lesión del propio sistema nervioso', 'Crónico, quemante, **sin estímulo** externo; no responde a AINE', 'Dolor fantasma, talámico, polineuritis'],
-            ['**Psicógeno**', 'Sin lesión demostrable', 'Esporádico, se relaciona con perturbaciones mentales', 'Hipocondría, neurosis'],
-          ],
-        },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Fisiopatología: cómo se conduce', items: ['El **nociceptor** (terminación libre) capta el estímulo → **1.ª neurona** en el ganglio de la raíz posterior → en el asta dorsal libera **sustancia P y glutamato** → la 2.ª neurona **cruza** y sube por la **vía espinotalámica** → tálamo → corteza.', 'Fibras **Aδ** (mielínicas, rápidas): dolor **somático**, agudo, bien localizado · fibras **C** (amielínicas, lentas): dolor **visceral**, sordo, mal localizado.', 'El **referido** se explica por **convergencia**: la víscera y la piel del mismo segmento llegan a la misma neurona del asta dorsal, y el cerebro lo proyecta a la piel.'] },
+        { t: 'sec', n: 4, titulo: 'Clínica: cómo se interroga' },
         {
           t: 'cuadro',
           titulo: 'Cómo se interroga: ALICIA (+ desencadenantes y acompañantes)',
@@ -75,6 +67,19 @@ export const apunte: ApunteUnidad = {
             '**Analgesia**: no duele ante un estímulo doloroso · **hipoalgesia**: duele menos · **neuralgia**: dolor en el territorio de un nervio.',
           ],
         },
+        { t: 'sec', n: 6 },
+        {
+          t: 'cuadro',
+          titulo: 'Clasificación',
+          head: ['Tipo', 'Fibras y origen', 'Cómo es', 'Mecanismo / ejemplo'],
+          filas: [
+            ['**Somático**', 'Aδ · piel (superficial), músculo, hueso, articulación (profundo)', 'Agudo, punzante, **bien localizado**, empieza y termina rápido', 'Traumatismo, temperatura extrema, inflamación'],
+            ['**Visceral**', 'C · órganos internos', 'Sordo, **vago**, tardío, **mal localizado**, con síntomas autonómicos (náuseas, sudoración)', '**Distensión** (cólico), **isquemia**, inflamación'],
+            ['**Referido**', 'Convergencia en el asta dorsal', 'Se siente en piel **alejada** del órgano', 'Infarto inferior → epigastrio; vesícula → hombro derecho'],
+            ['**Neuropático**', 'Lesión del propio sistema nervioso', 'Crónico, quemante, **sin estímulo** externo; no responde a AINE', 'Dolor fantasma, talámico, polineuritis'],
+            ['**Psicógeno**', 'Sin lesión demostrable', 'Esporádico, se relaciona con perturbaciones mentales', 'Hipocondría, neurosis'],
+          ],
+        },
       ],
       oral: '«El dolor es una sensación molesta o aflictiva de una parte del cuerpo, por causa interna o externa, asociada a un daño tisular real o potencial; es subjetivo y cumple una función de defensa. Se conduce desde el nociceptor por fibras A delta, rápidas, que dan el dolor somático, agudo y bien localizado, y por fibras C, lentas, que dan el visceral, sordo y mal localizado; la segunda neurona cruza y sube por la vía espinotalámica hasta el tálamo y la corteza. Se clasifica en somático, visceral, referido —por convergencia en el asta dorsal—, neuropático y psicógeno. Para interrogarlo uso ALICIA: antigüedad, localización, irradiación, carácter, intensidad, y atenuantes o agravantes, y además pregunto desencadenantes y síntomas acompañantes.»',
       repreguntas: [
@@ -109,6 +114,7 @@ export const apunte: ApunteUnidad = {
         'En la **hipertermia** el termostato está normal: el cuerpo produce o recibe más calor del que puede disipar. Por eso **los antitérmicos no sirven**.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Elevación **regulada** de la temperatura corporal por encima de lo normal, por **reprogramación del centro termorregulador del hipotálamo** mediada por citocinas ante un estímulo pirogénico.' },
         {
           t: 'clave',
@@ -120,6 +126,10 @@ export const apunte: ApunteUnidad = {
             '**Hipotermia** < 35 °C (central).',
           ],
         },
+        { t: 'sec', n: 2 },
+        { t: 'paso', titulo: 'Causas', text: '**Infecciones** (las más frecuentes), **neoplasias** (linfomas, leucemias, tumor renal), **colagenopatías** y vasculitis, **fármacos**, trombosis y TEP, necrosis tisular (infarto), hemólisis, endocrinas (tirotoxicosis).' },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Fisiopatología', items: ['Un **pirógeno exógeno** (germen, toxina) activa macrófagos y monocitos → liberan **pirógenos endógenos** (IL-1, IL-6, TNF) → en el hipotálamo anterior inducen **PGE2** → sube el **termostato** (punto de ajuste).', 'Con el termostato más alto el cuerpo «siente frío»: **escalofríos**, vasoconstricción y abrigo hasta llegar al nuevo valor. Cuando el estímulo cede, el termostato baja: **sudoración** y vasodilatación.', 'En la **hipertermia** el termostato está normal: el cuerpo produce o recibe más calor del que puede disipar. Por eso **los antitérmicos no sirven**.'] },
         {
           t: 'cuadro',
           titulo: 'Fiebre vs hipertermia',
@@ -131,6 +141,7 @@ export const apunte: ApunteUnidad = {
             ['Antitérmicos', 'Sirven', '**No sirven**: enfriamiento físico'],
           ],
         },
+        { t: 'sec', n: 4 },
         {
           t: 'paso',
           titulo: 'Etapas',
@@ -141,6 +152,10 @@ export const apunte: ApunteUnidad = {
             '**Descenso**: **en crisis** (brusco, con sudoración: neumonía) o **en lisis** (gradual: fiebre tifoidea).',
           ],
         },
+        { t: 'ojo', text: '**Síndrome febril** no es solo la temperatura: se acompaña de taquicardia (≈ 10 lpm por grado), taquipnea, escalofríos, sed, oliguria, anorexia, astenia y cefalea. Excepción: la fiebre tifoidea da **bradicardia relativa**.' },
+        { t: 'sec', n: 5 },
+        { t: 'paso', titulo: 'Cómo la mido', text: '**Termómetro** en axila seca (3–5 minutos), boca o recto (la rectal es ≈ 0,5 °C más alta); registrar la hora, porque la temperatura es **más baja a la mañana** y más alta a la tarde. Buscar el **foco**: piel, fauces, oídos, pulmón, abdomen, orina, articulaciones, soplos (endocarditis).' },
+        { t: 'sec', n: 6 },
         {
           t: 'cuadro',
           titulo: 'Curvas térmicas',
@@ -157,7 +172,6 @@ export const apunte: ApunteUnidad = {
           titulo: 'Fiebre de origen desconocido',
           text: '**≥ 38,3 °C** en varias tomas · más de **3 semanas** · sin diagnóstico tras **una semana de estudio** internado. Causas: **infecciones** (TBC, endocarditis), **neoplasias** (linfomas), **colagenopatías**.',
         },
-        { t: 'ojo', text: '**Síndrome febril** no es solo la temperatura: se acompaña de taquicardia (≈ 10 lpm por grado), taquipnea, escalofríos, sed, oliguria, anorexia, astenia y cefalea. Excepción: la fiebre tifoidea da **bradicardia relativa**.' },
       ],
       oral: '«La fiebre es una elevación regulada de la temperatura por encima de lo normal, por reprogramación del centro termorregulador del hipotálamo. Un pirógeno exógeno activa a los macrófagos, que liberan pirógenos endógenos —interleucina 1, 6 y TNF—; en el hipotálamo se produce prostaglandina E2 y sube el punto de ajuste. Se considera fiebre más de 37,2 a la mañana o 37,7 a la tarde. Tiene tres etapas: ascenso con escalofríos, fastigio y descenso, en crisis o en lisis. Por su curva puede ser continua, remitente, intermitente o recurrente. Se diferencia de la hipertermia, donde el termostato es normal y falla la pérdida de calor, por eso no responde a antitérmicos.»',
       repreguntas: [
@@ -190,7 +204,9 @@ export const apunte: ApunteUnidad = {
         '**Disnea paroxística nocturna**: de noche se reabsorbe el edema de las piernas → aumenta el volumen → la presión capilar pulmonar sube y lo **despierta** con falta de aire.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Sensación **subjetiva** de falta de aire: respiración **consciente, desagradable y trabajosa**. Componente subjetivo (lo que siente) y objetivo (uso de músculos accesorios, taquipnea, tiraje).' },
+        { t: 'sec', n: 2, titulo: 'Causas y mecanismos' },
         {
           t: 'cuadro',
           titulo: 'Mecanismos (causas)',
@@ -203,6 +219,21 @@ export const apunte: ApunteUnidad = {
             ['**Psicógena**', 'Ansiedad, pánico (hiperventilación → hipocapnia)'],
           ],
         },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Fisiopatología', items: ['Aparece cuando el **trabajo respiratorio** que hace falta supera lo que el paciente percibe como normal: necesita **ventilar más**, le cuesta **mover el aire**, le cuesta **expandir** el pulmón o los **músculos** no alcanzan.', '**Ortopnea**: acostado vuelve sangre de las piernas al tórax → **congestión pulmonar** (IC izquierda) y el diafragma sube. Sentado mejora.', '**Disnea paroxística nocturna**: de noche se reabsorbe el edema de las piernas → aumenta el volumen → sube la presión capilar pulmonar y lo **despierta** con falta de aire.'] },
+        { t: 'sec', n: 5, titulo: 'Examen: qué miro' },
+        {
+          t: 'cuadro',
+          titulo: 'Ritmos respiratorios patológicos',
+          head: ['Ritmo', 'Cómo es', 'Cuándo'],
+          filas: [
+            ['**Cheyne-Stokes**', 'Respiraciones que crecen y decrecen en amplitud y terminan en **apnea**', 'IC grave, lesiones neurológicas'],
+            ['**Biot**', 'Respiraciones **irregulares** con apneas de duración variable', 'Daño bulbar, meningitis'],
+            ['**Kussmaul**', 'Respiraciones **amplias, profundas** y regulares', '**Acidosis metabólica** (cetoacidosis, uremia)'],
+          ],
+        },
+        { t: 'ojo', text: 'La **frecuencia respiratoria normal** varía según el texto: Merlín 12–16, Califano 16–20, el apunte de Ortega 16–24 rpm. En el oral decí **12 a 20** y aclará que el límite cambia según la fuente. **Taquipnea** es FR aumentada; **disnea** es la sensación: un paciente puede estar taquipneico sin disnea.' },
+        { t: 'sec', n: 6 },
         {
           t: 'cuadro',
           titulo: 'Clasificación',
@@ -215,17 +246,6 @@ export const apunte: ApunteUnidad = {
             ['**Tiempo respiratorio**', '**Inspiratoria** (obstrucción alta: estridor o cornaje, tiraje) · **espiratoria** (asma, EPOC)'],
           ],
         },
-        {
-          t: 'cuadro',
-          titulo: 'Ritmos respiratorios patológicos',
-          head: ['Ritmo', 'Cómo es', 'Cuándo'],
-          filas: [
-            ['**Cheyne-Stokes**', 'Respiraciones que crecen y decrecen en amplitud y terminan en **apnea**', 'IC grave, lesiones neurológicas'],
-            ['**Biot**', 'Respiraciones **irregulares** con apneas de duración variable', 'Daño bulbar, meningitis'],
-            ['**Kussmaul**', 'Respiraciones **amplias, profundas** y regulares', '**Acidosis metabólica** (cetoacidosis, uremia)'],
-          ],
-        },
-        { t: 'ojo', text: 'La **frecuencia respiratoria normal** varía según el texto: Merlín 12–16, Califano 16–20, el apunte de Ortega 16–24 rpm. En el oral decí **12 a 20** y aclará que el límite cambia según la fuente. **Taquipnea** es FR aumentada; **disnea** es la sensación: un paciente puede estar taquipneico sin disnea.' },
         { t: 'ojo', text: 'Clase funcional: el apunte de Ortega agrega un grado **V** (edema agudo de pulmón, según Hodara). La clasificación de la **NYHA** tiene **cuatro** clases: es la que conviene decir.' },
         {
           t: 'cuadro',
@@ -240,6 +260,7 @@ export const apunte: ApunteUnidad = {
             ['**Posición**', '**Ortopnea** · **trepopnea** (decúbito lateral: derrame) · **platipnea** (de pie, con ortodesoxia: mixoma de AI, síndrome hepatopulmonar)'],
           ],
         },
+        { t: 'sec', n: 9 },
         { t: 'final', docente: ROCHA, q: 'Clasificación de la disnea.', a: 'Empezar por la **definición** (sensación subjetiva de falta de aire, respiración consciente, desagradable y trabajosa) y clasificar según Ortega: por **modo** (gradual, brusco, progresivo, paroxístico nocturno), **forma** (aguda: minutos a horas; crónica: semanas a meses), **clase funcional** (de esfuerzo, de reposo, DPN), **grado** (I a IV según el esfuerzo; Hodara agrega V: EAP), **tipo** (inspiratoria con estridor/cornaje y tiraje; espiratoria) y **posición** (ortopnea, trepopnea, platipnea). Dar un ejemplo de cada una.' },
       ],
       oral: '«La disnea es la sensación subjetiva de falta de aire, una respiración consciente, desagradable y trabajosa; tiene un componente subjetivo y uno objetivo, como el uso de músculos accesorios. Se produce por aumento de los requerimientos ventilatorios, aumento de la resistencia de la vía aérea, disminución de la distensibilidad del pulmón o la caja torácica, falla neuromuscular o causas psicógenas. Se clasifica por su forma en aguda o crónica; por clase funcional de I a IV según el esfuerzo que la desencadena; y por la posición: ortopnea, típica de la insuficiencia cardíaca izquierda, trepopnea en el derrame y platipnea. La disnea paroxística nocturna despierta al paciente y mejora sentado. Según el tiempo respiratorio puede ser inspiratoria, por obstrucción alta, o espiratoria, como en el asma.»',
@@ -276,7 +297,12 @@ export const apunte: ApunteUnidad = {
         'Si la sangre sale bien oxigenada pero **circula lento** por la periferia, los tejidos le sacan más oxígeno: cianosis **periférica**, en zonas frías y distales, sin tocar la lengua.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Coloración **azulada** de piel y mucosas por aumento de la **hemoglobina reducida** en sangre capilar, **≥ 5 g/dL**.' },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Fisiopatología', items: ['El azul lo da la **hemoglobina reducida** (sin oxígeno) en los capilares: se ve cuando supera **5 g/dL**. Se busca donde la piel es fina y muy vascularizada: labios, lengua, lechos ungueales, orejas.', 'Si la sangre **sale del pulmón** ya mal oxigenada (pulmón o cortocircuito), toda la sangre arterial está insaturada: cianosis **central**, que se ve también en la lengua.', 'Si sale bien oxigenada pero **circula lento** por la periferia, los tejidos le sacan más oxígeno: cianosis **periférica**, en zonas frías y distales, sin tocar la lengua.'] },
+        { t: 'ojo', text: 'La anemia **dificulta** ver la cianosis (cuesta llegar a 5 g/dL de Hb reducida) y la poliglobulia la **facilita**.' },
+        { t: 'sec', n: 6, titulo: 'Clasificación y causas' },
         {
           t: 'cuadro',
           titulo: 'Central vs periférica',
@@ -292,6 +318,7 @@ export const apunte: ApunteUnidad = {
           ],
         },
         { t: 'paso', titulo: 'Mixta', text: 'Central y periférica a la vez: **cortocircuitos de derecha a izquierda** (Fallot, Eisenmenger) o insuficiencia cardíaca con congestión pulmonar.' },
+        { t: 'sec', n: 5 },
         {
           t: 'paso',
           titulo: 'Examen y diferencial',
@@ -301,7 +328,9 @@ export const apunte: ApunteUnidad = {
             'Buscar **hipocratismo digital** (dedos en palillo de tambor, uñas en vidrio de reloj) en la hipoxemia crónica.',
           ],
         },
-        { t: 'ojo', text: 'La anemia **dificulta** ver la cianosis (cuesta llegar a 5 g/dL de Hb reducida) y la poliglobulia la **facilita**.' },
+        { t: 'sec', n: 7 },
+        { t: 'paso', titulo: 'Estudios', text: '**Oximetría de pulso** y **gases en sangre** (la central tiene la saturación arterial baja; la periférica, normal); prueba del **oxígeno al 100 %** (no corrige los cortocircuitos); **co-oximetría** si se sospecha metahemoglobina.' },
+        { t: 'sec', n: 9 },
         { t: 'final', docente: ORTEGA, q: 'Cianosis: metahemoglobinemia. Pigmentación: argiria.', a: '**Metahemoglobinemia**: Ortega la ubica entre las causas de **cianosis central** por **alteración de la hemoglobina** (p. ej., ingesta de **nitratos**): el hierro oxidado no transporta oxígeno y la cianosis **no mejora con O2**. **Argiria**: depósito cutáneo de **sales de plata** por ingesta prolongada de medicamentos que la contienen (nitrato de plata); da color azulado que **no desaparece a la vitropresión** — es el **diagnóstico diferencial** de la cianosis, que sí desaparece.' },
       ],
       oral: '«La cianosis es la coloración azulada de piel y mucosas por aumento de la hemoglobina reducida en los capilares, por encima de 5 gramos por decilitro. Se clasifica en central, cuando la sangre arterial ya sale desaturada por una enfermedad pulmonar o un cortocircuito: es generalizada, caliente, compromete la lengua y mejora con oxígeno; y periférica, cuando la sangre arterial está bien saturada pero circula lento y los tejidos extraen más oxígeno: es acral, fría, no compromete la lengua y mejora con calor. La mixta combina ambas. Con la vitropresión la cianosis desaparece, a diferencia de la argiria.»',
@@ -336,7 +365,12 @@ export const apunte: ApunteUnidad = {
         'Para que sea **generalizado** además el riñón tiene que **retener sodio y agua**: si no, el líquido se agotaría.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Acumulación excesiva de **líquido en el intersticio**, que el paciente refiere como «hinchazón». Si es generalizado y con líquido en las serosas (pleura, pericardio, peritoneo): **anasarca**.' },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Fisiopatología: fuerzas de Starling', items: ['En el capilar, el agua **sale** empujada por la **presión hidrostática** y **vuelve** atraída por la **presión oncótica** (albúmina); lo que sobra lo saca la **linfa**.', 'Hay edema si **sube la hidrostática** (insuficiencia cardíaca, trombosis), **baja la oncótica** (nefrótico, cirrosis, desnutrición), **aumenta la permeabilidad** (inflamación, alergia) o **falla el drenaje linfático**.', 'Para que sea **generalizado** además el riñón tiene que **retener sodio y agua**: si no, el líquido se agotaría.'] },
+        { t: 'final', docente: ROCHA, q: 'Fisiología de las fuerzas de Starling: ¿dónde se producen?', a: 'En el **capilar** (microcirculación), entre el plasma y el **intersticio**. Empujan el líquido **hacia afuera** la **presión hidrostática capilar** (Argente: **35 mmHg en la rama arterial, 10 en la venosa**) y la oncótica intersticial; lo retienen **adentro** la **presión oncótica plasmática** (albúmina, **25 mmHg**) y la presión tisular (5 mmHg). En el **extremo arterial** predomina la **filtración** (+6 mmHg) y en el **extremo venoso** la **reabsorción** (−19 mmHg); el sobrante lo drena la **linfa**. Argente aclara que el esquema es simplificado: los intercambios ocurren a lo largo de todo el capilar. Hay **edema** cuando ↑ hidrostática, ↓ oncótica, ↑ **permeabilidad** o falla el **drenaje linfático**, y para que sea generalizado el riñón **retiene sodio y agua**.' },
+        { t: 'sec', n: 2, titulo: 'Causas: los cuatro edemas' },
         {
           t: 'cuadro',
           titulo: 'Los cuatro edemas que se comparan',
@@ -355,6 +389,7 @@ export const apunte: ApunteUnidad = {
           titulo: 'Otros que no dejan fóvea',
           items: ['**Linfedema**: duro, crónico, piel en cáscara de naranja (cirugía de mama, filariasis).', '**Mixedema**: hipotiroidismo; mucopolisacáridos, pretibial, piel seca y fría.'],
         },
+        { t: 'sec', n: 5 },
         {
           t: 'paso',
           titulo: 'Examen físico',
@@ -369,6 +404,7 @@ export const apunte: ApunteUnidad = {
           titulo: 'Graduación de la fóvea',
           items: ['**+** leve, desaparece enseguida · **++** ≈ 4 mm, ≈ 15 s · **+++** ≈ 6 mm, hasta 1 min · **++++** ≈ 1 cm, 3–5 min.', 'Por extensión: tobillo → rodilla → muslo y genitales → abdomen → **anasarca**.'],
         },
+        { t: 'sec', n: 6 },
         {
           t: 'cuadro',
           titulo: 'Clasificación del edema (Ortega pp. 18–19) — pregunta de la Dra. Rocha',
@@ -382,8 +418,8 @@ export const apunte: ApunteUnidad = {
             ['**Cruces**', '**X** hasta la rodilla · **XX** muslo y genitales · **XXX** flancos y abdomen · **XXXX** anasarca'],
           ],
         },
+        { t: 'sec', n: 9 },
         { t: 'final', docente: ROCHA, q: 'Clasificación del edema y cómo se llama el signo.', a: 'Definición (exceso de líquido en el intersticio; generalizado con serosas: **anasarca**) → clasificación (cuadro): **localizado o generalizado**; por mecanismo **circulatorio, discrásico, inflamatorio, angioneurótico**; los que **no dejan fóvea** (oculto, mixedema, linfedema); y la graduación en **sextos**, en **grados** (profundidad y duración) o en **cruces**. El signo es el **signo de Godet o de la fóvea**: presionar con el pulgar unos segundos sobre un **plano óseo** (detrás del maléolo interno, cara anterior de la tibia, **sacro** en el postrado) y observar si queda la depresión.' },
-        { t: 'final', docente: ROCHA, q: 'Fisiología de las fuerzas de Starling: ¿dónde se producen?', a: 'En el **capilar** (microcirculación), entre el plasma y el **intersticio**. Empujan el líquido **hacia afuera** la **presión hidrostática capilar** (Argente: **35 mmHg en la rama arterial, 10 en la venosa**) y la oncótica intersticial; lo retienen **adentro** la **presión oncótica plasmática** (albúmina, **25 mmHg**) y la presión tisular (5 mmHg). En el **extremo arterial** predomina la **filtración** (+6 mmHg) y en el **extremo venoso** la **reabsorción** (−19 mmHg); el sobrante lo drena la **linfa**. Argente aclara que el esquema es simplificado: los intercambios ocurren a lo largo de todo el capilar. Hay **edema** cuando ↑ hidrostática, ↓ oncótica, ↑ **permeabilidad** o falla el **drenaje linfático**, y para que sea generalizado el riñón **retiene sodio y agua**.' },
       ],
       oral: '«El edema es la acumulación excesiva de líquido en el intersticio; generalizado y con líquido en las serosas se llama anasarca. Se produce por alteración de las fuerzas de Starling: aumento de la presión hidrostática, disminución de la oncótica, aumento de la permeabilidad capilar o falla del drenaje linfático, y para que sea generalizado hace falta que el riñón retenga sodio y agua. Se clasifica en circulatorio, por hidrostática, que es de declive, vespertino y frío, como en la insuficiencia cardíaca; discrásico, por baja oncótica, en párpados y matinal, como en el nefrótico; inflamatorio, caliente, rojo y doloroso; y angioneurótico, brusco, en la cara. Se explora con el signo de Godet o fóvea, presionando contra un plano óseo detrás del maléolo interno o en el sacro.»',
       repreguntas: [

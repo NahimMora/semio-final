@@ -357,6 +357,11 @@ function Maniobra({ m, impreso }: { m: (typeof MANEUVERS)[number]; impreso?: boo
   );
 }
 
+/** El «Para entenderlo» se omite en el impreso solo si el paso 3 ya es la fisiopatología (evita duplicarla). */
+function tieneFisiopatologia(t: ApunteTema): boolean {
+  return t.bloques.some((b) => b.t === 'sec' && b.n === 3 && (!b.titulo || /fisiopatolog/i.test(b.titulo)));
+}
+
 export function TemaOral({ t, impreso }: { t: ApunteTema; impreso?: boolean }) {
   return (
     <section className="ap-tema" id={t.tema}>
@@ -364,7 +369,7 @@ export function TemaOral({ t, impreso }: { t: ApunteTema; impreso?: boolean }) {
         <h3>{t.titulo}</h3>
         <span className="ap-bol">{textoBolillasDe(t.tema)}</span>
       </header>
-      {impreso && t.porque && !t.bloques.some((b) => b.t === 'sec') && (
+      {impreso && t.porque && !tieneFisiopatologia(t) && (
         <div className="ap-porque">
           <h4>Para entenderlo</h4>
           <ol>
