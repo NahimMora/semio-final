@@ -6,7 +6,8 @@ const ORTEGA = 'Dr. Ortega';
 /*
  * Cardiovascular: motivos de consulta — apunte para el oral.
  * Base: apunte de Ortega («Motivos de consulta del aparato cardiovascular» pp. 129–141) y Merlín
- * («Disnea cardíaca», «Dolor cardíaco», «Palpitaciones, síncope y lipotimia»), contrastados con Argente cap. 27 y 32.
+ * («Disnea cardíaca», «Dolor cardíaco», «Palpitaciones, síncope y lipotimia» y las dos clases grabadas de motivos
+ * de consulta, transcriptas el 03/12), contrastados con Argente cap. 27 y 32.
  */
 export const apunte: ApunteUnidad = {
   unidad: 'cardio-mc',
@@ -21,7 +22,11 @@ export const apunte: ApunteUnidad = {
         'Si la oclusión es **completa y prolongada** (más de 30 minutos), el músculo se necrosa: **infarto**.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Dolor torácico por **isquemia miocárdica transitoria**: desequilibrio entre el **aporte** y la **demanda** de oxígeno del miocardio.' },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Mecanismo', items: ['**Aterosclerosis** coronaria: la placa estrecha la luz; en reposo alcanza y con el **esfuerzo** (más demanda) no.', '**Accidente de placa** (rotura con trombo): angina de **reposo**, inestable o infarto.', '**Espasmo coronario**: angina de **Prinzmetal** (frío, emociones, cocaína).'] },
+        { t: 'sec', n: 4 },
         {
           t: 'cuadro',
           titulo: 'El dolor anginoso típico',
@@ -36,27 +41,43 @@ export const apunte: ApunteUnidad = {
             ['**Acompañantes**', 'Sudoración, disnea, náuseas y vómitos (cara inferior), palpitaciones, mareo'],
           ],
         },
+        { t: 'ojo', text: 'Lo que Merlín dice que **siempre preguntan**: la localización retroesternal es la más común (~70 %), pero en **diabéticos** (neuropatía), **ancianos** y **mujeres** la isquemia puede presentarse **sin dolor típico**, con **disnea** como **equivalente anginoso**; también con irradiación **atípica** (epigastrio, interescapular). Por eso el **infarto indoloro** se ve en diabéticos y ancianos.' },
+        { t: 'sec', n: 6 },
+        {
+          t: 'cuadro',
+          titulo: 'Clasificación por el desencadenante (Ortega, Merlín)',
+          head: ['Tipo', 'Cómo es'],
+          filas: [
+            ['**De esfuerzo**', 'La **más frecuente**; a menudo con los **primeros esfuerzos de la mañana** (lavarse los dientes): «angina del despertar» o de primer esfuerzo'],
+            ['**De reposo**', 'Sin esfuerzo; traduce **mayor isquemia**; casi siempre por **accidente de placa**'],
+            ['**De decúbito** (Vázquez)', 'Un tiempo después de acostarse, lo **despierta**, con **disnea**; mejora **sentado**'],
+            ['**Prinzmetal** (variante, paradójica)', 'En **reposo o durante el sueño**, por **espasmo**; el paciente **tolera el esfuerzo**; da falsos negativos en las pruebas de isquemia'],
+          ],
+        },
         {
           t: 'cuadro',
           titulo: 'Angina estable, inestable e infarto',
           head: ['', 'Duración', 'Cuándo aparece', 'Nitroglicerina'],
           filas: [
-            ['**Estable**', 'Minutos', 'Siempre con el **mismo esfuerzo** (sin cambios en los últimos 3 meses)', 'Cede'],
-            ['**Inestable**', 'Más larga', '**De reciente comienzo**, **progresiva** (con menos esfuerzo) o **de reposo**', 'Cede parcialmente'],
+            ['**Estable**', 'Minutos', 'Siempre con el **mismo esfuerzo**: no varía en número, intensidad ni duración en los **últimos 3 meses** (Ortega)', 'Cede'],
+            ['**Inestable** (la causa más frecuente de internación)', 'Más larga', '**De reciente comienzo** (< 3 meses), **progresiva** (empeora en los últimos 2 meses, con esfuerzos cada vez menores) o **de reposo**; **emergencia**: puede preceder al infarto', 'Cede parcialmente'],
             ['**Infarto**', '**> 30 min**', 'Con frecuencia en **reposo**; sensación de muerte inminente', '**No cede**'],
           ],
         },
         { t: 'paso', titulo: 'Otras formas', items: ['**Prinzmetal** (variante): en reposo o de noche, por **espasmo coronario**, con esfuerzos bien tolerados.', '**De decúbito** (Vázquez): al acostarse, por más retorno venoso.', 'Hoy se agrupan como **síndrome coronario agudo** con o sin elevación del ST.'] },
+        { t: 'sec', n: 7, titulo: 'Diagnóstico diferencial del dolor torácico' },
         {
           t: 'cuadro',
-          titulo: 'Diferencial del dolor torácico',
+          titulo: 'Diferencial del dolor torácico (Ortega, Argente, Merlín)',
           head: ['Origen', 'Cómo es'],
           filas: [
-            ['**Pericarditis**', 'Punzante, **empeora con la inspiración, la tos y los movimientos**, **mejora inclinado hacia adelante**'],
-            ['**Disección aórtica**', '**Desgarrante**, máximo desde el inicio, **migra** hacia la espalda y el abdomen'],
+            ['**Pericarditis**', 'Comienzo **lento y progresivo** (proceso inflamatorio o infeccioso de la hoja parietal); retroesternal, irradia al cuello, hombros y trapecio; **urente o punzante**; **empeora con la inspiración, la tos, el hipo y los movimientos**, **mejora inclinado hacia adelante**; **no cede con nitroglicerina** (sí con antiinflamatorios)'],
+            ['**Disección aórtica**', '**Brusco, desgarrante**, muy intenso, **máximo desde el inicio**; retroesternal, **migra** hacia el cuello, la espalda y la región lumbar según hasta dónde llega la disección'],
             ['**Pleural**', '**Puntada de costado**, aumenta con la respiración y la tos'],
+            ['**Esofágico** (reflujo, espasmo)', 'Ardor retroesternal, relación con las comidas y el decúbito; el espasmo **puede ceder con nitritos** y confundir'],
           ],
         },
+        { t: 'ojo', text: 'Regla que repite Merlín: **todo dolor de pecho lleva un ECG**; lo primero es **descartar el infarto** (y después disección, pericarditis y reflujo).' },
         {
           t: 'cuadro',
           titulo: 'Angina vs infarto (IAM) — pregunta del Dr. De la Vega',
@@ -71,6 +92,8 @@ export const apunte: ApunteUnidad = {
             ['Marcadores', 'Normales', '**Troponina** y enzimas cardíacas elevadas (Argente, Merlín)'],
           ],
         },
+        { t: 'sec', n: 5, titulo: 'Examen físico del paciente con infarto (Merlín, Ortega)' },
+        { t: 'paso', titulo: 'Qué encuentro', items: ['**Facies ansiosa** o angustiada, **pálido**, **sudoroso** (diaforesis fría), **signo de Levine**.', '**Taquicardia** y **taquipnea**; TA **normal, alta o baja** según la causa y la extensión (la hipotensión sugiere falla de bomba).', 'Auscultación: **R1 y R2 hipofonéticos**; **R3 y R4** según la disfunción ventricular; crepitantes si hay congestión.', 'Según la extensión de la necrosis: **insuficiencia ventricular**, **edema agudo de pulmón**, **shock cardiogénico**, **arritmias**; reactantes de fase aguda: **fiebre**, **leucocitosis**, **VSG** acelerada.', 'Laboratorio: **CPK-MB** y **troponinas**. ECG: **supradesnivel del ST** (lesión, oclusión total) o **infradesnivel** (isquemia sin supradesnivel).'] },
         { t: 'final', docente: VEGA, q: 'Diferencia entre angina de pecho e IAM.', a: 'Ambos son cardiopatía isquémica por desequilibrio entre aporte y demanda de O2, casi siempre por **aterosclerosis**. La **angina** es **isquemia transitoria** sin necrosis: dolor retroesternal opresivo de **3–10 min**, con el esfuerzo, que **cede con reposo y nitroglicerina**. El **infarto** es **necrosis** por oclusión prolongada: dolor más intenso, **> 30 min**, a menudo en reposo, con sudoración, vómitos y sensación de muerte, que **no cede** con nitritos; se confirma con el **ECG** (supradesnivel del ST, onda Q) y la **troponina**. La **angina inestable** (de reciente comienzo, progresiva o de reposo) es el puente entre ambas (síndrome coronario agudo).' },
         { t: 'final', docente: ORTEGA, q: 'Ángor: angina de pecho.', a: 'Definición (dolor por **isquemia miocárdica transitoria**), mecanismo (demanda > aporte), características del dolor (**retroesternal, opresivo, Levine, irradiación** a brazo izquierdo, cuello y mandíbula, **3–10 min**, **esfuerzo**, cede con **reposo y nitroglicerina**), tipos (**estable, inestable, Prinzmetal**) y diferencial (pericarditis, disección, pleural).' },
       ],
@@ -95,7 +118,7 @@ export const apunte: ApunteUnidad = {
           { q: 'Diferencial del dolor torácico.', a: 'Pericarditis, disección, pleural, esofágico.' },
         ],
       },
-      fuentes: 'Apunte de Ortega, pp. 132–136 · Instituto Merlín, «Dolor cardíaco» y «Cardiopatía isquémica» · Argente-Álvarez, cap. 27-2 y 32-1.',
+      fuentes: 'Apunte de Ortega, pp. 132–136 · Instituto Merlín, «Dolor cardíaco», «Cardiopatía isquémica» y clase grabada «Motivos de consulta cardio» 1 · Argente-Álvarez, cap. 27-2 y 32-1.',
     },
     {
       tema: 'mc-cardio',
@@ -106,6 +129,7 @@ export const apunte: ApunteUnidad = {
         'Las **palpitaciones** son la percepción del propio latido: aparecen cuando **cambia bruscamente el ritmo** o cuando el umbral de percepción baja (ansiedad).',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Disnea cardíaca' },
         {
           t: 'cuadro',
           titulo: 'Disnea cardíaca',
@@ -118,6 +142,30 @@ export const apunte: ApunteUnidad = {
             ['**Edema agudo de pulmón**', 'La forma máxima: disnea de reposo, **crepitantes**, tos con **esputo asalmonado**, sudoración fría'],
           ],
         },
+        { t: 'paso', titulo: 'Por qué la paroxística nocturna (así lo pide Merlín)', text: 'En **decúbito** se **reabsorbe el líquido intersticial** (edemas), **aumenta el retorno venoso** y la velocidad de llenado diastólico; el ventrículo izquierdo que falla no lo maneja y el pulmón se congestiona. Es **paroxística** porque aparece de forma **brusca y episódica**, y **nocturna** porque ocurre acostado, durmiendo. Puede terminar en **edema agudo de pulmón**.' },
+        {
+          t: 'cuadro',
+          titulo: 'Disnea cardíaca vs respiratoria — pregunta de examen según Merlín',
+          head: ['', 'Cardíaca', 'Respiratoria'],
+          filas: [
+            ['Cuándo aparece', 'Con el **esfuerzo** y también en **reposo** y **decúbito**', 'Sobre todo con el **esfuerzo**'],
+            ['Decúbito', '**No lo tolera** (ortopnea)', 'Puede permanecer acostado aun en grados avanzados'],
+            ['Horario', 'Se acentúa en las **últimas horas del día** y de **noche**', 'Más intensa **a la mañana**, después del reposo nocturno (secreciones)'],
+          ],
+        },
+        {
+          t: 'cuadro',
+          titulo: 'Asma cardíaca vs asma bronquial — pregunta de examen según Merlín',
+          head: ['', 'Asma cardíaca', 'Asma bronquial'],
+          filas: [
+            ['Mecanismo', '**Edema peribronquial** por congestión (IC izquierda)', 'Inflamación y broncoespasmo de la vía aérea'],
+            ['Cuándo', 'Desencadenada por el **esfuerzo** o de noche; **precede al edema agudo de pulmón**', 'Alérgenos, frío, infecciones, ejercicio; antecedentes atópicos'],
+            ['Auscultación', 'Roncos y sibilancias **más crepitantes en las bases**', 'Sibilancias **sin** crepitantes'],
+            ['Otros', 'Ortopnea, cardiopatía conocida, R3', 'Joven, episodios previos, mejora con broncodilatadores'],
+          ],
+        },
+        { t: 'paso', titulo: 'Otras causas de disnea (para el diferencial)', text: '**Cardíacas**; **pulmonares** (asma, EPOC, neumonía, derrame, neumotórax); **neuromusculares** (Guillain-Barré, miastenia gravis); **metabólicas** (anemia, acidosis); **funcional** (ansiedad, pánico).' },
+        { t: 'sec', n: 4, titulo: 'Palpitaciones' },
         {
           t: 'paso',
           titulo: 'Palpitaciones',
@@ -127,6 +175,19 @@ export const apunte: ApunteUnidad = {
             'Rápidas e **irregulares**: fibrilación auricular. Rápidas y regulares, de comienzo y fin bruscos: taquicardia paroxística.',
           ],
         },
+        {
+          t: 'cuadro',
+          titulo: 'Causas de palpitaciones (Merlín)',
+          head: ['Grupo', 'Causas'],
+          filas: [
+            ['**Cardíacas**', '**Fibrilación auricular** (la más frecuente), **taquicardia supraventricular**, **extrasístoles** ventriculares y supraventriculares (un «golpe» aislado en el pecho), aleteo auricular, taquicardia ventricular, enfermedad del nódulo sinusal, marcapasos, hipotensión ortostática'],
+            ['**Psiquiátricas**', 'Pánico, ansiedad, somatización, depresión'],
+            ['**Fármacos y drogas**', '**Supresión de betabloqueantes**, **β agonistas** (salbutamol), nicotina, anfetaminas, **cocaína**, cafeína'],
+            ['**Otras**', 'Anemia, fiebre, tirotoxicosis, embarazo, hipoglucemia'],
+          ],
+        },
+        { t: 'ojo', text: 'Por qué importan: la **FA** forma **trombos** en la aurícula → **ACV**; las taquicardias ventriculares pueden llevar a la **muerte súbita**. Si las palpitaciones se acompañan de **síncope**, **angina** o **disnea**, pensar en causa cardíaca.' },
+        { t: 'sec', n: 5, titulo: 'Edema circulatorio y cianosis periférica' },
         { t: 'paso', titulo: 'Edema circulatorio y cianosis periférica', items: ['**Edema cardíaco**: de **declive** (tobillos; sacro en cama), **vespertino**, frío, con fóvea; por insuficiencia derecha (↑ presión hidrostática).', '**Cianosis periférica**: por **bajo gasto** (flujo lento): acral, fría, sin lengua, mejora con calor. Detalle en la unidad de signos y síntomas.'] },
       ],
       oral: '«Los motivos de consulta cardiovasculares son el dolor —el ángor—, la disnea, las palpitaciones, el síncope, el edema y la cianosis. La disnea cardíaca se debe a la congestión pulmonar por falla del ventrículo izquierdo: empieza de esfuerzo, ante esfuerzos cada vez menores, después aparece ortopnea y disnea paroxística nocturna, que despierta al paciente y mejora al sentarse; si se acompaña de sibilancias es el asma cardíaca, y la forma extrema es el edema agudo de pulmón, con esputo asalmonado. Las palpitaciones son la percepción consciente de los latidos; interesa si son regulares o irregulares y si empiezan y terminan en forma brusca. El edema cardíaco es de declive y vespertino, y la cianosis de origen cardíaco por bajo gasto es periférica.»',
@@ -135,7 +196,7 @@ export const apunte: ApunteUnidad = {
         { q: '¿Por qué la disnea paroxística aparece de noche?', a: 'Al acostarse se reabsorben los edemas de las piernas, aumenta el retorno venoso y la congestión pulmonar.' },
         { q: '¿Qué palpitaciones sugieren fibrilación auricular?', a: 'Rápidas e irregulares.' },
       ],
-      fuentes: 'Apunte de Ortega, pp. 129–131 y 138–139 · Instituto Merlín, «Disnea cardíaca» y «Palpitaciones» · Argente-Álvarez, cap. 27.',
+      fuentes: 'Apunte de Ortega, pp. 129–131 y 138–139 · Instituto Merlín, «Disnea cardíaca», «Palpitaciones» y clase grabada «Motivos de consulta cardio» 2 · Argente-Álvarez, cap. 27.',
     },
     {
       tema: 'sincope',
@@ -146,7 +207,10 @@ export const apunte: ApunteUnidad = {
         'Al caer al piso, la cabeza queda a la altura del corazón y el flujo **se recupera solo**: por eso la recuperación es **espontánea, rápida y completa**.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Pérdida **súbita y transitoria** de la conciencia con **pérdida del tono postural** y **recuperación espontánea, rápida y completa**, por **hipoperfusión cerebral global transitoria**. **Lipotimia**: déficit fugaz de la circulación cerebral con pródromos (visión borrosa, sudoración, palidez), con o sin pérdida completa del conocimiento.' },
+        { t: 'paso', titulo: 'Lipotimia: lo que agrega Merlín', items: ['Sensación de **mareo** y desvanecimiento **sin pérdida del conocimiento**, breve, con recuperación rápida y completa.', 'Desencadenantes: levantarse de golpe, **ayuno** prolongado, **emociones**, ver **sangre**, **calor**, deshidratación, estar mucho tiempo **de pie**, dolor, miedo, ejercicio intenso.', 'Pródromos: **acúfenos**, **visión borrosa** o puntos brillantes, hormigueo en las manos, **palidez**, **sudoración** fría, piernas flojas, náuseas, dolor abdominal tipo retortijón.'] },
+        { t: 'sec', n: 2 },
         {
           t: 'cuadro',
           titulo: 'Causas',
@@ -156,9 +220,12 @@ export const apunte: ApunteUnidad = {
             ['**Situacional**', 'Reflejo', 'Tos, micción, defecación, deglución'],
             ['**Seno carotídeo**', 'Reflejo', 'Afeitarse, corbata ajustada, girar el cuello'],
             ['**Ortostático**', 'Hipotensión al pararse', 'Al ponerse de pie; deshidratación, fármacos, neuropatía diabética, Parkinson'],
-            ['**Cardíaco**', 'Cae el gasto', '**Con el esfuerzo** (estenosis aórtica, miocardiopatía hipertrófica) o **sin pródromos** (arritmias: bradi y taquiarritmias)'],
+            ['**Cardíaco**', 'Cae el gasto', '**Con el esfuerzo** (estenosis aórtica, miocardiopatía hipertrófica, estenosis mitral) o **sin pródromos** (arritmias: bradi y taquiarritmias); también infarto y disección aórtica'],
           ],
         },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Mecanismo', text: 'Hipoperfusión **cerebral global** transitoria porque **cae el gasto cardíaco** (arritmias, obstrucción al flujo) o **cae la resistencia vascular** (vasodilatación refleja, ortostatismo). Merlín: la pregunta que más fallan es «¿cuál es la causa del síncope?» → la **hipoperfusión cerebral**.' },
+        { t: 'sec', n: 7, titulo: 'Diferencial' },
         {
           t: 'cuadro',
           titulo: 'Síncope vs convulsión',
@@ -178,7 +245,7 @@ export const apunte: ApunteUnidad = {
         { q: '¿Qué síncope es de peor pronóstico?', a: 'El cardíaco: con el esfuerzo (estenosis aórtica) o sin pródromos (arritmias).' },
         { q: '¿Qué es el síncope situacional?', a: 'El que aparece con la tos, la micción, la defecación o la deglución.' },
       ],
-      fuentes: 'Apunte de Ortega, pp. 139–141 · Instituto Merlín, «Palpitaciones, síncope y lipotimia» · Argente-Álvarez, cap. 27-4 y 32-2 · Clase de Ortega mc-neu-1 12:08.',
+      fuentes: 'Apunte de Ortega, pp. 139–141 · Instituto Merlín, «Palpitaciones, síncope y lipotimia» y clase grabada «Motivos de consulta cardio» 2 · Argente-Álvarez, cap. 27-4 y 32-2 · Clase de Ortega mc-neu-1 12:08.',
     },
   ],
   noOlvidar: [

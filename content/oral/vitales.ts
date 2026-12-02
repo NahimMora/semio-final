@@ -21,6 +21,7 @@ export const apunte: ApunteUnidad = {
         'Al desinflar el manguito, la sangre pasa en forma **turbulenta** por la arteria parcialmente comprimida: esos son los **ruidos de Korotkoff**. El primero marca la sistólica; cuando la arteria queda libre, el flujo vuelve a ser laminar y los ruidos **desaparecen**: diastólica.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Definición y valores normales' },
         { t: 'def', text: 'Manifestaciones **objetivas, medibles y cuantificables** de cuya integridad depende la vida: **presión arterial, pulso (frecuencia cardíaca), frecuencia respiratoria y temperatura**; se suma la **saturación de oxígeno**.' },
         {
           t: 'cuadro',
@@ -34,6 +35,9 @@ export const apunte: ApunteUnidad = {
             ['**Saturación de O2**', '≈ **97 %**', '**< 90 %**: hipoxemia importante'],
           ],
         },
+        { t: 'ojo', text: 'Para qué sirven (Merlín): orientan el **diagnóstico** y el **tratamiento** y muestran si el paciente **mejora o empeora** o responde a lo indicado. Material: **tensiómetro, estetoscopio, termómetro y reloj** — llevalos al final: algunos docentes piden tomar la presión o la temperatura.' },
+        { t: 'sec', n: 2, titulo: 'Presión arterial' },
+        { t: 'paso', titulo: 'Conceptos', items: ['**Presión arterial**: fuerza de la sangre sobre la pared arterial (se mide en forma directa con catéteres). **Tensión arterial**: la fuerza de la pared que se le opone, de igual magnitud; en la práctica se mide la tensión para conocer la presión.', 'Resulta de la interacción entre el **corazón izquierdo**, la **volemia** y el **sistema arterial**: **PA = volumen minuto × resistencia periférica**. Ambas dependen de la **volemia** y la **viscosidad** de la sangre.', 'Partes del tensiómetro (pregunta de examen según Merlín): **brazalete con manguito** inflable y **manómetro** de 0 a 300 mmHg; aneroide (el más usado, necesita **calibración periódica**), de mercurio o digital (de brazo; los de **muñeca** son menos precisos).'] },
         {
           t: 'paso',
           titulo: 'Presión arterial: preparación',
@@ -41,6 +45,7 @@ export const apunte: ApunteUnidad = {
             'Material: **tensiómetro** (aneroide, de mercurio o digital) con manguito del **tamaño adecuado** y estetoscopio.',
             'Paciente **sentado 5 minutos**, espalda apoyada, **piernas sin cruzar**, sin hablar; sin café, mate, tabaco ni ejercicio en los 30 minutos previos.',
             'Brazo **descubierto, apoyado a la altura del corazón**. Manguito **2–3 cm por encima del pliegue del codo**, centrado sobre la arteria braquial.',
+            '**Vejiga vacía** y ambiente tranquilo (efecto de **guardapolvo blanco**). En el **obeso**, manguito grande; si no hay, el estándar en el **antebrazo** auscultando la **radial**.',
           ],
         },
         {
@@ -52,7 +57,7 @@ export const apunte: ApunteUnidad = {
             'Apoyar la **membrana** sobre la arteria braquial (sin meterla bajo el manguito) e inflar **20–30 mmHg por encima** de ese valor.',
             'Desinflar a **2–3 mmHg por segundo**.',
             '**Primer ruido** (fase I de Korotkoff) = **sistólica**. **Desaparición** de los ruidos (fase V) = **diastólica**.',
-            'La primera vez, medir **en ambos brazos** (diferencia normal hasta 10 mmHg; > 15–20 es patológica) y registrar el mayor. Repetir y **promediar**.',
+            'La primera vez, medir **en ambos brazos** (diferencia normal hasta 10 mmHg; > 15–20 es patológica) y registrar el mayor. Repetir **al menos 2–3 veces con 1–5 minutos** entre tomas y **promediar**.',
           ],
         },
         {
@@ -69,6 +74,7 @@ export const apunte: ApunteUnidad = {
           ],
         },
         { t: 'ojo', text: '**Agujero (pozo) auscultatorio**: los ruidos desaparecen y reaparecen entre las fases II y III (hipertensos, estenosis aórtica). Si no se palpó antes la sistólica, se la **subestima**. Si los ruidos no desaparecen nunca, la diastólica se toma en la **fase IV** (atenuación).' },
+        { t: 'sec', n: 3, titulo: 'Pulso y frecuencia cardíaca' },
         {
           t: 'paso',
           titulo: 'Pulso y frecuencia cardíaca',
@@ -76,8 +82,12 @@ export const apunte: ApunteUnidad = {
             'Con los **dedos índice y medio** (nunca el pulgar), sobre la **arteria radial**, contando **un minuto** (o 30 s × 2 si es regular).',
             'Se evalúa: **frecuencia, ritmo, amplitud, tensión, forma** y **simetría** (comparar ambos lados).',
             'Si el pulso es irregular, contar la frecuencia **auscultando el corazón** (foco aórtico): en la fibrilación auricular hay **déficit de pulso**.',
+            'Mnemotecnia de Merlín: **FRITAS** (frecuencia, ritmo, intensidad, tensión, amplitud, simetría) o **AFRATIF** del libro (anatomía, frecuencia, regularidad, amplitud, tensión, igualdad, forma).',
+            '**Anatomía** de la arteria: normal **lisa, blanda, rectilínea y depresible**; dura «**en cuerda**» → **arteriosclerosis**; rugosa o con **anillos** → calcificación de la capa media (ateromas calcificados).',
+            'Ojo con los nombres (lo piden los cardiólogos): en el **pulso** se habla de **taquifigmia / bradifigmia**; en los **latidos auscultados**, de **taquicardia / bradicardia**.',
           ],
         },
+        { t: 'sec', n: 4, titulo: 'Frecuencia respiratoria' },
         {
           t: 'paso',
           titulo: 'Frecuencia respiratoria',
@@ -86,6 +96,7 @@ export const apunte: ApunteUnidad = {
             'Una respiración = inspiración + espiración; contar **un minuto**. Observar también **tipo** (costoabdominal en el hombre, costal superior en la mujer), **ritmo** y **profundidad**.',
           ],
         },
+        { t: 'sec', n: 5, titulo: 'Temperatura' },
         {
           t: 'cuadro',
           titulo: 'Temperatura: dónde se toma',
@@ -97,6 +108,7 @@ export const apunte: ApunteUnidad = {
             ['Ótica, inguinal', 'Conducto auditivo · pliegue inguinal (niños)', '—'],
           ],
         },
+        { t: 'sec', n: 6, titulo: 'Saturación de oxígeno' },
         { t: 'paso', titulo: 'Saturación de oxígeno', text: 'Con el **oxímetro de pulso** en un dedo (sin esmalte, bien perfundido). Normal ≈ **97 %**; **< 90 %** orienta a hipoxemia significativa y obliga a pedir gases en sangre.' },
         { t: 'maniobras', ids: ['pulso-radial-afratif', 'tension-arterial', 'maniobra-osler', 'hipotension-ortostatica', 'torax-inspeccion-dinamica'] },
         { t: 'final', docente: ROCHA, q: '¿Cómo se toma la presión?', a: 'Técnica completa (reposo 5 min, sentado, brazo a la altura del corazón, manguito adecuado 2–4 cm sobre el pliegue, **palpatorio** primero y +20–30 mmHg, desinflar 2–3 mmHg/s, **Korotkoff I = sistólica, V = diastólica**, dos tomas, ambos brazos): está desarrollada con sus errores en el tema **Hipertensión arterial** (unidad HTA e IC).' },
@@ -121,7 +133,7 @@ export const apunte: ApunteUnidad = {
           { q: 'Dónde se toma la temperatura y diferencias.', a: 'Axilar, bucal, rectal, timpánica (cuadro).' },
         ],
       },
-      fuentes: 'Instituto Merlín, «Signos vitales» y «Pulso arterial y venoso» · Baré-Califano, cap. 10 · Argente-Álvarez, cap. 9 y 11 · apunte de Ortega, p. 21.',
+      fuentes: 'Instituto Merlín, «Signos vitales» (PDF y clase grabada, parte 1) y «Pulso arterial y venoso» · Baré-Califano, cap. 10 · Argente-Álvarez, cap. 9 y 11 · apunte de Ortega, p. 21.',
     },
     {
       tema: 'examen-general',
