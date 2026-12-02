@@ -109,3 +109,12 @@ html[data-tema='impreso'], html[data-tema='impreso'] body { background: #fff; }
 .pr .ap-choice-pr { columns: 2; column-gap: 6mm; }
 .pr .ap-noolvidar dl { columns: 2; column-gap: 6mm; }
 .pr .ap-noolvidar h3 { column-span: none; }
+
+/* En pantallas angostas (abrir la vista imprimible en el celular): una columna y cuadros con desplazamiento propio. No afecta al PDF. */
+@media screen and (max-width: 720px) {
+  .pr { max-width: 100%; padding: 0 3mm; }
+  .pr-tema { column-count: 1; }
+  .pr-indice { columns: 1; }
+  .pr .ap-scroll { overflow-x: auto; }
+  .pr .ap-cuadro table { min-width: 36rem; }
+}

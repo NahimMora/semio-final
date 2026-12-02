@@ -79,3 +79,24 @@ Las **23 unidades** (ERA 1 y ERA 2) tienen el formato de la reestructuración: *
 - «Rotor = insuficiencia hepática» (lista de preguntas) vs Ortega (alteración de la excreción): se usa Ortega.
 - Hígado doloroso: ninguna fuente nombra una maniobra específica.
 - Doble choque de la punta: respuesta de Argente (tremor cordis de Potain); el «(no lo patológico)» de la lista no se pudo aclarar.
+
+## 8. Revisión de la noche del 02/12/2026 (pedido: 9 pasos en todos los apuntes, PDF vertical sin huecos, Merlín como fuente principal)
+
+**Clases grabadas de Merlín**: las 48 grabaciones están transcriptas (45 textos en `sources/merlin-videos/compact/`, privado) y **todas se leyeron completas** y se contrastaron con su apunte: HC 1–3, signos vitales, semiología respiratoria 1–3, asma 1–2, EPOC 1–3, neumonía, atelectasia, derrame 2–4, neumotórax, HTA, IC 1–2, valvulopatías 1–2, motivos cardio 1–2, motivos digestivo 1–2, dolor abdominal, hemorragia, patologías peritoneales 1–2, pancreatitis, ictericia, patologías hepáticas 1–2, síndrome piramidal 1–2, extrapiramidal 1–3, nervioso 1–3.
+No hay clase grabada de Merlín de: examen abdominal, examen renal y síndromes renales, pares craneales, fiebre, SOMA, anemia ni síndrome cerebeloso. Esos apuntes salen de Ortega + Argente.
+
+**Errores de Merlín marcados con un recuadro «ojo» (prevalece Argente)**, entre otros:
+- EPOC: enfisema y bronquitis como «complicaciones» de la EPOC; α1-antitripsina «da elasticidad»; paraseptal «el más grave»; hipercapnia en el enfisematoso.
+- Neumonía y derrame: puntada de costado por el **frénico** (es intercostal); 200–400 mL «masivo»; exudado «por producción de proteínas».
+- Atelectasia: tráquea hacia el **lado sano** (es hacia el enfermo). Neumotórax: «aumento de la presión negativa».
+- Ruidos agregados: crepitantes = «secos» (en Argente, secos = sibilancias y roncus).
+- HTA: grado 3 = crisis; feocromocitoma «secreta aldosterona»; Cushing por hiperaldosteronismo; R4 en el ventrículo dilatado; cintura 80/100 (Argente: 88/102).
+- IC: «cronotrópico negativo»; transfundir en el frío-húmedo; BNP «es una troponina»; FEVI normal > 70 %.
+- Ictericia: coluria en la prehepática; Courvoisier como «todo ictérico tiene cáncer de páncreas»; Reynolds por bilirrubina en el cerebro.
+- Ya marcados antes: Gueneau de Mussy, Mirizzi, ACV, hiperreflexia en Parkinson, decorticación/descerebración, Mingazzini/Barré, lipasa/amilasa.
+
+**9 pasos**: todos los temas de síndromes y motivos de consulta siguen la secuencia 1–9 (definición → oral) en orden; los temas de examen físico usan las etapas del examen como pasos. Completados esta noche con Argente/Ortega: sx piramidal, 2.ª motoneurona, extrapiramidal, cerebeloso, úlcera, peritonitis, colecistitis, ITU, SOMA, cefaleas (cap. 63-3), hipertensión portal (42-13), cirrosis (Ortega 393–396), síncope (27-4 y 32-2); pasos reordenados en ángor, cianosis y edema. Algunos temas no tienen todos los pasos porque las fuentes no traen contenido para ese paso (p. ej., tratamiento en los motivos de consulta): no se rellenó.
+
+**PDF**: los 11 apuntes regenerados en **A4 vertical**, dos columnas, sin páginas a medio llenar (chequeado con PyMuPDF: ninguna página, salvo la última, termina antes del 60 % de la hoja).
+
+**Vista imprimible en el celular**: tenía desborde horizontal; se agregó una regla de pantalla angosta (una columna, cuadros con desplazamiento) que no afecta al PDF.
