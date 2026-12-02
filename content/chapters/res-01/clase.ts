@@ -167,7 +167,7 @@ const diapos: Diapositiva[] = [
       'Los ruidos agregados se entienden por su origen. Los secos son continuos y musicales: aire que pasa por un bronquio estrechado. Si el bronquio es fino suena agudo, la sibilancia del asma; si es grueso, grave, el roncus, que cambia al toser.',
       'Los húmedos son discontinuos. Los crepitantes son alvéolos que se despegan al final de la inspiración, como en la neumonía o la insuficiencia cardíaca, y no cambian con la tos; los subcrepitantes son burbujas de secreción en los bronquios. Y el frote pleural es el roce de las dos pleuras inflamadas: se oye en las dos fases y desaparece si aparece líquido.',
     ],
-    examen: { origen: 'final', docente: 'Dr. De la Vega', texto: '«Crepitantes vs subcrepitantes» · «Sibilancias». En Merlín: crepitantes = «secos», subcrepitantes = «húmedos».' },
+    examen: { origen: 'final', docente: 'Dr. De la Vega', texto: '«Crepitantes vs subcrepitantes» · «Sibilancias». Ojo: Merlín llama «secos» a los crepitantes; en Argente, secos = sibilancias y roncus (continuos) y húmedos = crepitantes y subcrepitantes (discontinuos).' },
     refs: [L('88–89'), MER('clase de examen respiratorio')],
   },
 ];
