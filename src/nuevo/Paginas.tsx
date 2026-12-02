@@ -434,7 +434,7 @@ export function ApuntesNuevo() {
                   <small>{listo ? 'Apunte nuevo listo' : 'Se genera cuando el sistema esté completo'}</small>
                 </span>
                 {listo ? (
-                  <a className="nx-btn nx-btn--chico nx-btn--pri" href={`${base}pdf/apunte-${sis.id}.pdf`} target="_blank" rel="noreferrer">
+                  <a className="nx-btn nx-btn--chico nx-btn--pri" href={`${base}pdf/apunte-${sis.id}.pdf?v=${__VERSION_PDF__}`} target="_blank" rel="noreferrer">
                     PDF
                   </a>
                 ) : sis.pdf ? (
