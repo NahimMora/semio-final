@@ -42,7 +42,7 @@ export const apunte: ApunteUnidad = {
         { t: 'paso', titulo: 'Fisiopatología (Ortega + Marcelo)', items: ['**PA = volumen minuto × resistencia vascular periférica**; en el anciano además importa la **rigidez aórtica** (HTA sistólica aislada).', '**SRAA**: la renina (aparato yuxtaglomerular; se libera por poco Na, hipoperfusión renal o simpático) → angiotensina I → **angiotensina II** (vasoconstricción) → **aldosterona** (retiene Na y agua).', '**Simpático**: vasoconstricción y ↑ gasto (estrés, ejercicio).', '**Endotelio**: menos óxido nítrico y más **endotelina-1** (vasoconstrictora). Otros: resistencia a la insulina, riñón que no elimina sodio, bradicinina y péptidos natriuréticos (vasodilatadores).', '**Daño**: la pared arterial se engrosa (arterioloesclerosis) y el VI se **hipertrofia** para vencer la poscarga → luego isquemia, IC, ACV, nefroesclerosis.'] },
 
         { t: 'sec', n: 4 },
-        { t: 'paso', titulo: 'Presentación clínica', items: ['**Asintomática** casi siempre: diagnóstico casual al medirla («asesina silenciosa»).', 'Síntoma más frecuente: **cefalea** frontal u **occipital** (50 %), en general con diastólicas > 110.', 'Otras veces debuta con el **daño de órgano blanco** (cuadro) o con síntomas de la causa secundaria.'] },
+        { t: 'paso', titulo: 'Presentación clínica', items: ['**Asintomática** casi siempre: diagnóstico casual al medirla («asesina silenciosa»).', 'Síntoma más frecuente: **cefalea** frontal u **occipital** (50 %), en general con diastólicas > 110.', 'Clase de Merlín: cuando da síntomas, la tríada que se repite es **cefalea, epistaxis y gingivorragia**; además **presión ocular**, **nicturia**, somnolencia, debilidad y fatiga. En la **crisis**: palpitaciones, sudoración, pérdida de conciencia y **angor**.', 'Otras veces debuta con el **daño de órgano blanco** (cuadro) o con síntomas de la causa secundaria.'] },
         {
           t: 'cuadro',
           titulo: 'Órganos blancos (Ortega + Merlín)',
@@ -114,6 +114,7 @@ export const apunte: ApunteUnidad = {
             ['Descenso', '**Gradual en 24–48 h**, con fármacos **orales**', '**Inmediato (< 1 h)**, IV, en terapia; **no más del 20–25 %** en la primera hora (riesgo de isquemia cerebral, miocárdica o renal)'],
           ],
         },
+        { t: 'ojo', text: 'En la clase de Merlín los tiempos se dicen así: **urgencia**, sin daño de órgano blanco, manejo **ambulatorio** con **hasta 12 horas** para bajar la presión (típico: hipertenso conocido que **dejó la medicación** o hizo una transgresión); **emergencia**, con daño de órgano blanco (**cerebro, corazón, riñón y retina**), **de 30 minutos a 2 horas** según el órgano dañado. Merlín también avisa que el consenso más reciente deja de usar «crisis hipertensiva» y «daño de órgano blanco»: si te lo preguntan, explicá la división clásica urgencia/emergencia, que es la que usa la cátedra.' },
 
         { t: 'sec', n: 7 },
         {
@@ -122,7 +123,7 @@ export const apunte: ApunteUnidad = {
           filas: [
             ['**Consultorio**', '≥ 140/90 en **2–3 consultas** (Ortega: 3 determinaciones en 2–3 semanas; OMS: 2 tomas en cada brazo en días distintos en ≤ 15 días).'],
             ['**MAPA** (24 h, cada 15–30 min)', 'HTA si **24 h ≥ 130/80**, **día ≥ 135/85**, **noche ≥ 120/70**. ≥ 70 % de lecturas válidas. **Mejor predictor de daño orgánico**; detecta bata blanca y enmascarada.'],
-            ['**AMPA** (domiciliaria)', '≥ 3 días (ideal 6–7) antes de cada consulta, mañana y noche, 2 tomas por sesión; HTA si **≥ 135/85**.'],
+            ['**AMPA** (domiciliaria; «MDPA» en Merlín)', '≥ 3–4 días (ideal 7), **2 tomas a la mañana y 2 a la noche**, antes del desayuno y la cena, **antes de la medicación** y con la vejiga vacía; **se descarta el primer día**; HTA si el promedio es **≥ 135/85**. Simple y barato; no lo afecta la bata blanca.'],
           ],
         },
         { t: 'paso', titulo: 'Estudios iniciales (daño de órgano y causa)', items: ['**Laboratorio**: hemograma, glucemia, perfil lipídico, **creatinina** y filtrado, **ionograma** (K), ácido úrico, **orina completa** y **microalbuminuria**.', '**ECG** (hipertrofia del VI) y **ecocardiograma**; **fondo de ojo**.', 'Si se sospecha secundaria: eco-Doppler renal, aldosterona/renina, catecolaminas, cortisol, polisomnografía.'] },
@@ -179,6 +180,7 @@ export const apunte: ApunteUnidad = {
         },
         { t: 'clave', titulo: 'Desencadenantes de la descompensación (Merlín, Argente)', items: ['**Transgresión alimentaria** (sal) y **abandono de la medicación**: las causas más comunes (Argente).', '**Infecciones**, **arritmias** (FA), **síndrome coronario agudo**, **crisis hipertensiva**, **TEP**, anemia, fiebre, embarazo, tirotoxicosis, AINE.'] },
         { t: 'paso', titulo: 'Factores de riesgo (Marcelo)', text: 'Edad, **HTA**, **diabetes**, síndrome metabólico, aterosclerosis, tabaco, alcohol, fiebre reumática, arritmias, no cumplir el tratamiento, sal.' },
+        { t: 'paso', titulo: 'Factores de riesgo según la clase de Merlín', items: ['**No modificables**: genética, **edad** (> 50 años), **sexo**, raza; Merlín remarca al **hombre > 65 años**.', '**Modificables**: estilo de vida — **alcohol**, **obesidad**, **sedentarismo**, **diabetes** y **HTA mal controladas**.', 'Causas que nombra: **HTA** (la principal), diabetes, tiroides (hipo e hiper), Cushing, feocromocitoma, hiperaldosteronismo, embarazo, herencia y abuso de sustancias.'] },
 
         { t: 'sec', n: 3 },
         {
@@ -219,6 +221,7 @@ export const apunte: ApunteUnidad = {
             ['Tratamiento', '**Estabilización inmediata**', 'Crónico y **prevención de descompensaciones**'],
           ],
         },
+        { t: 'ojo', text: 'En la clase de Merlín el corte es por tiempo: **aguda < 30 días**, con síntomas de **congestión pulmonar** (ortopnea, DPN, tos, fatiga); **crónica > 3 meses**, con signos de corazón remodelado: **ingurgitación yugular**, **reflujo hepatoyugular**, **R3** y **choque de punta desplazado**. Merlín también dice que hoy se habla de IC **izquierda o global** más que de derecha aislada.' },
         { t: 'final', docente: VEGA, q: 'Insuficiencia cardíaca: criterios de Framingham y clínica crónica y aguda.', a: 'Definición → mecanismos (caída del gasto, compensación por Frank-Starling, simpático y SRAA, que luego empeora). **Crónica**: disnea de esfuerzo progresiva → ortopnea → DPN; signos izquierdos (crepitantes, R3, choque desplazado) y derechos (ingurgitación yugular, reflujo hepatoyugular, hepatomegalia, edemas). **Aguda**: instalación en horas o días, de novo o descompensada (sal, abandono del tratamiento, infección, arritmia, isquemia); su forma típica es el **edema agudo de pulmón** (disnea intensa, esputo espumoso asalmonado, crepitantes difusos, cianosis) y se clasifica con **Forrester** (caliente/frío, seco/húmedo). Diagnóstico **clínico** con **Framingham** (cuadro siguiente).' },
 
         { t: 'sec', n: 5 },
@@ -229,7 +232,8 @@ export const apunte: ApunteUnidad = {
           filas: [
             ['Signos vitales', 'TA **sentado, acostado y de pie**, FC, ritmo (FA), características del pulso (**alternante**), FR y patrón (**Cheyne-Stokes**)'],
             ['Inspección', 'Taquipnea, **ortopnea**, cianosis, diaforesis, **ictericia** (hígado congestivo), signos de hipoperfusión (**frialdad**, cianosis acral), **ingurgitación yugular**, edemas, **caquexia cardíaca**'],
-            ['Palpación', 'Taquicardia, **pulso alternante**, **choque de punta desplazado** hacia abajo y afuera (el signo más **sensible y específico** según Argente), **hepatomegalia** dolorosa, **reflujo hepatoyugular**, ascitis, **edemas con fóvea** (Godet)'],
+            ['Inspección venosa (Merlín)', '**Ingurgitación yugular**, **signo de Kussmaul** (la yugular no colapsa —o se llena— en la inspiración), reflujo hepatoyugular, hepatomegalia por congestión'],
+            ['Palpación', 'Taquicardia, **pulso alternante**, **choque de punta desplazado** hacia abajo y afuera (el signo más **sensible y específico** según Argente), **hepatomegalia** dolorosa, **reflujo hepatoyugular**, ascitis, **edemas con fóvea** (Godet); **R2 pulmonar palpable** si hay hipertensión pulmonar (Merlín); pulsos carotídeos y periféricos disminuidos (bajo gasto)'],
             ['Auscultación', '**R3** (llenado rápido de un ventrículo dilatado), **R4** (aurícula contra ventrículo rígido): **galope**; soplos de **insuficiencia mitral o tricuspídea** (dilatación del anillo); **crepitantes** inspiratorios bibasales, sibilancias (asma cardíaca), MV abolido si hay derrame'],
           ],
         },
@@ -263,7 +267,7 @@ export const apunte: ApunteUnidad = {
             ['**IV**: síntomas **en reposo**; cualquier actividad los empeora', '**D**: IC **refractaria** pese al tratamiento máximo (trasplante, soporte)'],
           ],
         },
-        { t: 'paso', titulo: 'Otras clasificaciones', items: ['Por **fracción de eyección** (Merlín): **reducida < 40 %** (sistólica: isquémica, dilatada), **rango medio 41–49 %**, **preservada ≥ 50 %** (diastólica: HTA, hipertrófica, restrictiva; ancianos, obesos, mujeres).', 'Por **lado** (izquierda, derecha, global), **tiempo** (aguda, crónica), **gasto** (bajo: frío, pálido, pulso pequeño; alto: caliente, pulso amplio).', '**Forrester** (IC aguda): **perfusión** (caliente/frío) × **congestión** (seco/húmedo) → I caliente-seco · **II caliente-húmedo (el más frecuente)** · III frío-seco · **IV frío-húmedo (el más grave)**.'] },
+        { t: 'paso', titulo: 'Otras clasificaciones', items: ['Por **fracción de eyección** (Merlín): **reducida < 40 %** (sistólica: isquémica, dilatada), **rango medio 41–49 %**, **preservada ≥ 50 %** (diastólica: HTA, hipertrófica, restrictiva; ancianos, obesos, mujeres).', 'Merlín agrega la **FE mejorada**: una FE **reducida** que con el tratamiento **sube ≥ 10 puntos y supera el 40 %**. La clasificación por FE es la **más usada** porque **define el tratamiento**; se mide con **ecocardiograma Doppler**.', 'En la clase de Merlín, los estadios ACC/AHA con sus **nombres nuevos**: A = **riesgo de IC**, B = **pre-IC** (alteración estructural sin síntomas), C = **IC sintomática**, D = **IC avanzada** (internaciones frecuentes, candidato a trasplante).', 'Por **lado** (izquierda, derecha, global), **tiempo** (aguda, crónica), **gasto** (bajo: frío, pálido, pulso pequeño; alto: caliente, pulso amplio).', '**Forrester** (IC aguda): **perfusión** (caliente/frío) × **congestión** (seco/húmedo) → I caliente-seco · **II caliente-húmedo (el más frecuente)** · III frío-seco · **IV frío-húmedo (el más grave)**.'] },
 
         { t: 'sec', n: 7 },
         { t: 'paso', titulo: 'Diagnóstico', items: ['Es **eminentemente clínico** (Framingham); los estudios buscan la **causa** y la **gravedad**.', '**ECG** a todos (hipertrofia, isquemia, FA, bloqueos).', '**Rx de tórax**: **cardiomegalia** (índice cardiotorácico > 0,5), redistribución de flujo, líneas B de Kerley, edema alveolar «en alas de mariposa», derrame pleural.', '**Ecocardiograma Doppler**: **fracción de eyección**, dimensiones, válvulas, función diastólica.', '**BNP > 35 pg/mL** o **NT-proBNP > 125 pg/mL** (Ortega): suben con la presión de fin de diástole; útiles para diagnóstico y descompensación.', 'Laboratorio: hemograma (anemia), función renal, ionograma (hiponatremia dilucional), hepatograma, glucemia, perfil lipídico, TSH.'] },

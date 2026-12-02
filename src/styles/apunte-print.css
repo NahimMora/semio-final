@@ -93,3 +93,19 @@ html[data-tema='impreso'], html[data-tema='impreso'] body { background: #fff; }
 .pr-grupo + .pr-tema { break-before: auto; }
 .pr .ap-grupo { font: 800 15pt/1 'Big Shoulders Display Variable', 'Arial Narrow', sans-serif; color: #fff; background: #234c8f; padding: 2mm 3mm; border-radius: 2mm; margin: 0 0 3mm; text-transform: uppercase; letter-spacing: .04em; }
 .pr .ap-tema__head h3 { font-size: 17pt; }
+
+/* ── Flujo continuo (03/12): una columna, sin saltos de página forzados ni huecos por equilibrio de columnas ── */
+.pr { font-size: 9.2pt; line-height: 1.34; }
+.pr-tema, .pr-tema.pr-final { column-count: 1; column-rule: none; break-before: auto; margin-top: 4.5mm; padding-top: 0; border-top: 0; }
+.pr-tema:first-of-type { margin-top: 0; }
+.pr-grupo, .pr-intro { break-before: auto; margin-top: 5mm; }
+.pr .ap-tema__head, .pr .ap-grupo, .pr h4, .pr h5, .pr .ap-sec, .pr .ap-practica__tit, .pr .ap-cuadro h4 { break-after: avoid; }
+.pr .ap-grupo { margin-bottom: 2mm; }
+/* Los bloques largos se pueden partir entre páginas; los cortos no. */
+.pr .ap-porque, .pr .ap-oral, .pr .ap-proc, .pr .ap-final, .pr .ap-valores, .pr .ap-clave, .pr .ap-ojo, .pr .ap-def { break-inside: auto; }
+.pr .ap-mani, .pr .ap-des, .pr .ap-choice-pr > li, .pr .ap-cuadro tr { break-inside: avoid; }
+.pr .ap-final p, .pr .ap-proc li, .pr .ap-paso li { orphans: 2; widows: 2; }
+.pr .ap-practica { columns: 1; column-span: none; }
+.pr .ap-choice-pr { columns: 2; column-gap: 6mm; }
+.pr .ap-noolvidar dl { columns: 2; column-gap: 6mm; }
+.pr .ap-noolvidar h3 { column-span: none; }
