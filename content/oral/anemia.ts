@@ -20,7 +20,9 @@ export const apunte: ApunteUnidad = {
         'Los **reticulocitos** (glóbulos rojos jóvenes) dicen si la médula **responde**: altos = la médula produce, el problema es periférico (hemólisis, sangrado); bajos = la médula no produce.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Conjunto de signos y síntomas por la **disminución de la hemoglobina** por debajo de lo normal, con descenso de los glóbulos rojos y del hematocrito: **Hb < 13 g/dL en el hombre** y **< 12 g/dL en la mujer** (Hto < 40 % y < 36 %); **< 11 g/dL en la embarazada**. No es una enfermedad: es siempre **un signo** de otra.' },
+        { t: 'sec', n: 2 },
         {
           t: 'cuadro',
           titulo: 'Mecanismos (etiopatogenia)',
@@ -31,6 +33,9 @@ export const apunte: ApunteUnidad = {
             ['**Pérdidas** (la causa **más frecuente**)', '**Digestivas** y **ginecológicas**; aguda (hipovolemia) o crónica (ferropenia)'],
           ],
         },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Por qué da lo que da', items: ['Con menos hemoglobina llega **menos oxígeno** a los tejidos: aparecen **palidez**, **astenia** y **disnea de esfuerzo**.', 'Compensación: los tejidos **extraen más oxígeno** (de un 25 % hasta un 60 %) y el corazón **late más rápido y eyecta más** → **taquicardia**, palpitaciones y **soplo sistólico funcional**.', 'Una anemia **lenta** se tolera con cifras bajas; una **brusca** (hemorragia) da síntomas enseguida porque además falta **volumen**.', 'Falta de **hierro** → la célula se divide sin hemoglobina y queda **chica**; falta de **B12 o folato** → el núcleo no madura y queda **grande**.'] },
+        { t: 'sec', n: 4 },
         {
           t: 'cuadro',
           titulo: 'Clínica',
@@ -44,7 +49,9 @@ export const apunte: ApunteUnidad = {
             ['**Pérdida aguda**', 'Hipotensión, ortostatismo, síncope, shock'],
           ],
         },
+        { t: 'sec', n: 5 },
         { t: 'paso', titulo: 'Examen físico', text: 'Piel y mucosas (palidez, ictericia, petequias), uñas y pelo, lengua, **adenomegalias** y **esplenomegalia**, dolor a la percusión del esternón (**signo de Craven**: infiltración por leucemia), **soplo sistólico eyectivo** funcional, abdomen, **tacto rectal** y examen ginecológico (buscar el sangrado), examen neurológico (B12).' },
+        { t: 'sec', n: 7, titulo: 'Laboratorio: índices y clasificación' },
         {
           t: 'cuadro',
           titulo: 'Índices',
