@@ -64,8 +64,10 @@ export const apunte: ApunteUnidad = {
       grupo: 'Conciencia',
       titulo: 'Orientación y escala de Glasgow',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Orientación y niveles de conciencia' },
         { t: 'paso', titulo: 'Orientación', text: 'En **tiempo** (fecha, día), **espacio** (dónde está) y **persona** (quién es, quiénes lo rodean). Se pierde primero la temporal.' },
         { t: 'paso', titulo: 'Niveles de conciencia', text: '**Vigil** → **obnubilación** (somnoliento, responde lento) → **estupor** (despierta solo con estímulos intensos) → **coma** (no despierta).' },
+        { t: 'sec', n: 2, titulo: 'Escala de Glasgow' },
         {
           t: 'cuadro',
           titulo: 'Glasgow (3 a 15)',
@@ -79,6 +81,9 @@ export const apunte: ApunteUnidad = {
             ['', '', '1 no responde'],
           ],
         },
+        { t: 'sec', n: 3, titulo: 'Posturas anormales' },
+        { t: 'cuadro', titulo: 'Posturas anormales en el coma (Argente, cap. 67-5)', head: ['', 'Decorticación', 'Descerebración'], filas: [['Postura', 'Miembros superiores en **flexión**, inferiores en **extensión**', '**Extensión y pronación** de los cuatro miembros, mandíbula contraída, cuello retraído'], ['Lesión', '**Supratentorial** (hemisferios, cápsula interna): por encima del mesencéfalo', '**Infratentorial** (tronco: mesencéfalo y protuberancia) o hemisférica profunda'], ['Glasgow motor', '**3** (flexión anormal)', '**2** (extensión)'], ['Pronóstico', 'Grave', '**Peor**']] },
+        { t: 'ojo', text: 'En la clase «Síndrome piramidal» 2 de Merlín se describe la decorticación como el paciente «hiperextendido con las manos flexionadas», se dice que la descerebración «se considera muerte cerebral» y la decorticación «es el ACV». Usá lo de Argente: la decorticación tiene los **brazos flexionados** y las piernas extendidas (lesión **por encima** del tronco), la descerebración **todo extendido** (lesión del **tronco**) y es de **peor pronóstico**, pero **no es muerte cerebral**. Pueden sucederse en el mismo paciente.' },
         { t: 'clave', titulo: 'Interpretación', items: ['15 normal · **≤ 8 = coma** (proteger la vía aérea) · mínimo 3.'] },
       ],
       oral: '«Evalúo la orientación en tiempo, espacio y persona, y el nivel de conciencia: vigil, obnubilación, estupor y coma. Lo cuantifico con la escala de Glasgow, que suma apertura ocular, de 1 a 4; respuesta verbal, de 1 a 5; y respuesta motora, de 1 a 6. El total va de 3 a 15; 15 es normal y 8 o menos define el coma. En la respuesta motora, la flexión anormal corresponde a la decorticación y la extensión a la descerebración.»',
@@ -100,7 +105,11 @@ export const apunte: ApunteUnidad = {
       grupo: 'Motilidad',
       titulo: 'Fuerza muscular',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', items: ['**Segmentaria** contra resistencia, comparando ambos lados.', '**Maniobras deficitarias** para la paresia leve: **Mingazzini** (miembros superiores extendidos con los ojos cerrados; inferiores con muslos y piernas a 90°) y **Barré**: el lado parético **cae**.'] },
+        { t: 'procedimiento', titulo: 'Maniobras deficitarias (Argente, cap. 65-3)', pasos: ['**Mingazzini de miembros superiores**: brazos extendidos al frente, **ojos cerrados**, el mayor tiempo posible. Normal: ambos bajan lento y a la par; el parético **cae antes** (y suele pronarse).', '**Mingazzini de miembros inferiores**: decúbito **dorsal**, muslos a 90° con la cadera y piernas horizontales. El parético cae antes (déficit del psoas y del cuádriceps).', '**Barré**: decúbito **ventral**, piernas flexionadas a 90° sobre el muslo (verticales). La del lado parético cae antes (isquiotibiales).', '**Prueba rotatoria de los índices**: hacer girar un índice sobre el otro; el lado parético gira menos o se detiene.'] },
+        { t: 'ojo', text: 'En la clase de Merlín se intercambian Mingazzini y Barré y se los ubica para «tono y fuerza». Para el oral: son maniobras de **fuerza** para paresias **leves**; Mingazzini (superiores y, en decúbito dorsal, inferiores) y Barré (inferiores en decúbito **ventral**), según Argente.' },
+        { t: 'sec', n: 2, titulo: 'Graduación y términos' },
         { t: 'cuadro', titulo: 'Escala 0–5', head: ['Grado', 'Qué hace'], filas: [['**5**', 'Normal'], ['**4**', 'Vence algo de resistencia'], ['**3**', 'Vence la gravedad, no la resistencia'], ['**2**', 'Mueve sin gravedad'], ['**1**', 'Contracción sin movimiento'], ['**0**', 'Nada']] },
         { t: 'cuadro', titulo: 'Términos', head: ['', 'Qué es'], filas: [['**Paresia** / **plejía**', 'Disminución / ausencia de fuerza'], ['**Hemi-**', 'Un hemicuerpo (lesión cerebral)'], ['**Para-**', 'Ambos miembros inferiores (médula dorsal)'], ['**Cuadri-**', 'Los cuatro (médula cervical)'], ['**Mono-**', 'Un miembro']] },
         { t: 'maniobras', ids: ['fuerza-mingazzini'] },
@@ -124,7 +133,9 @@ export const apunte: ApunteUnidad = {
       grupo: 'Motilidad',
       titulo: 'Tono y trofismo',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', text: '**Trofismo**: inspección y palpación comparativa de las masas musculares. **Tono**: movilizar pasivamente codos, muñecas y rodillas, y balancear los miembros.' },
+        { t: 'sec', n: 2, titulo: 'Alteraciones' },
         {
           t: 'cuadro',
           head: ['Alteración', 'Cómo se siente', 'Dónde está la lesión'],
@@ -157,7 +168,9 @@ export const apunte: ApunteUnidad = {
         'Por eso: si se corta el arco (2.ª motoneurona, nervio) → **arreflexia**. Si se pierde el freno (1.ª motoneurona) → **hiperreflexia** y clonus.',
       ],
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Reflejos y niveles' },
         { t: 'cuadro', titulo: 'Reflejos y niveles (Argente)', head: ['Reflejo', 'Nivel'], filas: [['**Bicipital**', '**C5**'], ['**Estilorradial**', '**C6**'], ['**Tricipital**', '**C7**'], ['**Rotuliano** (patelar)', '**L4**'], ['**Aquiliano**', '**S1**']] },
+        { t: 'sec', n: 2, titulo: 'Técnica e interpretación' },
         { t: 'paso', titulo: 'Técnica', text: 'Golpe seco sobre el tendón, comparando ambos lados; si no aparece, reforzar con **Jendrassik**. **Clonus**: estiramiento brusco y sostenido de la rótula o el pie → oscilaciones **sostenidas** (1.ª motoneurona).' },
         { t: 'maniobras', ids: ['reflejos-osteotendinosos', 'clonus'] },
       ],
@@ -180,7 +193,9 @@ export const apunte: ApunteUnidad = {
       grupo: 'Reflejos',
       titulo: 'Reflejos superficiales y Babinski',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Reflejos superficiales' },
         { t: 'cuadro', head: ['Reflejo', 'Cómo', 'Normal', 'Patológico'], filas: [['**Cutaneoabdominales**', 'Estimular la piel del abdomen de afuera hacia adentro, 3 niveles', 'Contracción', '**Abolidos** en el piramidal'], ['**Cremasteriano**', 'Cara interna del muslo', 'Ascenso del testículo', 'Abolido en el piramidal'], ['**Cutaneoplantar**', 'Borde externo de la planta, del talón a los dedos', '**Flexión** de los dedos', '**Babinski**: **extensión del dedo gordo** (± abanico)']] },
+        { t: 'sec', n: 2, titulo: 'Babinski y sucedáneos' },
         { t: 'paso', titulo: 'Sucedáneos de Babinski', text: '**Oppenheim** (deslizar sobre la tibia), **Gordon** (apretar la pantorrilla), **Schaeffer** (apretar el tendón de Aquiles).' },
         { t: 'ojo', text: 'Babinski + abolición de los cutaneoabdominales = **síndrome piramidal**.' },
         { t: 'maniobras', ids: ['reflejo-plantar-babinski'] },
@@ -201,8 +216,11 @@ export const apunte: ApunteUnidad = {
       grupo: 'Sensibilidad',
       titulo: 'Sensibilidad superficial',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', text: 'Ojos cerrados, comparando lados y por dermatomas: **táctil** (algodón), **dolorosa** (toca-pincha), **térmica** (tubos a 5 °C y 45 °C). Vía: **espinotalámica** (anterolateral).' },
+        { t: 'sec', n: 2, titulo: 'Términos' },
         { t: 'cuadro', head: ['Término', 'Qué es'], filas: [['**Anestesia** / **hipoestesia**', 'Ausencia / disminución de la percepción'], ['**Analgesia** / hipoalgesia', 'Sin dolor / menos dolor'], ['**Parestesia**', 'Sensación anómala **sin** estímulo'], ['**Disestesia**', 'Sensación anómala **con** estímulo'], ['**Alodinia**', 'Dolor ante un estímulo no doloroso']] },
+        { t: 'sec', n: 3, titulo: 'Topografía de la lesión' },
         { t: 'paso', titulo: 'Topografía', text: '**Guante y bota**: polineuropatía · **nivel sensitivo**: lesión medular · **hemicuerpo**: tálamo o cápsula · **disociada** (pierde dolor y temperatura, conserva tacto): centromedular.' },
         { t: 'maniobras', ids: ['sensibilidad-superficial'] },
       ],
@@ -221,8 +239,11 @@ export const apunte: ApunteUnidad = {
       grupo: 'Sensibilidad',
       titulo: 'Sensibilidad profunda y combinada',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Sensibilidad profunda' },
         { t: 'paso', titulo: 'Profunda (cordones posteriores de Goll y Burdach)', items: ['**Palestesia**: diapasón sobre salientes óseas.', '**Batiestesia**: posición del dedo gordo; **Romberg**.', '**Barestesia** (presión) y **barognosia** (peso).'] },
+        { t: 'sec', n: 2, titulo: 'Sensibilidad combinada' },
         { t: 'paso', titulo: 'Combinadas (corteza parietal)', items: ['**Estereognosia**: reconocer un objeto con la mano.', '**Grafestesia**: reconocer un número dibujado en la piel.', '**Discriminación de dos puntos** y **topognosia** (localizar el estímulo).'] },
+        { t: 'sec', n: 3, titulo: 'Síndrome cordonal posterior' },
         { t: 'clave', titulo: 'Síndrome cordonal posterior', items: ['Pierde palestesia y batiestesia; **ataxia** que empeora con los ojos cerrados; **Romberg positivo**; marcha taloneante mirando el piso; **sin vértigo**.', 'Ortega contó que una docente pregunta «hablame sobre el síndrome cordonal posterior».'] },
         { t: 'maniobras', ids: ['sensibilidad-profunda'] },
       ],
@@ -246,8 +267,11 @@ export const apunte: ApunteUnidad = {
         'El **Romberg** saca la vista. Si el problema es **sensitivo** o **vestibular**, la vista compensaba: al cerrar los ojos **cae** (positivo). Si es **cerebeloso**, ya era inestable con los ojos abiertos: Romberg **negativo**.',
       ],
       bloques: [
+        { t: 'sec', n: 1 },
         { t: 'def', text: 'Coordinación de agonistas, antagonistas y sinergistas para un movimiento eficaz. **Ataxia**: incoordinación **sin** déficit de fuerza.' },
+        { t: 'sec', n: 2, titulo: 'Cómo se explora' },
         { t: 'paso', titulo: 'Exploración', items: ['**Estática**: **Romberg** (y sensibilizado, un pie delante del otro).', '**Dinámica**: **índice-nariz**, talón-rodilla, **diadococinesia** (movimientos alternantes rápidos), marcha.'] },
+        { t: 'sec', n: 3, titulo: 'Tipos de ataxia' },
         {
           t: 'cuadro',
           head: ['Ataxia', 'Romberg', 'Claves'],
@@ -278,8 +302,11 @@ export const apunte: ApunteUnidad = {
       grupo: 'Funciones corticales',
       titulo: 'Gnosias y praxias',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Qué son' },
         { t: 'cuadro', head: ['', 'Gnosia', 'Praxia'], filas: [['Qué es', '**Reconocer** algo por los sentidos', '**Hacer** un gesto aprendido con un fin'], ['Alteración', '**Agnosia**: no reconoce, con el sentido intacto', '**Apraxia**: no puede hacerlo, con fuerza, sensibilidad y comprensión normales'], ['Dónde', 'Corteza de **asociación**', 'Corteza frontoparietal (hemisferio dominante)']] },
+        { t: 'sec', n: 2, titulo: 'Agnosias' },
         { t: 'cuadro', titulo: 'Agnosias', head: ['Tipo', 'Qué falla'], filas: [['**Astereognosia** (táctil)', 'Reconocer un objeto con la mano · parietal contralateral'], ['**Visual** / **prosopagnosia**', 'Objetos / rostros · occipital'], ['**Auditiva**', 'Sonidos, música (amusia), palabras'], ['**Anosognosia**', 'No reconoce su enfermedad (niega la hemiplejía) · parietal derecho']] },
+        { t: 'sec', n: 3, titulo: 'Apraxias' },
         { t: 'cuadro', titulo: 'Apraxias', head: ['Tipo', 'Qué falla'], filas: [['**Ideomotora** (la más común)', '**Tiene la idea** pero no la ejecuta a la orden ni por imitación (sí espontáneo)'], ['**Ideatoria**', 'Pierde la **secuencia** (encender un cigarrillo)'], ['**Del vestir**', 'No se viste en orden'], ['**Constructiva**', 'No copia dibujos'], ['**De la marcha**', 'No inicia la marcha (hidrocefalia normotensiva)']] },
         { t: 'ojo', text: 'Se explora **solo si** no hay déficit motor, sensitivo, cerebeloso ni de comprensión: si no, no es apraxia ni agnosia.' },
       ],
@@ -301,6 +328,7 @@ export const apunte: ApunteUnidad = {
       grupo: 'Coordinación y marcha',
       titulo: 'Postura y marcha',
       bloques: [
+        { t: 'sec', n: 1, titulo: 'Marchas' },
         {
           t: 'cuadro',
           head: ['Marcha', 'Cómo es', 'Pensar en'],
@@ -315,6 +343,7 @@ export const apunte: ApunteUnidad = {
             ['**En tijera**', 'Piernas que se cruzan', 'Paraparesia espástica'],
           ],
         },
+        { t: 'sec', n: 2, titulo: 'Actitudes' },
         { t: 'paso', titulo: 'Actitudes', text: '**Gatillo de fusil** (meníngea), **opistótonos**, **parkinsoniana** (flexión), **hemipléjica** (brazo flexionado, pierna extendida).' },
       ],
       oral: '«La marcha se observa pidiendo al paciente que camine, vuelva y lo haga con los ojos cerrados. Las principales son: la hemipléjica, en guadaña, en la que la pierna describe un semicírculo, del síndrome piramidal; la parkinsoniana, a pequeños pasos, en bloque y sin balanceo de los brazos; la cerebelosa o de ebrio, con base amplia; la tabética o taloneante, del síndrome cordonal posterior, que empeora con los ojos cerrados; la marcha en estrella vestibular; la steppage por pie caído en las neuropatías; la de pato de las miopatías; y la marcha en tijera de la paraparesia espástica.»',
