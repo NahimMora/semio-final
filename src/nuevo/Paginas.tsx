@@ -305,9 +305,13 @@ function Oral({ u, apunte }: { u: Unidad; apunte: ReturnType<typeof useApunte> }
     <>
       {apunte.temas.length > 1 && (
         <nav className="nx-indice" aria-label="Temas de esta unidad">
-          {apunte.intro && <a href="#integrar">{apunte.intro.titulo}</a>}
+          {apunte.intro && (
+            <a href="#integrar" onClick={irA('integrar')}>
+              {apunte.intro.titulo}
+            </a>
+          )}
           {apunte.temas.map((t) => (
-            <a key={t.tema} href={`#${t.tema}`}>
+            <a key={t.tema} href={`#${t.tema}`} onClick={irA(t.tema)}>
               {t.titulo}
             </a>
           ))}
@@ -635,4 +639,12 @@ function GeneradorFicha({ inicial }: { inicial: string | null }) {
       {texto ? <pre className="nx-ficha">{texto}</pre> : <p className="nx-tenue">Armando la ficha…</p>}
     </div>
   );
+}
+
+/** Salto dentro de la página sin tocar el hash (la app usa HashRouter: un href="#id" cambiaría de ruta). */
+function irA(id: string) {
+  return (e: { preventDefault: () => void }) => {
+    e.preventDefault();
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
 }
