@@ -302,6 +302,16 @@ export const apunte: ApunteUnidad = {
         { t: 'sec', n: 3 },
         { t: 'paso', titulo: 'Fisiopatología', items: ['El azul lo da la **hemoglobina reducida** (sin oxígeno) en los capilares: se ve cuando supera **5 g/dL**. Se busca donde la piel es fina y muy vascularizada: labios, lengua, lechos ungueales, orejas.', 'Si la sangre **sale del pulmón** ya mal oxigenada (pulmón o cortocircuito), toda la sangre arterial está insaturada: cianosis **central**, que se ve también en la lengua.', 'Si sale bien oxigenada pero **circula lento** por la periferia, los tejidos le sacan más oxígeno: cianosis **periférica**, en zonas frías y distales, sin tocar la lengua.'] },
         { t: 'ojo', text: 'La anemia **dificulta** ver la cianosis (cuesta llegar a 5 g/dL de Hb reducida) y la poliglobulia la **facilita**.' },
+        { t: 'sec', n: 5 },
+        {
+          t: 'paso',
+          titulo: 'Examen y diferencial',
+          items: [
+            'Inspección de cara, labios, **lengua**, manos, uñas; temperatura de la piel.',
+            '**Vitropresión**: al presionar con un vidrio o el dedo, la cianosis **desaparece**; los pigmentos (**argiria**: sales de plata) **no**.',
+            'Buscar **hipocratismo digital** (dedos en palillo de tambor, uñas en vidrio de reloj) en la hipoxemia crónica.',
+          ],
+        },
         { t: 'sec', n: 6, titulo: 'Clasificación y causas' },
         {
           t: 'cuadro',
@@ -318,16 +328,6 @@ export const apunte: ApunteUnidad = {
           ],
         },
         { t: 'paso', titulo: 'Mixta', text: 'Central y periférica a la vez: **cortocircuitos de derecha a izquierda** (Fallot, Eisenmenger) o insuficiencia cardíaca con congestión pulmonar.' },
-        { t: 'sec', n: 5 },
-        {
-          t: 'paso',
-          titulo: 'Examen y diferencial',
-          items: [
-            'Inspección de cara, labios, **lengua**, manos, uñas; temperatura de la piel.',
-            '**Vitropresión**: al presionar con un vidrio o el dedo, la cianosis **desaparece**; los pigmentos (**argiria**: sales de plata) **no**.',
-            'Buscar **hipocratismo digital** (dedos en palillo de tambor, uñas en vidrio de reloj) en la hipoxemia crónica.',
-          ],
-        },
         { t: 'sec', n: 7 },
         { t: 'paso', titulo: 'Estudios', text: '**Oximetría de pulso** y **gases en sangre** (la central tiene la saturación arterial baja; la periférica, normal); prueba del **oxígeno al 100 %** (no corrige los cortocircuitos); **co-oximetría** si se sospecha metahemoglobina.' },
         { t: 'sec', n: 9 },
@@ -367,9 +367,6 @@ export const apunte: ApunteUnidad = {
       bloques: [
         { t: 'sec', n: 1 },
         { t: 'def', text: 'Acumulación excesiva de **líquido en el intersticio**, que el paciente refiere como «hinchazón». Si es generalizado y con líquido en las serosas (pleura, pericardio, peritoneo): **anasarca**.' },
-        { t: 'sec', n: 3 },
-        { t: 'paso', titulo: 'Fisiopatología: fuerzas de Starling', items: ['En el capilar, el agua **sale** empujada por la **presión hidrostática** y **vuelve** atraída por la **presión oncótica** (albúmina); lo que sobra lo saca la **linfa**.', 'Hay edema si **sube la hidrostática** (insuficiencia cardíaca, trombosis), **baja la oncótica** (nefrótico, cirrosis, desnutrición), **aumenta la permeabilidad** (inflamación, alergia) o **falla el drenaje linfático**.', 'Para que sea **generalizado** además el riñón tiene que **retener sodio y agua**: si no, el líquido se agotaría.'] },
-        { t: 'final', docente: ROCHA, q: 'Fisiología de las fuerzas de Starling: ¿dónde se producen?', a: 'En el **capilar** (microcirculación), entre el plasma y el **intersticio**. Empujan el líquido **hacia afuera** la **presión hidrostática capilar** (Argente: **35 mmHg en la rama arterial, 10 en la venosa**) y la oncótica intersticial; lo retienen **adentro** la **presión oncótica plasmática** (albúmina, **25 mmHg**) y la presión tisular (5 mmHg). En el **extremo arterial** predomina la **filtración** (+6 mmHg) y en el **extremo venoso** la **reabsorción** (−19 mmHg); el sobrante lo drena la **linfa**. Argente aclara que el esquema es simplificado: los intercambios ocurren a lo largo de todo el capilar. Hay **edema** cuando ↑ hidrostática, ↓ oncótica, ↑ **permeabilidad** o falla el **drenaje linfático**, y para que sea generalizado el riñón **retiene sodio y agua**.' },
         { t: 'sec', n: 2, titulo: 'Causas: los cuatro edemas' },
         {
           t: 'cuadro',
@@ -389,6 +386,9 @@ export const apunte: ApunteUnidad = {
           titulo: 'Otros que no dejan fóvea',
           items: ['**Linfedema**: duro, crónico, piel en cáscara de naranja (cirugía de mama, filariasis).', '**Mixedema**: hipotiroidismo; mucopolisacáridos, pretibial, piel seca y fría.'],
         },
+        { t: 'sec', n: 3 },
+        { t: 'paso', titulo: 'Fisiopatología: fuerzas de Starling', items: ['En el capilar, el agua **sale** empujada por la **presión hidrostática** y **vuelve** atraída por la **presión oncótica** (albúmina); lo que sobra lo saca la **linfa**.', 'Hay edema si **sube la hidrostática** (insuficiencia cardíaca, trombosis), **baja la oncótica** (nefrótico, cirrosis, desnutrición), **aumenta la permeabilidad** (inflamación, alergia) o **falla el drenaje linfático**.', 'Para que sea **generalizado** además el riñón tiene que **retener sodio y agua**: si no, el líquido se agotaría.'] },
+        { t: 'final', docente: ROCHA, q: 'Fisiología de las fuerzas de Starling: ¿dónde se producen?', a: 'En el **capilar** (microcirculación), entre el plasma y el **intersticio**. Empujan el líquido **hacia afuera** la **presión hidrostática capilar** (Argente: **35 mmHg en la rama arterial, 10 en la venosa**) y la oncótica intersticial; lo retienen **adentro** la **presión oncótica plasmática** (albúmina, **25 mmHg**) y la presión tisular (5 mmHg). En el **extremo arterial** predomina la **filtración** (+6 mmHg) y en el **extremo venoso** la **reabsorción** (−19 mmHg); el sobrante lo drena la **linfa**. Argente aclara que el esquema es simplificado: los intercambios ocurren a lo largo de todo el capilar. Hay **edema** cuando ↑ hidrostática, ↓ oncótica, ↑ **permeabilidad** o falla el **drenaje linfático**, y para que sea generalizado el riñón **retiene sodio y agua**.' },
         { t: 'sec', n: 5 },
         {
           t: 'paso',
