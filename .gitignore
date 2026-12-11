@@ -39,3 +39,7 @@ tools/*.log
 # Fuentes nuevas del 02/12 (apunte de Marcelo, fotos, videos de Merlín): privadas
 info-nueva/
 videos merlin/
+
+# Fuentes del 11/12: fotos y bolillas (Notion) de terceros: privadas
+info-11-12/
+bolillas teoria/

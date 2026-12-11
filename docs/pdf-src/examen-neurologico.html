@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Examen neurológico completo · orden, lógica y maniobras</title>
+<style>
+@page { size: A4; margin: 11mm 11mm 13mm 11mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 9pt; line-height: 1.34; color: #1d1f24; margin: 0; }
+b, strong { font-weight: 700; }
+h1 { font-size: 21pt; color: #a51c30; text-align: center; margin: 0 0 1mm; letter-spacing: .5px; }
+.sub { text-align: center; color: #333; margin: 0 0 1mm; font-size: 10pt; }
+.fuentes { text-align: center; color: #555; font-size: 8pt; margin: 0 0 3mm; }
+h2 { font-size: 14pt; color: #a51c30; margin: 4mm 0 1.5mm; break-after: avoid; }
+h2 .num { display: inline-block; background: #a51c30; color: #fff; border-radius: 50%; width: 7mm; height: 7mm; line-height: 7mm; text-align: center; font-size: 11pt; margin-right: 1.5mm; vertical-align: 1px; }
+h3 { font-size: 11pt; color: #7a1222; margin: 3mm 0 1mm; break-after: avoid; }
+h4 { font-size: 9.6pt; margin: 2mm 0 .8mm; color: #222; break-after: avoid; }
+p { margin: .8mm 0 1.2mm; }
+ul, ol { margin: .5mm 0 1.2mm; padding-left: 5mm; }
+li { margin: .3mm 0; }
+.chips { margin: 0 0 1.5mm; break-after: avoid; }
+.box.def { break-before: avoid; }
+.chip { display: inline-block; border: 1px solid #a51c30; color: #a51c30; border-radius: 9px; padding: 0 2mm; font-size: 7.8pt; font-weight: 700; margin-right: 1mm; }
+.chip.gris { border-color: #888; color: #666; }
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; font-size: 8.6pt; break-inside: auto; }
+tr { break-inside: avoid; }
+th { background: #b3202f; color: #fff; text-align: left; padding: 1mm 1.5mm; font-weight: 700; }
+td { border: 1px solid #c9c9cf; padding: .9mm 1.5mm; vertical-align: top; }
+tr:nth-child(even) td { background: #f6f3f4; }
+td.k { font-weight: 700; width: 1%; min-width: 22mm; }
+.box { border-radius: 2mm; padding: 1.6mm 2.4mm; margin: 1.5mm 0 2.2mm; break-inside: avoid; }
+.box .t { font-weight: 800; margin-bottom: .5mm; display: block; }
+.logica { background: #eef6ee; border: 1.3px solid #3f7d4f; }
+.logica .t { color: #2f6b3f; }
+.oral { background: #eef3fb; border: 1.3px solid #2f5d9e; }
+.oral .t { color: #234a82; }
+.oral p { font-style: italic; }
+.ojo { background: #fff6dc; border: 1.3px solid #c79a12; }
+.ojo .t { color: #8a6500; }
+.def { background: #fbeef0; border-left: 4px solid #a51c30; border-radius: 0 2mm 2mm 0; }
+.star { color: #c47f00; font-weight: 800; }
+.hl { background: #fff1a8; padding: 0 .5mm; }
+.manio { border: 1px solid #c9c9cf; border-radius: 2mm; padding: 1.2mm 2mm; margin: 1.2mm 0; break-inside: avoid; }
+.manio .n { font-weight: 800; color: #7a1222; }
+.manio .r { display: block; margin-top: .4mm; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm; }
+.tres { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2mm; }
+.salto { break-before: page; }
+.nobreak { break-inside: avoid; }
+.pie { font-size: 7.8pt; color: #555; }
+
+/* mapa conceptual */
+.mapa { border: 1.3px solid #bbb; border-radius: 3mm; padding: 2.5mm; margin: 2mm 0 2.5mm; break-inside: avoid; }
+.fila { display: flex; align-items: stretch; gap: 0; }
+.nodo { flex: 1; border-radius: 2.5mm; padding: 1.6mm 2mm; text-align: center; font-size: 8.4pt; line-height: 1.3; }
+.nodo .h { font-weight: 800; font-size: 9.6pt; display: block; margin-bottom: .4mm; }
+.nodo .s { display: block; font-weight: 700; margin-bottom: .6mm; }
+.nodo .ex { display: block; margin-top: .8mm; font-size: 7.8pt; font-weight: 700; border-top: 1px dashed rgba(0,0,0,.25); padding-top: .6mm; }
+.flecha { width: 7mm; display: flex; align-items: center; justify-content: center; font-size: 15pt; color: #555; }
+.fl-v { text-align: center; font-size: 14pt; color: #555; line-height: 1; margin: .6mm 0; }
+.n-ent { background: #fbe9ee; border: 1.4px solid #b3445c; } .n-ent .h { color: #9a2440; }
+.n-pro { background: #fff4d9; border: 1.4px solid #d39c1d; } .n-pro .h { color: #9a6c00; }
+.n-sal { background: #e8eef9; border: 1.4px solid #4a6aa5; } .n-sal .h { color: #2c4d86; }
+.n-mod { background: #e8f4ea; border: 1.4px solid #4b8a5a; } .n-mod .h { color: #2f6b3f; }
+.n-env { background: #eeeef3; border: 1.4px solid #7d7d92; } .n-env .h { color: #4b4b63; }
+.n-enc { background: #f2e9f7; border: 1.4px solid #7f4ea0; } .n-enc .h { color: #5f2f80; }
+
+/* camino motor */
+.camino { display: flex; align-items: center; gap: 0; margin: 1.5mm 0 2mm; break-inside: avoid; }
+.camino .p { flex: 1; border: 1.2px solid #4a6aa5; background: #eef2fa; border-radius: 2mm; padding: 1mm 1.2mm; text-align: center; font-size: 7.9pt; line-height: 1.25; }
+.camino .p b { display: block; font-size: 8.4pt; color: #2c4d86; }
+.camino .p.m2 { border-color: #b3445c; background: #fbeef1; } .camino .p.m2 b { color: #9a2440; }
+.camino .a { width: 5mm; text-align: center; color: #555; font-size: 12pt; }
+</style>
+</head>
+<body>
+
+<h1>EXAMEN NEUROLÓGICO COMPLETO</h1>
+<p class="sub">El orden del examen, la lógica de cada parte y <b>todas sus maniobras</b>, para no confundirte en el oral</p>
+<p class="fuentes">Fuentes: apunte de <b>Ortega</b> (Motilidad pp. 64–71; Estado de conciencia pp. 30–32; Examen físico del sistema nervioso pp. 461 y 481–488) y sus clases · <b>Instituto Merlín</b>, «Semiología del sistema nervioso» · <b>Argente-Álvarez</b> (cap. 23 y cap. 65). <span class="star">★</span> = Ortega avisó que es pregunta de examen.</p>
+
+<h2>La lógica de todo el sistema (mapa conceptual)</h2>
+<p>El sistema nervioso funciona como una <b>computadora conectada a un cuerpo</b>: le entra información, la procesa y da una orden a los músculos. Dos «ajustadores» pulen esa orden y todo está protegido por un envoltorio. <b>Cada parte del examen prueba una pieza del esquema.</b></p>
+
+<div class="mapa">
+  <div class="fila">
+    <div class="nodo n-enc" style="flex:none;width:100%"><span class="h">ENCENDIDO · CONCIENCIA</span><span class="s">SARA (tronco) = el interruptor · hemisferios = el contenido</span>Si el interruptor está apagado, no podés examinar nada más: por eso la conciencia va primero.<span class="ex">Se explora con: orientación y Glasgow (parte 1)</span></div>
+  </div>
+  <div class="fl-v">▼</div>
+  <div class="fila">
+    <div class="nodo n-ent"><span class="h">ENTRADA</span><span class="s">Sensibilidad</span>receptor → nervio → médula (2 vías) → tálamo → corteza parietal<br>Le cuenta al cerebro qué tocás, qué duele y dónde está cada parte del cuerpo.<span class="ex">Se explora con: sensibilidad (parte 4)</span></div>
+    <div class="flecha">►</div>
+    <div class="nodo n-pro"><span class="h">PROCESAMIENTO</span><span class="s">Corteza cerebral</span>Gnosia: reconocer lo que llega<br>Praxia: planear el gesto<br>Lenguaje: entender y hablar<span class="ex">Se explora con: gnosia, praxia y lenguaje (parte 5)</span></div>
+    <div class="flecha">►</div>
+    <div class="nodo n-sal"><span class="h">SALIDA</span><span class="s">Motilidad</span>1.ª motoneurona (piramidal) → 2.ª motoneurona → músculo<br>Fuerza · tono · trofismo · reflejos<span class="ex">Se explora con: motilidad (parte 3)</span></div>
+  </div>
+  <div class="fl-v">▲ ajustan la salida ▲</div>
+  <div class="fila">
+    <div class="nodo n-mod"><span class="h">MODULADORES</span><span class="s">Cerebelo → coordinación (taxia)<br>Ganglios basales (extrapiramidal) → tono y movimientos automáticos</span>No dan fuerza: hacen que el movimiento salga <b>medido, suave y a tiempo</b>.<span class="ex">Se explora con: tono, taxia, marcha (partes 3 y 6)</span></div>
+    <div class="flecha" style="width:4mm"></div>
+    <div class="nodo n-env"><span class="h">ENVOLTORIO</span><span class="s">Cráneo, meninges y LCR</span>Si se irritan las meninges → <b>signos meníngeos</b>. Si sube la presión dentro del cráneo → <b>hipertensión endocraneana</b>.<span class="ex">Se explora con: signos meníngeos (parte 7) y fondo de ojo</span></div>
+  </div>
+</div>
+
+<div class="box logica"><span class="t">Un síndrome = qué pieza de este esquema se rompió</span>Si se rompe la <b>salida</b>, cambian la fuerza, el tono y los reflejos. Si se rompe la <b>entrada</b>, cambia la sensibilidad (y el equilibrio, porque el cerebro deja de saber dónde están las piernas). Si se rompe un <b>modulador</b>, el movimiento sale, pero mal hecho: descoordinado en el cerebelo, rígido y lento en los ganglios basales. Si se rompe la <b>corteza</b>: afasia, apraxia, agnosia. Por eso primero entendés cada parte del examen y después los síndromes se arman solos (cuadro de la última página).</div>
+
+<h3>La salida en detalle: el jefe y el empleado</h3>
+<div class="camino">
+  <div class="p"><b>Corteza motora</b>(área 4, frontal)</div><div class="a">→</div>
+  <div class="p"><b>Cápsula interna</b>todas las fibras juntas</div><div class="a">→</div>
+  <div class="p"><b>Tronco</b>cruza en el <b>bulbo</b> (decusación)</div><div class="a">→</div>
+  <div class="p"><b>Médula</b>baja por el cordón lateral</div><div class="a">→</div>
+  <div class="p m2"><b>2.ª motoneurona</b>asta anterior / núcleo de un par</div><div class="a">→</div>
+  <div class="p m2"><b>Nervio → músculo</b></div>
+</div>
+<div class="dos">
+  <div class="box def" style="margin:0"><span class="t">1.ª motoneurona (piramidal) = el JEFE</span>Da la orden de moverse y además <b>frena</b> a la médula para que los reflejos no se disparen solos. Si falta el jefe, los empleados hacen lo que quieren: <b>hiperreflexia, clonus, espasticidad, sincinesias y Babinski</b> («todo para arriba»). Como el músculo sigue teniendo su nervio, <b>no se atrofia</b> (solo por desuso).</div>
+  <div class="box def" style="margin:0;border-left-color:#4a6aa5;background:#eef2fa"><span class="t">2.ª motoneurona = el EMPLEADO</span>Es el <b>único cable que llega al músculo</b> y la rama de salida del arco reflejo. Si se corta, no llega nada: <b>sin reflejo (arreflexia), sin tono (flaccidez), y el músculo sin nervio se atrofia</b>, con <b>fasciculaciones</b> («todo para abajo»: la triple A).</div>
+</div>
+
+
+<h2 class="salto">Mapa: el orden del examen neurológico</h2>
+<table>
+<tr><th style="width:5%">#</th><th style="width:22%">Parte del examen</th><th>Qué evalúa</th><th style="width:22%">Bolillas</th></tr>
+<tr><td class="k">0</td><td><b>Inspección</b></td><td>Facies, actitud y marcha: se miran <b>apenas el paciente entra</b></td><td>11 (postura y marcha)</td></tr>
+<tr><td class="k">1</td><td><b>Estado de conciencia</b></td><td>Orientación en tiempo, espacio y persona · nivel de conciencia · <b>Glasgow</b></td><td>9</td></tr>
+<tr><td class="k">2</td><td><b>Pares craneales</b></td><td>I a XII (<i>lo estudiás aparte</i>)</td><td>1 · 4 · 15 · 16 · 18</td></tr>
+<tr><td class="k">3</td><td><b>Motilidad</b></td><td><b>Pasiva</b>: tono y trofismo · <b>Activa voluntaria</b>: fuerza · <b>Activa involuntaria</b>: reflejos profundos, superficiales, patológicos, clonus y sincinesias</td><td>11 · 12 · 14 · 19</td></tr>
+<tr><td class="k">4</td><td><b>Sensibilidad</b></td><td>Superficial · profunda · combinada (mixta)</td><td>10 · 11</td></tr>
+<tr><td class="k">5</td><td><b>Gnosia, praxia y lenguaje</b></td><td>Reconocer · hacer gestos aprendidos · hablar y entender</td><td><span class="pie">sin bolilla propia: sirve para ubicar la lesión</span></td></tr>
+<tr><td class="k">6</td><td><b>Taxia</b></td><td>Coordinación estática (Romberg) y dinámica (índice-nariz, talón-rodilla, diadococinesia)</td><td>16</td></tr>
+<tr><td class="k">7</td><td><b>Signos meníngeos</b></td><td>Rigidez de nuca, Kernig, Brudzinski</td><td>13 · 17 · 20 (sx meníngeo)</td></tr>
+</table>
+<div class="box ojo"><span class="t">¿Por qué este orden?</span>Es el orden del apunte de <b>Ortega</b> (p. 461): inspección (facies, actitud y marcha) → conciencia y estado mental → pares craneales → motilidad pasiva y activa → sensibilidad, gnosia, praxia, lenguaje y taxia. Merlín usa casi el mismo. El cuadro del bolillero (Glasgow, pares, sensibilidad, fuerza y tono, reflejos, marcha, taxia) es <b>para estudiar</b>; cuando te pregunten «¿cómo examina al paciente?», <b>contalo en este orden</b>. La marcha se mira al principio, pero se anota con la taxia.</div>
+
+<!-- ============ 0 INSPECCIÓN ============ -->
+<h2><span class="num">0</span>Inspección: facies, actitud y marcha</h2>
+<div class="chips"><span class="chip">Bolilla 11 (postura y marcha)</span><span class="chip gris">Se mira al entrar; las marchas (guadaña, tijeras, Parkinson, ebrio, steppage, pato) están explicadas en la parte 6</span></div>
+<p>Antes de tocar al paciente ya lo estás examinando: cómo entra, cómo camina, qué cara tiene y en qué posición se queda. Ortega pide repasar estas facies y actitudes (apunte p. 461).</p>
+<div class="dos">
+<div>
+<h4>Facies neurológicas</h4>
+<table>
+<tr><th>Facies</th><th>Qué se ve / pensar en</th></tr>
+<tr><td class="k">Parálisis facial</td><td><b>Central</b>: solo la mitad inferior, respeta la frente. <b>Periférica</b>: toda la hemicara (par VII)</td></tr>
+<tr><td class="k">Parkinsoniana</td><td>Inexpresiva, <b>sin parpadeo</b>, «de máscara»; seborrea, sialorrea</td></tr>
+<tr><td class="k">Miasténica</td><td>Ptosis bilateral, cara sin expresión, empeora con el esfuerzo</td></tr>
+<tr><td class="k">Encefálica</td><td>Aspecto <b>somnoliento y estuporoso</b></td></tr>
+<tr><td class="k">Claude Bernard-Horner <span class="star">★</span></td><td><b>Ptosis, miosis y enoftalmos</b> del mismo lado (falla el simpático)</td></tr>
+<tr><td class="k">Pourfour du Petit</td><td>Lo contrario: midriasis, retracción palpebral, exoftalmos (simpático irritado)</td></tr>
+<tr><td class="k">Del ictus</td><td>Desviación conjugada de cabeza y ojos; mejilla que se infla al espirar («<b>fumador de pipa</b>»)</td></tr>
+<tr><td class="k">Miopática</td><td>Cara inexpresiva por debilidad de los músculos faciales</td></tr>
+</table>
+</div>
+<div>
+<h4>Actitudes (posturas) neurológicas</h4>
+<table>
+<tr><th>Actitud</th><th>Cómo es / pensar en</th></tr>
+<tr><td class="k">Hemipléjica (Wernicke-Mann)</td><td>Brazo en <b>flexión</b> pegado al cuerpo, pierna en <b>extensión</b> · piramidal</td></tr>
+<tr><td class="k">Gatillo de fusil</td><td>Acostado de costado, cabeza hacia atrás, muslos y piernas flexionados · <b>meníngeo</b></td></tr>
+<tr><td class="k">Opistótonos</td><td>Arqueado hacia atrás, apoyado en nuca y talones · tétanos, meningitis grave</td></tr>
+<tr><td class="k">Emprostótonos · pleurostótonos · ortostótonos</td><td>Curvado hacia adelante · hacia un lado · rígido y recto (tétanos)</td></tr>
+<tr><td class="k">Parkinsoniana</td><td>Tronco flexionado hacia adelante, «estatua», brazos pegados, temblor de «<b>contar monedas</b>»</td></tr>
+<tr><td class="k">Ictal</td><td>Inmóvil, desviación conjugada de cabeza y ojos, fumador de pipa</td></tr>
+<tr><td class="k">Cerebelosa / atáxica</td><td>Base amplia, pies separados, brazos abiertos para no caerse</td></tr>
+<tr><td class="k">Miopática</td><td>Hiperlordosis, base amplia, abdomen protruido</td></tr>
+</table>
+</div>
+</div>
+
+<!-- ============ 1 CONCIENCIA ============ -->
+<h2><span class="num">1</span>Estado de conciencia: orientación y Glasgow</h2>
+<div class="chips"><span class="chip">Bolilla 9</span></div>
+<div class="box def"><span class="t">Conciencia</span>Tiene dos componentes: el <b>nivel</b> (estar despierto, alerta: es cuantitativo y depende del <b>SARA</b>, el sistema activador reticular ascendente del tronco, mesencéfalo y protuberancia) y el <b>contenido</b> (la calidad del pensamiento: es cualitativo y depende de los <b>hemisferios</b>). <b>Lúcido</b> = vigil + orientado en tiempo, espacio y persona (Ortega pp. 30–31).</div>
+
+<h3>A) Orientación (tiempo, espacio y persona)</h3>
+<table>
+<tr><th style="width:18%">Orientación</th><th>Qué le preguntás</th></tr>
+<tr><td class="k">Tiempo</td><td>Qué día es, fecha, mes, año, momento del día. <b>Es la primera que se pierde.</b></td></tr>
+<tr><td class="k">Espacio</td><td>Dónde está, en qué ciudad, en qué lugar</td></tr>
+<tr><td class="k">Persona</td><td>Quién es (nombre, edad) y quiénes lo rodean</td></tr>
+</table>
+<p><b>Confusión</b>: vigil pero <b>no lúcido</b>; alteración de la atención, la orientación y la memoria, con lenguaje incoherente (Ortega).</p>
+
+<h3>B) Niveles de conciencia, de más a menos</h3>
+<table>
+<tr><th>Nivel</th><th>Cómo está el paciente</th><th>Con qué despierta</th></tr>
+<tr><td class="k">Vigilia (lucidez)</td><td>Despierto y orientado</td><td>—</td></tr>
+<tr><td class="k">Somnolencia</td><td>No piensa con la claridad ni la rapidez habituales; fallan la orientación, la atención y la memoria</td><td>Responde</td></tr>
+<tr><td class="k">Obnubilación</td><td>Tendencia al sueño; <b>conserva</b> orientación, memoria y cálculo</td><td><b>Estímulo verbal</b>; al retirarlo se vuelve a dormir</td></tr>
+<tr><td class="k">Estupor</td><td>Alterados el nivel y el contenido; abre los ojos un momento y vuelve al sueño</td><td><b>Solo estímulos dolorosos y repetidos</b></td></tr>
+<tr><td class="k">Coma</td><td>Pérdida total de la conciencia; ojos cerrados, inmóvil</td><td><b>No despierta</b></td></tr>
+</table>
+
+<h3>C) Escala de Glasgow <span class="star">★</span> (3 a 15)</h3>
+<div class="dos">
+<table>
+<tr><th>Apertura ocular (4)</th><th>Respuesta verbal (5)</th><th>Respuesta motora (6)</th></tr>
+<tr><td>4 espontánea</td><td>5 orientado</td><td>6 obedece órdenes</td></tr>
+<tr><td>3 a la voz</td><td>4 confuso</td><td>5 localiza el dolor</td></tr>
+<tr><td>2 al dolor</td><td>3 palabras inapropiadas</td><td>4 retira al dolor</td></tr>
+<tr><td>1 no abre</td><td>2 sonidos incomprensibles</td><td>3 flexión anormal (<b>decorticación</b>)</td></tr>
+<tr><td></td><td>1 no responde</td><td>2 extensión (<b>descerebración</b>)</td></tr>
+<tr><td></td><td></td><td>1 no responde</td></tr>
+</table>
+<table>
+<tr><th>Puntaje (Ortega p. 32)</th><th>Nivel</th></tr>
+<tr><td class="k">15</td><td>Lúcido</td></tr>
+<tr><td class="k">14 a 11</td><td>Obnubilación</td></tr>
+<tr><td class="k">10 a 9</td><td>Estupor</td></tr>
+<tr><td class="k">8 a 4</td><td>Coma superficial</td></tr>
+<tr><td class="k">3</td><td>Coma profundo</td></tr>
+<tr><td colspan="2"><b>8 o menos = coma</b>: hay que proteger la vía aérea.</td></tr>
+</table>
+</div>
+<table>
+<tr><th></th><th>Decorticación (motor 3)</th><th>Descerebración (motor 2)</th></tr>
+<tr><td class="k">Postura</td><td>Brazos en <b>flexión</b>, piernas en extensión</td><td><b>Todo en extensión</b> y pronación</td></tr>
+<tr><td class="k">Lesión</td><td>Por <b>encima</b> del tronco (hemisferios, cápsula interna)</td><td>En el <b>tronco</b> (mesencéfalo, protuberancia)</td></tr>
+<tr><td class="k">Pronóstico</td><td>Grave</td><td><b>Peor</b> (pero no es muerte cerebral)</td></tr>
+</table>
+<div class="box ojo"><span class="t">Cuándo no se puede puntuar un componente (Ortega)</span>La <b>apertura ocular</b>, si hay estallido de ojo o edema que la impide; la <b>verbal</b>, si está intubado o traqueostomizado; la <b>motora</b>, con fracturas, paresias o plejías o síndrome de enclaustramiento.</div>
+<div class="box logica"><span class="t">La lógica</span>El Glasgow mide las tres cosas que hace un cerebro despierto: <b>abrir los ojos</b> (el interruptor del tronco), <b>hablar con sentido</b> (los hemisferios) y <b>moverse a propósito</b> (la vía motora). Cuanto más profunda es la lesión, más abajo baja cada respuesta. En la motora se ve el nivel: flexión anormal = lesión alta; extensión = lesión del tronco, peor.</div>
+
+<!-- ============ 2 PARES ============ -->
+<h2><span class="num">2</span>Pares craneales</h2>
+<div class="chips"><span class="chip">Bolillas 1 · 4 · 15 · 16 · 18</span><span class="chip gris">Los estudiás de tu material; acá solo van para no perder el orden</span></div>
+<table>
+<tr><th>Par</th><th>Nombre</th><th>Par</th><th>Nombre</th><th>Par</th><th>Nombre</th></tr>
+<tr><td class="k">I</td><td>Olfatorio</td><td class="k">V</td><td>Trigémino</td><td class="k">IX</td><td>Glosofaríngeo</td></tr>
+<tr><td class="k">II</td><td>Óptico</td><td class="k">VI</td><td>Motor ocular externo</td><td class="k">X</td><td>Vago (neumogástrico)</td></tr>
+<tr><td class="k">III</td><td>Motor ocular común</td><td class="k">VII</td><td>Facial</td><td class="k">XI</td><td>Espinal (accesorio)</td></tr>
+<tr><td class="k">IV</td><td>Patético (troclear)</td><td class="k">VIII</td><td>Vestibulococlear (auditivo)</td><td class="k">XII</td><td>Hipogloso</td></tr>
+</table>
+
+<!-- ============ 3 MOTILIDAD ============ -->
+<h2><span class="num">3</span>Motilidad</h2>
+<div class="chips"><span class="chip">Bolilla 11 (tono)</span><span class="chip">12 (fuerza y tono)</span><span class="chip">14 (fuerza, tono y reflejos profundos)</span><span class="chip">19 (tono y reflejos superficiales)</span></div>
+<div class="box def"><span class="t">Motilidad</span>Capacidad del cuerpo de realizar movimientos por la acción de los músculos. Ortega la divide en <b>pasiva</b> (la movés vos con el paciente relajado: <b>tono y trofismo</b>) y <b>activa</b>, que puede ser <b>voluntaria</b> (la hace el paciente: <b>fuerza</b>) o <b>involuntaria</b> (sale sola: <b>reflejos</b> y movimientos automáticos asociados, como el clonus y las sincinesias).</div>
+<table>
+<tr><th style="width:24%">Tipo</th><th style="width:20%">Qué evalúa</th><th>Con qué</th></tr>
+<tr><td class="k">A · Pasiva</td><td><b>Tono</b></td><td>Inspección, palpación y movilización pasiva: muñeca-hombro, talón-isquion, navaja / rueda dentada, André-Thomas, Stewart-Holmes</td></tr>
+<tr><td class="k">B · Pasiva</td><td><b>Trofismo</b></td><td>Inspección, palpación y cinta métrica comparando lados</td></tr>
+<tr><td class="k">C · Activa voluntaria</td><td><b>Fuerza</b></td><td>Maniobras de oposición y deficitarias (Barré, Mingazzini); escala 0–5</td></tr>
+<tr><td class="k">D · Activa involuntaria</td><td><b>Reflejos profundos</b></td><td>Martillo sobre el tendón; Jendrassik</td></tr>
+<tr><td class="k">E · Activa involuntaria</td><td><b>Reflejos superficiales y patológicos</b></td><td>Estímulo en piel o mucosa; Babinski y sucedáneos; clonus, sincinesias, automatismo medular</td></tr>
+</table>
+<div class="box ojo"><span class="t"><span class="star">★</span> Ortega (clase de síndrome piramidal)</span>«Cuando ustedes vayan a hacer un examen físico, lo que más exploran en estos pacientes es la motilidad». Para el examen físico de un piramidal «me tienen que decir todo eso»: tono, fuerza, reflejos, Babinski, clonus y sincinesias.</div>
+
+<h3>A) Tono muscular (motilidad pasiva)</h3>
+<div class="box def"><span class="t">Tono</span>Resistencia que un músculo en reposo opone a su estiramiento pasivo: una <b>semicontracción ligera y permanente</b>. Su base es el <b>reflejo miotático</b> (de estiramiento). Merlín: contracción permanente, involuntaria, no fatigante, que mantiene la actitud y deja al músculo listo para contraerse.</div>
+<h4>Cómo se explora (siempre comparando ambos lados)</h4>
+<ol>
+<li><b>Inspección</b>: relieves musculares marcados en la hipertonía, aplanados en la hipotonía.</li>
+<li><b>Palpación</b>: con la cara palmar de los dedos perpendicular a las fibras. Duro en la hipertonía, blando y fácil de hundir en la hipotonía.</li>
+<li><b>Movilización pasiva</b>: el médico mueve los segmentos y siente la resistencia. Maniobras:</li>
+</ol>
+<div class="manio"><span class="n">Muñeca-hombro (miembros superiores)</span> · El médico, por delante y a la derecha, toma el antebrazo por la muñeca y lo lleva hacia el hombro (flexión máxima del codo).<span class="r"><b>Normal</b>: quedan por lo menos <b>4 traveses de dedo</b> entre muñeca y hombro. <b>Más distancia</b> = hipertonía · <b>menos</b> (o se tocan) = hipotonía.</span></div>
+<div class="manio"><span class="n">Talón-isquion (miembros inferiores)</span> · Paciente en decúbito dorsal; el médico toma el talón y flexiona la rodilla llevándolo hacia el isquion (la nalga).<span class="r"><b>Normal</b>: <b>4 traveses de dedo</b>. <b>Más</b> = hipertonía · <b>si se tocan</b> = hipotonía.</span></div>
+<div class="manio"><span class="n">Maniobra para diferenciar las hipertonías</span> · El médico toma el antebrazo con los dedos y el pulgar en oposición y, partiendo de la <b>flexión máxima</b>, extiende el codo.<span class="r"><b>Signo de la navaja</b> (piramidal): mucha resistencia al principio que <b>cede de golpe</b>, como al abrir una navaja. · <b>Signo de la rueda dentada</b> (extrapiramidal): la extensión sale <b>a saltitos</b>, con resaltos.</span></div>
+<div class="manio"><span class="n">Prueba de pasividad de André-Thomas (hipotonía)</span> · Paciente de pie, brazos colgando a los costados. El médico lo toma <b>de la cintura</b> y le rota el tronco hacia uno y otro lado.<span class="r">Los brazos se balancean pasivamente. <b>Más amplio</b> = hipotonía (cerebelo) · <b>más restringido</b> de un lado = hipertonía; el brazo del lado hipotónico se balancea como una bandera (<b>signo de la bandera</b>).</span></div>
+<div class="manio"><span class="n">Maniobra de Stewart-Holmes (fenómeno de rebote: tono y fuerza)</span> · El paciente flexiona el antebrazo sobre el brazo con fuerza; el médico tira para extenderlo y de golpe lo <b>suelta</b>.<span class="r"><b>Normal</b>: el brazo se desplaza apenas y los antagonistas lo frenan. <b>Cerebeloso</b>: no frena, la mano rebota y <b>se golpea el pecho o la cara</b> (el médico pone su otra mano para protegerlo).</span></div>
+<h4>Alteraciones del tono</h4>
+<table>
+<tr><th style="width:16%"></th><th>Espasticidad (piramidal)</th><th>Rigidez (extrapiramidal)</th></tr>
+<tr><td class="k">Lesión</td><td>Vía piramidal (1.ª motoneurona)</td><td>Ganglios basales (ej. Parkinson)</td></tr>
+<tr><td class="k">Signo</td><td><b>Navaja</b>: resiste al inicio y cede de golpe</td><td><b>Rueda dentada</b>: cede a saltitos (o «caño de plomo»: pareja en todo el recorrido)</td></tr>
+<tr><td class="k">Dónde</td><td>Flexores de MMSS y extensores de MMII; a predominio distal (Ortega)</td><td>Flexores y extensores por igual; músculos axiales y proximales</td></tr>
+<tr><td class="k">Reductible</td><td>No (irreductible)</td><td>Sí (reductible)</td></tr>
+<tr><td class="k">Acompaña</td><td>Hiperreflexia, clonus, Babinski</td><td>Reflejos normales, temblor de reposo, bradicinesia</td></tr>
+</table>
+<p><b>Hipotonía</b>: músculo blando, segmentos que se balancean de más. Aparece en la <b>2.ª motoneurona</b>, el <b>cerebelo</b>, los <b>cordones posteriores</b>, las miopatías y el <b>piramidal agudo</b> (al principio la hemiplejía es fláccida). · <b>Hipertonía meníngea</b>: rigidez de nuca, Kernig y Brudzinski (Merlín; parte 7).</p>
+<div class="box logica"><span class="t">La lógica</span>El tono es un reflejo de estiramiento que está siempre encendido, y la 1.ª motoneurona lo frena. <b>Sin freno</b> (piramidal) el músculo se resiste de más y cede de golpe (navaja). <b>Sin el arco</b> (2.ª motoneurona) no hay tono: flaccidez. Los <b>ganglios basales</b> regulan el tono de agonistas y antagonistas a la vez: si fallan, los dos se contraen juntos y la resistencia es pareja (rueda dentada). El <b>cerebelo</b> mantiene el tono: si falla, hipotonía.</div>
+
+<h3>B) Trofismo (motilidad pasiva)</h3>
+<div class="box def"><span class="t">Trofismo</span>Estado de desarrollo, nutrición y conservación de los tejidos (piel, tejido celular subcutáneo, músculos, huesos y articulaciones), que en parte dependen del sistema nervioso.</div>
+<p><b>Cómo se explora</b>: <b>inspección</b> (atrofias, úlceras o escaras, deformaciones, <b>fasciculaciones</b>: pequeñas contracciones visibles bajo la piel) y <b>palpación</b> (consistencia, volumen, elasticidad), con <b>cinta métrica</b> comparando el mismo nivel de ambos lados.</p>
+<div class="dos">
+<table>
+<tr><th>Alteración</th><th>Qué es</th></tr>
+<tr><td class="k">Atrofia / hipotrofia</td><td>Disminución marcada / leve de la masa muscular</td></tr>
+<tr><td class="k">Atrofia por desuso</td><td>Pacientes postrados; la de la 1.ª motoneurona</td></tr>
+<tr><td class="k">Seudohipertrofia</td><td>Músculo grande pero <b>débil</b> (pantorrillas en Duchenne)</td></tr>
+<tr><td class="k">Hipertrofia</td><td>Aumento por ejercicio</td></tr>
+</table>
+<table>
+<tr><th></th><th>Neurogénica</th><th>Miogénica</th></tr>
+<tr><td class="k">Lesión</td><td>2.ª motoneurona</td><td>Músculo</td></tr>
+<tr><td class="k">Distribución</td><td>Asimétrica, <b>distal</b></td><td>Simétrica, <b>proximal</b></td></tr>
+<tr><td class="k">Fasciculaciones</td><td><b>Sí</b></td><td>No</td></tr>
+<tr><td class="k">Reflejos</td><td>Abolidos</td><td>Acordes a la atrofia</td></tr>
+</table>
+</div>
+<div class="box ojo"><span class="t"><span class="star">★</span> Ortega: «La fasciculación, pregunta de parcial: es típica en los pacientes que tienen hipotonía, y sobre todo el síndrome de la segunda motoneurona».</span></div>
+
+<h3>C) Fuerza muscular (motilidad activa voluntaria)</h3>
+<div class="box def"><span class="t">Motilidad activa voluntaria</span>Capacidad del paciente de hacer, sin ayuda, los movimientos que se le piden. Se mira si puede, con qué <b>amplitud, velocidad y esfuerzo</b>. Antes se descartan causas osteoarticulares (dolor, rigidez articular).</div>
+<h4>1. Movimientos sin oposición y con oposición (segmento por segmento, comparando lados)</h4>
+<ul>
+<li><b>Sin oposición</b>: que abra y cierre las manos, oponga el pulgar, flexione y extienda los miembros superiores e inferiores, siempre de los dos lados.</li>
+<li><b>Con oposición</b>: el paciente hace el movimiento y el médico <b>se opone</b> con la mano («flexioná el codo, no me dejes estirarlo»). Ortega: <b>pinza dígito-pulgar</b> entrelazada con la del médico, que intenta abrirla; que <b>apriete las manos</b> del médico o una <b>pulseada</b>; en MMII, en decúbito dorsal, que <b>eleve las piernas extendidas</b> contra resistencia.</li>
+</ul>
+<h4>2. Graduación de la fuerza (escala 0 a 5; Merlín la llama escala de Oxford)</h4>
+<table>
+<tr><th style="width:8%">Grado</th><th>Qué logra</th><th style="width:22%">Interpretación</th></tr>
+<tr><td class="k">5</td><td>Movimiento completo contra la gravedad y <b>resistencia máxima</b></td><td>Normal</td></tr>
+<tr><td class="k">4</td><td>Contra la gravedad y <b>algo de resistencia</b></td><td rowspan="3">Paresia (déficit parcial)</td></tr>
+<tr><td class="k">3</td><td><b>Vence la gravedad</b>, no la resistencia</td></tr>
+<tr><td class="k">2</td><td>Se mueve solo <b>sin gravedad</b> (deslizando sobre la cama)</td></tr>
+<tr><td class="k">1</td><td>Contracción visible o palpable <b>sin movimiento</b></td><td>Parálisis parcial</td></tr>
+<tr><td class="k">0</td><td>Nada</td><td>Plejía (parálisis total)</td></tr>
+</table>
+<h4>3. Maniobras deficitarias (para la paresia leve: el miembro débil cae)</h4>
+<div class="dos">
+<div class="manio"><span class="n">Barré de miembros superiores</span> · Ambos brazos extendidos al frente con las <b>palmas hacia arriba</b>.<span class="r"><b>Positiva</b>: un brazo <b>se prona</b>, cae o se flexiona.</span></div>
+<div class="manio"><span class="n">Barré de miembros inferiores</span> · Paciente en <b>decúbito ventral</b> (boca abajo), piernas flexionadas en <b>ángulo recto</b> sobre el muslo, pies separados.<span class="r"><b>Positiva</b>: una pierna <b>cae antes</b> que la otra.</span></div>
+<div class="manio"><span class="n">Mingazzini de miembros superiores</span> · De pie o sentado, <b>ojos cerrados</b>, brazos extendidos y elevados al frente con las palmas hacia adentro, el mayor tiempo posible.<span class="r"><b>Positiva</b>: un brazo <b>cae</b> (suele pronarse).</span></div>
+<div class="manio"><span class="n">Mingazzini de miembros inferiores</span> · Paciente en <b>decúbito dorsal</b> (boca arriba), muslos flexionados a 90° sobre la pelvis y piernas a 90° sobre el muslo (o piernas extendidas elevadas y separadas), el mayor tiempo posible.<span class="r"><b>Positiva</b>: una pierna <b>cae</b>.</span></div>
+</div>
+<div class="box ojo"><span class="t">Para no confundirte Barré con Mingazzini</span>En los <b>miembros inferiores</b> todos coinciden: <b>Barré = boca abajo</b> (decúbito ventral) y <b>Mingazzini = boca arriba</b> (decúbito dorsal). En los superiores, Ortega describe las dos (Barré con palmas arriba, Mingazzini con ojos cerrados y palmas adentro); Argente llama Mingazzini a la de los brazos. En la clase de Merlín aparecen intercambiadas: quedate con lo de arriba. Argente suma la <b>prueba rotatoria de los índices</b>: girar un índice alrededor del otro; el lado parético gira menos.</div>
+<h4>4. Términos de la alteración de la fuerza</h4>
+<table>
+<tr><th>Término</th><th>Qué es</th><th>Término</th><th>Qué es</th></tr>
+<tr><td class="k">Plejía / parálisis</td><td>No puede hacer el movimiento</td><td class="k">Paresia</td><td>Movimiento disminuido</td></tr>
+<tr><td class="k">Hemi-</td><td>Un hemicuerpo (lesión cerebral)</td><td class="k">Para-</td><td>Ambos miembros inferiores (médula dorsal)</td></tr>
+<tr><td class="k">Cuadri-</td><td>Los cuatro miembros (médula cervical)</td><td class="k">Mono-</td><td>Un solo miembro</td></tr>
+<tr><td class="k">Diplejía braquial</td><td>Ambos miembros superiores</td><td class="k">Fatigabilidad</td><td>Empieza con fuerza normal y se debilita al repetir (miastenia)</td></tr>
+</table>
+<div class="box logica"><span class="t">La lógica</span>La fuerza prueba toda la salida: corteza → vía piramidal → 2.ª motoneurona → nervio → placa → músculo. Que haya paresia te dice que <b>algo del camino está roto</b>; <b>dónde</b> te lo dicen el tono, el trofismo y los reflejos. La distribución también ayuda: un hemicuerpo = cerebro; las dos piernas = médula; distal = nervio; proximal = músculo.</div>
+
+<h3>D) Reflejos (motilidad activa involuntaria)</h3>
+<div class="box def"><span class="t">Reflejo</span>Respuesta motora (o secretora) <b>involuntaria e inmediata</b> ante un estímulo adecuado; se puede explorar con el paciente consciente o no. Se basa en el <b>arco reflejo</b>: receptor → neurona aferente (sensitiva) → centro en la médula o el tronco → neurona eferente (2.ª motoneurona) → efector (músculo). Tiene <b>latencia</b>, <b>período refractario</b> (si estimulás enseguida no responde) y se fatiga fácil.</div>
+<div class="camino">
+  <div class="p"><b>Golpe en el tendón</b>estira el huso muscular</div><div class="a">→</div>
+  <div class="p"><b>Vía sensitiva</b>raíz posterior</div><div class="a">→</div>
+  <div class="p"><b>Médula</b>(centro del reflejo)</div><div class="a">→</div>
+  <div class="p m2"><b>2.ª motoneurona</b>raíz anterior, nervio</div><div class="a">→</div>
+  <div class="p m2"><b>Músculo se contrae</b></div>
+</div>
+<p style="text-align:center;margin-top:-1mm"><b>Desde arriba, la 1.ª motoneurona (vía piramidal) frena este arco.</b></p>
+<p><b>Se clasifican</b> (Merlín): 1) <b>osteotendinosos o profundos</b>; 2) <b>cutaneomucosos o superficiales</b>; 3) de <b>automatismo medular</b>; 4) de postura y actitud.</p>
+
+<h4>Técnica general de los reflejos profundos (Ortega)</h4>
+<ul>
+<li>Percusión <b>brusca, breve y precisa</b> con el martillo, sobre el tendón o interponiendo el dedo del médico.</li>
+<li>Músculo <b>relajado</b> pero algo estirado. Un solo golpe; si hace falta repetir, esperar unos segundos (período refractario).</li>
+<li>Ordenado de <b>arriba hacia abajo</b> (rostrocaudal) y comparando <b>un lado y el otro</b> en seguida.</li>
+<li>Si no aparece o el paciente está tenso: <b>maniobra de Jendrassik</b>: engancha los dedos de ambas manos y tira hacia los lados mientras percutís (o se lo distrae con una charla o una cuenta).</li>
+</ul>
+<p><b>Graduación</b> (Argente): <b>0</b> ausente · <b>+</b> disminuido · <b>++</b> normal · <b>+++</b> aumentado · <b>++++</b> con clonus.</p>
+
+<h4>Reflejos profundos (osteotendinosos): cómo se busca cada uno</h4>
+<table>
+<tr><th style="width:15%">Reflejo</th><th>Posición y dónde se percute</th><th style="width:21%">Respuesta</th><th style="width:15%">Centro</th></tr>
+<tr><td class="k">Superciliar</td><td>Percutir el 1/3 interno de la arcada superciliar</td><td>Contracción del orbicular de los párpados</td><td>V → VII · protuberancia</td></tr>
+<tr><td class="k">Nasopalpebral (glabelar)</td><td>Percutir la raíz de la nariz, entre las cejas</td><td>Contracción de <b>ambos</b> orbiculares (parpadeo)</td><td>V → VII · protuberancia</td></tr>
+<tr><td class="k">Maseterino (mentoniano)</td><td>Boca entreabierta; dedo transversal bajo el labio inferior y se percute sobre el dedo</td><td>Cierre de la boca</td><td>V → V · protuberancia</td></tr>
+<tr><td class="k">Bicipital</td><td>Antebrazo del paciente apoyado en semiflexión sobre el del médico; percutir el tendón del bíceps en el pliegue del codo (sobre el pulgar del médico)</td><td>Flexión del antebrazo</td><td><b>C5</b> (C5–C6)</td></tr>
+<tr><td class="k">Estilorradial (supinador largo)</td><td>Antebrazo en semiflexión apoyado por su borde cubital en la mano del médico; percutir la apófisis estiloides del radio</td><td>Flexión del antebrazo (y de los dedos), leve supinación</td><td><b>C6</b> (C5–C6)</td></tr>
+<tr><td class="k">Tricipital</td><td>Brazo en abducción sostenido por el médico, antebrazo colgando a 90°; percutir el tendón del tríceps sobre el olécranon</td><td>Extensión del antebrazo</td><td><b>C7</b> (C6–C7)</td></tr>
+<tr><td class="k">Cubitopronador</td><td>Antebrazo en semiflexión y supinación sobre la mano del médico; percutir la estiloides del cúbito</td><td>Pronación del antebrazo</td><td>C7–C8</td></tr>
+<tr><td class="k">Mediopubiano</td><td>Sentado, piernas entreabiertas y rodillas flexionadas; percutir la sínfisis del pubis</td><td>Contracción abdominal y aducción de los muslos (se juntan las rodillas)</td><td>D11–L2</td></tr>
+<tr><td class="k">Rotuliano (patelar)</td><td><b>Sentado</b> con las piernas colgando, o <b>acostado</b> con la rodilla flexionada apoyada en el antebrazo del médico y el talón en la cama; percutir el tendón rotuliano</td><td>Extensión de la pierna</td><td><b>L4</b> (L2–L4)</td></tr>
+<tr><td class="k">Aquiliano</td><td><b>Acostado</b> (pierna cruzada sobre la otra, el médico sostiene la planta con el pie a 90°) o <b>arrodillado</b> en la camilla con los pies colgando; percutir el tendón de Aquiles</td><td>Extensión (flexión plantar) del pie</td><td><b>S1</b> (L5–S2)</td></tr>
+</table>
+<p class="pie">Centro en negrita = nivel que da Argente (el que conviene decir); entre paréntesis, los segmentos del apunte de Ortega.</p>
+<div class="box ojo"><span class="t">Truco para los niveles</span><b>1-2</b> aquiliano (S1-S2) · <b>3-4</b> rotuliano (L3-L4) · <b>5-6</b> bicipital y estilorradial (C5-C6) · <b>7-8</b> tricipital (C7-C8).</div>
+
+<h4>Alteraciones de los reflejos profundos</h4>
+<table>
+<tr><th style="width:24%">Hallazgo</th><th>Cómo es</th><th style="width:32%">Qué indica</th></tr>
+<tr><td class="k">Hiperreflexia</td><td>Respuesta más amplia; <b>difusión</b> (contraen músculos que no estimulaste) y <b>policinesia</b> (varias sacudidas por golpe)</td><td><b>1.ª motoneurona</b>: se perdió el freno</td></tr>
+<tr><td class="k">Reflejo «vivo»</td><td>Respuesta intensa, <b>sin policinesia</b></td><td>Puede ser normal (persona tensa)</td></tr>
+<tr><td class="k">Hipo / arreflexia</td><td>Respuesta disminuida o ausente</td><td><b>Arco cortado</b>: nervio (polineuropatía), raíz, cordones posteriores (tabes: <b>signo de Westphal</b>, sin rotuliano), asta anterior (polio), miopatía; también el piramidal en fase de <b>shock</b> (coma, sección medular)</td></tr>
+<tr><td class="k">Pendulares</td><td>La pierna oscila varias veces como un péndulo</td><td>Cerebelo (por la hipotonía)</td></tr>
+</table>
+<div class="box logica"><span class="t">La lógica: el reflejo te da la altura de la lesión medular (Ortega)</span>En una lesión de la médula, los reflejos profundos están <b>abolidos a nivel de la lesión</b> (ahí se rompe el arco), <b>exagerados por debajo</b> (el arco está sano pero perdió el freno de arriba) y <b>normales por encima</b>.</div>
+
+<h3>E) Reflejos superficiales (cutaneomucosos)</h3>
+<p>El estímulo es en la <b>piel o una mucosa</b>, no en el tendón. Son polisinápticos y su circuito pasa por la corteza, por eso <b>en el piramidal se pierden</b>, al revés que los profundos.</p>
+<table>
+<tr><th style="width:16%">Reflejo</th><th>Cómo se busca</th><th style="width:24%">Respuesta normal</th><th style="width:14%">Centro</th></tr>
+<tr><td class="k">Corneoconjuntival</td><td>Que mire hacia un lado o hacia arriba; tocar la conjuntiva y luego la córnea con una punta de algodón</td><td>Cierre del ojo (orbicular)</td><td>V → VII · protuberancia</td></tr>
+<tr><td class="k">Faríngeo (nauseoso) y velopalatino</td><td>Con un bajalenguas, tocar el velo del paladar y la pared posterior de la faringe</td><td>Contracción y, a veces, náusea</td><td>IX → X · bulbo</td></tr>
+<tr><td class="k">Cutaneoabdominales</td><td>Decúbito dorsal, relajado, brazos al costado. Deslizar rápido una punta roma de <b>afuera hacia adentro</b>, horizontal, por encima, a la altura y por debajo del ombligo, de ambos lados</td><td>Contracción abdominal: el <b>ombligo se desvía</b> hacia el lado estimulado</td><td>Superior D6–D7 · medio D8–D9 · inferior D10–D12</td></tr>
+<tr><td class="k">Cremasteriano</td><td>Decúbito dorsal, muslos separados; deslizar de arriba hacia abajo por la cara interna del muslo (tercio superior)</td><td>Ascenso del testículo</td><td>L1–L2</td></tr>
+<tr><td class="k">Bulbocavernoso</td><td>Un dedo sobre la uretra bulbar; estimular suavemente el glande</td><td>Contracción del bulbocavernoso y del esfínter anal</td><td>S3–S4</td></tr>
+<tr><td class="k">Cutaneoplantar</td><td>Deslizar un objeto romo por el <b>borde externo</b> de la planta, del talón hacia los dedos, curvando hacia el dedo gordo</td><td><b>Flexión</b> de todos los dedos</td><td>S1–S2</td></tr>
+</table>
+
+<h4>Reflejos patológicos</h4>
+<div class="box def"><span class="t">Signo de Babinski <span class="star">★</span></span>Al estimular el borde externo de la planta, el dedo gordo se <b>extiende</b> (dorsiflexión) en vez de flexionarse, y los otros dedos se abren <b>en abanico</b>. Indica <b>lesión de la vía piramidal</b>. Es normal en menores de 2 años, hasta que caminan bien (la vía todavía no terminó de madurar).</div>
+<table>
+<tr><th style="width:20%">Sucedáneo</th><th>Cómo se busca (mismo significado que el Babinski)</th></tr>
+<tr><td class="k">Oppenheim</td><td>Deslizar con fuerza el índice y el pulgar sobre el <b>borde anterior de la tibia</b>, de la rodilla hacia el pie</td></tr>
+<tr><td class="k">Gordon</td><td><b>Comprimir los gemelos</b> (la pantorrilla)</td></tr>
+<tr><td class="k">Schaeffer</td><td><b>Pellizcar el tendón de Aquiles</b></td></tr>
+<tr><td class="k">Chaddock</td><td>Estimular el <b>borde lateral del pie</b>, por debajo del maléolo externo</td></tr>
+<tr><td class="k">Rossolimo</td><td>Percutir la base de los dedos del pie: en lo patológico, los dedos se flexionan</td></tr>
+<tr><td class="k">Hoffmann (MMSS)</td><td>Merlín lo nombra: al pellizcar y soltar la uña del dedo medio, se flexionan el pulgar y el índice (piramidal en los brazos)</td></tr>
+</table>
+
+<h4>Movimientos automáticos (aparecen cuando la médula queda sin el freno piramidal)</h4>
+<div class="manio"><span class="n">Clonus</span> · Contracciones <b>rítmicas e involuntarias</b> al estirar brusca y sostenidamente un tendón; duran mientras dure el estímulo (<b>inagotable</b>).<span class="r"><b>De pie</b>: pierna flexionada apoyada en el antebrazo del médico, que toma la planta y hace una <b>dorsiflexión brusca y sostenida</b> del pie. <b>De rótula</b>: se toma la rótula con índice y pulgar y se la empuja bruscamente <b>hacia abajo</b>, manteniéndola. Inagotable = patológico (1.ª motoneurona); unas pocas sacudidas que se agotan = no patológico.</span></div>
+<div class="manio"><span class="n">Sincinesias</span> · Movimientos involuntarios <b>asociados</b>: al hacer fuerza contra resistencia con el lado <b>sano</b>, se mueve solo el lado <b>paralizado</b>.</div>
+<div class="manio"><span class="n">Reflejos de automatismo medular</span> (solo en lesiones piramidales, sobre todo medulares) · <b>De los acortadores</b>: al estimular la planta, el dorso del pie o la pierna → <b>triple flexión</b> (pie, pierna y muslo), a veces con extensión del dedo gordo. <b>De los alargadores</b>: al estimular el abdomen o el muslo → extensión del miembro. <b>Alargamiento cruzado</b>: un lado se acorta y el otro se alarga.</div>
+<div class="box logica"><span class="t">La lógica: por qué en el piramidal hay disociación de los reflejos</span>Profundos <b>aumentados</b> (el arco medular quedó suelto, sin freno) y superficiales <b>abolidos</b> (necesitan el circuito que sube a la corteza y baja por la vía piramidal, que está rota). Además aparecen respuestas «primitivas» que la vía piramidal tapaba: Babinski, clonus, sincinesias y automatismo medular. Es lo que Ortega pide recitar en el examen físico del piramidal: <b>espasticidad, hiperreflexia, clonus, sincinesias, Babinski</b> y cutaneoabdominales abolidos.</div>
+
+<div class="nobreak">
+<h3>1.ª motoneurona vs 2.ª motoneurona <span class="star">★</span></h3>
+<table>
+<tr><th style="width:20%"></th><th>1.ª motoneurona (piramidal, central)</th><th>2.ª motoneurona (periférica)</th></tr>
+<tr><td class="k">Parálisis</td><td>De muchos músculos (por movimientos), nunca de uno solo</td><td>Puede afectar músculos aislados</td></tr>
+<tr><td class="k">Tono</td><td>Fláccido al inicio, después <b>espástico</b> (navaja)</td><td><b>Hipotonía / atonía</b> permanente</td></tr>
+<tr><td class="k">Trofismo</td><td>Sin atrofia (solo por desuso)</td><td><b>Atrofia</b> precoz y marcada, <b>fasciculaciones</b></td></tr>
+<tr><td class="k">Reflejos profundos</td><td><b>Hiperreflexia</b>, clonus</td><td><b>Arreflexia</b></td></tr>
+<tr><td class="k">Cutaneoabdominales</td><td>Abolidos</td><td>Conservados</td></tr>
+<tr><td class="k">Babinski</td><td><b>Sí</b> (y sucedáneos)</td><td>No</td></tr>
+</table>
+<p class="pie">Merlín (paresia central vs periférica) · Argente cuadro 66-4-1.</p>
+<div class="box ojo"><span class="t"><span class="star">★</span> Ortega: «La pregunta que siempre hacen en los finales es cuál es la diferencia entre el síndrome piramidal de la primera motoneurona y de la segunda motoneurona».</span></div>
+</div>
+
+<!-- ============ 4 SENSIBILIDAD ============ -->
+<h2><span class="num">4</span>Sensibilidad</h2>
+<div class="chips"><span class="chip">Bolilla 10 (superficial)</span><span class="chip">Bolilla 11 (profunda y mixta)</span></div>
+<div class="box def"><span class="t">Sensibilidad</span>Es la <b>entrada</b> del sistema: la capacidad de la corteza de percibir los estímulos que le llegan por las vías sensitivas (Merlín). Sirve sobre todo para <b>ubicar la lesión</b>: nervio, raíz, médula, tálamo o corteza.</div>
+<table>
+<tr><th style="width:21%">Tipo (Ortega)</th><th>Qué incluye</th></tr>
+<tr><td class="k">Superficial (exteroceptiva)</td><td><b>Táctil</b> (tacto grueso o protopático y tacto fino o epicrítico), <b>dolorosa</b> y <b>térmica</b> (frío y calor)</td></tr>
+<tr><td class="k">Profunda (propioceptiva)</td><td><b>Barestesia</b> (presión) · <b>palestesia</b> (vibración) · <b>batiestesia</b> (posición) · <b>barognosia</b> (peso) · dolorosa profunda</td></tr>
+<tr><td class="k">Combinada (mixta, cortical)</td><td><b>Estereognosia</b> (reconocer un objeto al tacto) · <b>grafestesia</b> (reconocer lo que te dibujan en la piel) · <b>discriminación de dos puntos</b> · <b>topognosia</b> (localizar el estímulo)</td></tr>
+</table>
+
+<h3>A) Las vías: lo más importante para entender</h3>
+<table>
+<tr><th style="width:24%">Vía</th><th>Qué lleva</th><th style="width:24%">Dónde cruza</th></tr>
+<tr><td class="k">Espinotalámica (sistema anterolateral)</td><td>Tacto <b>grueso</b> (protopático), <b>dolor y temperatura</b></td><td>En la <b>médula</b>, apenas entra (hace sinapsis en el asta posterior)</td></tr>
+<tr><td class="k">Cordones posteriores de Goll y Burdach (columna dorsal-lemnisco medial)</td><td>Tacto <b>fino</b> (epicrítico) y sensibilidad <b>profunda</b>: vibración, posición, presión, peso</td><td>En el <b>bulbo</b> (sube del mismo lado por la médula)</td></tr>
+</table>
+<p>Las dos terminan en el <b>tálamo</b> (núcleo ventral posterolateral) y de ahí van a la <b>corteza parietal</b> (área sensitiva primaria 3-1-2; secundaria 5-7), donde está el homúnculo de Penfield. La cara llega por el <b>V par</b>. Superficial = espinotalámica · profunda = cordones posteriores · combinada = <b>lóbulo parietal</b>.</p>
+
+<h3>B) Cómo se explora (semiotecnia)</h3>
+<div class="box ojo"><span class="t">Reglas para toda la sensibilidad</span>Paciente con los <b>ojos cerrados</b>; explicarle antes qué vas a hacer; <b>comparar ambos lados</b> y de <b>distal a proximal</b>, siguiendo los dermatomas; no sugerir la respuesta («¿qué siente?», no «¿siente que pincha?»); marcar el límite de la zona alterada.</div>
+<table>
+<tr><th style="width:20%">Modalidad</th><th>Con qué y cómo</th><th style="width:22%">Vía</th></tr>
+<tr><td class="k">Táctil</td><td>Torunda de <b>algodón</b> o pincel tocando la piel sin arrastrar; dice «ya» cada vez que siente</td><td>Espinotalámica (grueso) y cordones (fino)</td></tr>
+<tr><td class="k">Dolorosa</td><td><b>Alfiler</b> (toca-pincha): alternar la punta y la cabeza sin orden; dice «pincha» o «toca»</td><td>Espinotalámica</td></tr>
+<tr><td class="k">Térmica</td><td>Dos tubos de agua: <b>fría (5 °C)</b> y <b>caliente (45 °C)</b>; dice cuál es cuál</td><td>Espinotalámica</td></tr>
+<tr><td class="k">Palestesia (vibración)</td><td><b>Diapasón</b> vibrando apoyado sobre salientes óseas (maléolo, tibia, rótula, apófisis estiloides, clavícula); dice si vibra y cuándo deja de vibrar</td><td>Cordones posteriores</td></tr>
+<tr><td class="k">Batiestesia (posición)</td><td>Tomar el dedo gordo por los <b>costados</b> y moverlo arriba o abajo; dice hacia dónde quedó. También el <b>Romberg</b> (Ortega)</td><td>Cordones posteriores</td></tr>
+<tr><td class="k">Barestesia (presión)</td><td>Presionar con el dedo en distintos lugares; dice dónde y cuál presiona más</td><td>Cordones posteriores</td></tr>
+<tr><td class="k">Barognosia (peso)</td><td>Darle dos objetos de distinto peso en la mano; dice cuál pesa más</td><td>Cordones posteriores</td></tr>
+<tr><td class="k">Dolorosa profunda</td><td>Comprimir masas musculares o el tendón de Aquiles</td><td>Profunda</td></tr>
+<tr><td class="k">Estereognosia</td><td>Poner en la mano un objeto conocido (llave, moneda); lo tiene que nombrar. Reconoce el material (<b>aylognosia</b>) y la forma (<b>morfognosia</b>)</td><td>Corteza parietal</td></tr>
+<tr><td class="k">Grafestesia</td><td>Dibujar con un objeto romo un número o una letra en la palma o el antebrazo</td><td>Corteza parietal</td></tr>
+<tr><td class="k">Discriminación de 2 puntos</td><td>Tocar con dos puntas a la vez, acercándolas; dice si siente una o dos</td><td>Corteza parietal</td></tr>
+<tr><td class="k">Topognosia y extinción</td><td>Que señale dónde lo tocaste · tocar los dos lados a la vez: en la lesión parietal no percibe el del lado afectado (<b>extinción</b>)</td><td>Corteza parietal</td></tr>
+</table>
+<div class="box ojo"><span class="t">Ojo</span>Antes de decir que hay astereognosia, comprobá que la sensibilidad superficial y la profunda de esa mano estén <b>conservadas</b>: si no siente, no puede reconocer el objeto, y eso no es una agnosia.</div>
+
+<h3>C) Alteraciones (Ortega p. 483)</h3>
+<div class="dos">
+<table>
+<tr><th>Término</th><th>Qué es</th></tr>
+<tr><td class="k">Anestesia</td><td>Ausencia de toda percepción</td></tr>
+<tr><td class="k">Hipoestesia / hiperestesia</td><td>Percepción disminuida / aumentada</td></tr>
+<tr><td class="k">Analgesia</td><td>No siente dolor ante un estímulo doloroso</td></tr>
+<tr><td class="k">Hipoalgesia / hiperalgesia</td><td>Menos / más dolor del esperable</td></tr>
+</table>
+<table>
+<tr><th>Término</th><th>Qué es</th></tr>
+<tr><td class="k">Parestesia</td><td>Sensación anómala <b>sin</b> estímulo (hormigueo)</td></tr>
+<tr><td class="k">Disestesia</td><td>Sensación anómala <b>con</b> estímulo</td></tr>
+<tr><td class="k">Alodinia</td><td>Dolor ante un estímulo que no duele</td></tr>
+<tr><td class="k">Atopognosia · agrafestesia · astereognosia</td><td>No localiza · no lee lo dibujado · no reconoce el objeto (parietal)</td></tr>
+</table>
+</div>
+<p><b>Síntomas positivos</b> (parestesias, disestesias: el examen puede ser normal) y <b>negativos</b> (hipoestesia, anestesia: se demuestran al examinar).</p>
+
+<div class="nobreak"><h3>D) Patrones: por qué sale lo que sale</h3>
+<table>
+<tr><th style="width:21%">Lesión</th><th>Qué se pierde</th><th style="width:33%">Por qué</th></tr>
+<tr><td class="k">Polineuropatía</td><td>Todo, <b>distal</b>, en «<b>guante y bota</b>»</td><td>Se dañan primero las fibras más largas, las que llegan a pies y manos</td></tr>
+<tr><td class="k">Raíz</td><td>La franja de un <b>dermatoma</b></td><td>Cada raíz lleva la piel de una franja</td></tr>
+<tr><td class="k">Sección medular completa</td><td>Todo por debajo de un <b>nivel sensitivo</b> + parálisis</td><td>Se cortan todas las vías</td></tr>
+<tr><td class="k">Centromedular (siringomielia)</td><td><b>Disociada</b>: pierde dolor y temperatura, conserva tacto y profunda</td><td>Se rompen solo las fibras espinotalámicas que cruzan por el centro</td></tr>
+<tr><td class="k">Cordonal posterior (déficit de B12, tabes)</td><td><b>Profunda</b>: vibración y posición; Romberg +, marcha taloneante</td><td>Se rompen solo los cordones posteriores</td></tr>
+<tr><td class="k">Hemisección medular (Brown-Séquard)</td><td><b>Mismo lado</b>: profunda + fuerza (piramidal). <b>Lado opuesto</b>: dolor y temperatura</td><td>Ver «La lógica»</td></tr>
+<tr><td class="k">Tálamo</td><td>Todo el <b>hemicuerpo opuesto, cara incluida</b>; puede doler (Dejerine-Roussy)</td><td>Todas las vías ya cruzaron</td></tr>
+<tr><td class="k">Corteza parietal</td><td>Las <b>combinadas</b>, con lo básico relativamente conservado</td><td>Llega la información pero no se integra</td></tr>
+</table></div>
+<div class="box logica"><span class="t">La lógica: por qué importa dónde cruza cada vía (Brown-Séquard)</span>Si se lesiona la mitad derecha de la médula, la <b>espinotalámica</b> que pasa por ahí ya cruzó (viene del lado <b>izquierdo</b>) → se pierde el dolor y la temperatura del lado <b>opuesto</b>. Los <b>cordones posteriores</b> todavía no cruzaron (lo hacen en el bulbo) → se pierde la profunda del <b>mismo lado</b>. La <b>vía piramidal</b> también cruzó arriba, en el bulbo → la parálisis es del <b>mismo lado</b>.</div>
+<div class="box ojo"><span class="t"><span class="star">★</span> Ortega: a una docente «le gusta preguntar: hablame sobre el síndrome cordonal posterior»</span>Se pierden la vibración y la posición, con fuerza normal: ataxia que empeora a oscuras, <b>Romberg positivo</b>, marcha taloneante mirando el piso, reflejos disminuidos, sin vértigo. Causas: déficit de B12, tabes dorsal (sífilis).</div>
+
+<!-- ============ 5 GNOSIA PRAXIA LENGUAJE ============ -->
+<h2><span class="num">5</span>Gnosia, praxia y lenguaje (funciones corticales)</h2>
+<div class="chips"><span class="chip gris">Sin bolilla propia: Ortega las explora junto con la sensibilidad; sirven para ubicar la lesión en la corteza</span></div>
+<div class="box ojo"><span class="t">Condición para explorarlas</span>El paciente tiene que estar lúcido y colaborar, con fuerza, sensibilidad y coordinación normales y comprensión conservada. Si tiene un piramidal, un extrapiramidal o un cerebeloso, o no entiende la orden, lo que falla <b>no</b> es una apraxia ni una agnosia (Ortega).</div>
+
+<h3>A) Gnosia → si falla: AGNOSIA</h3>
+<div class="box def"><span class="t">Gnosia</span>Reconocer las cosas a través de los sentidos. Se hace en las <b>áreas de asociación</b>: visual (occipital 18-19), auditiva (temporal 22), táctil (parietal 5-7). <b>Agnosia</b> = no reconoce, aunque el sentido funciona.</div>
+<table>
+<tr><th style="width:22%">Gnosia</th><th>Cómo se explora</th><th>Si falla</th></tr>
+<tr><td class="k">Táctil (estereognosia)</td><td>Ojos cerrados: reconocer y nombrar un objeto en la mano</td><td><b>Astereognosia</b>: corteza parietal <b>contralateral</b></td></tr>
+<tr><td class="k">Visual</td><td>Que reconozca objetos, imágenes, <b>rostros</b>, colores</td><td>Agnosia visual; <b>prosopagnosia</b> (no reconoce caras conocidas) · occipital</td></tr>
+<tr><td class="k">Auditiva</td><td>Reconocer palabras, sonidos, música</td><td>Amusia, agnosia para los sonidos, sordera verbal pura · temporal</td></tr>
+<tr><td class="k">Del propio cuerpo y de la enfermedad</td><td>Que reconozca sus partes del cuerpo y su déficit</td><td><b>Asomatognosia</b> (no reconoce su hemicuerpo) · <b>anosognosia</b> (niega su hemiplejía) · parietal <b>derecho</b></td></tr>
+</table>
+
+<h3>B) Praxia → si falla: APRAXIA</h3>
+<div class="box def"><span class="t">Praxia</span>Hacer un <b>gesto aprendido</b>, en orden y con un fin. Se explora <b>espontáneo, a la orden y por imitación</b>, con gestos sin objeto (cerrar el puño, mostrar enojo, hacer que se peina, saludar, persignarse, parar un taxi) y con objeto (vestirse, encender una vela o un cigarrillo, cerrar con llave); praxia constructiva: copiar dibujos.</div>
+<table>
+<tr><th style="width:21%">Apraxia</th><th>Qué falla</th><th style="width:30%">Ejemplo / dónde</th></tr>
+<tr><td class="k">Ideomotora (la más común)</td><td><b>Tiene la idea</b> pero no la ejecuta <b>a la orden ni por imitación</b>; sí espontáneamente</td><td>Le pedís que salude o se persigne y no puede · frontoparietal izquierda</td></tr>
+<tr><td class="k">Ideatoria (ideacional)</td><td><b>No tiene el plan</b>: no puede hacer la <b>secuencia</b>, aunque haga cada paso suelto</td><td>Le das una vela y fósforos y no sabe encenderla · lesiones bilaterales (Alzheimer)</td></tr>
+<tr><td class="k">Del vestir</td><td>No se pone las prendas en orden</td><td>Parietooccipital derecha</td></tr>
+<tr><td class="k">Constructiva</td><td>No puede copiar ni dibujar figuras</td><td>Más en lesiones derechas</td></tr>
+<tr><td class="k">De la marcha</td><td>De pie no puede empezar a caminar; acostado sí hace el movimiento</td><td>Hidrocefalia normotensiva</td></tr>
+<tr><td class="k">Bucolinguofacial · oculomotora</td><td>No mueve lengua y labios, o no dirige la mirada, a la orden (sí espontáneo)</td><td>—</td></tr>
+</table>
+<div class="box logica"><span class="t">La lógica</span>Todo acto aprendido tiene dos pasos: <b>1) la idea</b> (qué hago y en qué orden) y <b>2) el programa motor</b> (cómo muevo la mano). En la <b>ideatoria</b> falla el paso 1; en la <b>ideomotora</b> el plan está, pero falla el paso 2 cuando lo tiene que hacer a pedido.</div>
+
+<h3>C) Lenguaje → si falla: AFASIA</h3>
+<p><b>Afasia</b> = pérdida de la expresión o la comprensión del lenguaje por lesión cerebral, sin problema de la boca, de la vía motora ni retraso mental. <b>No es disartria</b>: en la disartria el lenguaje está intacto pero cuesta <b>articular</b> las palabras (músculos, pares craneales, cerebelo). En casi todas las personas el lenguaje está en el <b>hemisferio izquierdo</b>.</p>
+<h4>Cómo se explora (Ortega)</h4>
+<ul>
+<li><b>Expresión oral</b>: lenguaje espontáneo (en la entrevista), automático (que diga los meses del año), provocado (le mostrás un objeto y lo nombra), elaborado (que diga un refrán). Se mira fluidez, cantidad de palabras, gramática y melodía.</li>
+<li><b>Comprensión</b>: designación (nombrás un objeto y lo señala) y órdenes («siéntese»). · <b>Repetición</b> de palabras simples y complejas.</li>
+<li><b>Lenguaje escrito</b>: escritura espontánea, al dictado y copia; lectura en voz alta y de órdenes escritas.</li>
+</ul>
+<table>
+<tr><th style="width:15%">Afasia</th><th style="width:22%">Dónde</th><th>Cómo habla</th><th style="width:13%">Comprende</th><th style="width:12%">Repite</th></tr>
+<tr><td class="k">De Broca (motora)</td><td>Lóbulo <b>frontal</b> dominante (área de Broca, 44-45)</td><td><b>No fluente</b>, escaso, con esfuerzo, telegráfico (agramatismo); se da cuenta y se frustra; suele tener hemiparesia derecha</td><td>Casi normal</td><td>No</td></tr>
+<tr><td class="k">De Wernicke (sensitiva)</td><td>Lóbulo <b>temporal</b> dominante (área 22)</td><td><b>Fluente</b> y abundante, pero sin sentido: parafasias, neologismos, jerga; no se da cuenta</td><td><b>No</b></td><td>No</td></tr>
+<tr><td class="k">Global</td><td>Frontal + temporal</td><td>No fluente</td><td>No</td><td>No</td></tr>
+<tr><td class="k">De conducción</td><td>Fascículo arqueado (une Wernicke con Broca)</td><td>Fluente</td><td>Sí</td><td><b>No</b></td></tr>
+</table>
+<div class="box logica"><span class="t">La lógica</span>¿Por qué el de Broca suele tener <b>hemiparesia derecha</b>? El área de Broca está pegada a la corteza motora de la cara y la mano: la misma lesión (un ACV) suele tomar las dos, y como la vía cruza, la parálisis es del lado <b>derecho</b>. ¿Por qué el de Wernicke <b>no se da cuenta</b>? Wernicke es el área que entiende el lenguaje, también el propio: si está rota, no puede controlar lo que él mismo dice.</div>
+
+<!-- ============ 6 TAXIA Y MARCHA ============ -->
+<h2><span class="num">6</span>Taxia (coordinación), actitud y marcha</h2>
+<div class="chips"><span class="chip">Bolilla 16 (taxia)</span><span class="chip">Bolilla 11 (postura y marcha)</span></div>
+<div class="box def"><span class="t">Taxia</span>Coordinación de los músculos <b>agonistas, antagonistas, sinergistas y fijadores</b> para que un movimiento sea eficaz: que salga con la dirección, la medida y la velocidad justas (Ortega). No necesita ideación (a diferencia de la praxia). <b>Ataxia</b> = incoordinación del movimiento, <b>sin</b> falta de fuerza ni de tono que la explique.</div>
+<p><b>Qué hace falta para coordinar</b> (Ortega): la corteza y sus conexiones, el <b>cerebelo</b> (el coordinador), la médula, la <b>información propioceptiva</b> (sensibilidad profunda: dónde está cada parte del cuerpo) y la exteroceptiva (<b>vista</b> y oído / <b>vestíbulo</b>).</p>
+<div class="box ojo"><span class="t"><span class="star">★</span> Ortega: «Yo les pregunto cuáles son los elementos anatomofuncionales que mantienen el equilibrio de la persona»</span>La <b>vista</b>, el <b>vestíbulo</b> (oído interno), la <b>sensibilidad profunda</b> (cordones posteriores) y el <b>cerebelo</b>, integrados por la corteza.</div>
+
+<h3>A) Taxia estática (de pie, quieto)</h3>
+<div class="manio"><span class="n">Prueba de Romberg <span class="star">★</span></span> · Paciente de pie, <b>pies juntos</b> (Ortega: algo separados), brazos a los costados. El médico se ubica <b>detrás y a la derecha</b>, listo para sostenerlo. Primero se mira con los <b>ojos abiertos</b> y después se le pide que los <b>cierre</b>.<span class="r"><b>Positivo</b>: con los ojos abiertos está bien y <b>al cerrarlos oscila y cae</b>. Cae en cualquier dirección → <b>cordonal posterior</b> (ataxia sensitiva). Después de unos segundos cae <b>siempre hacia el mismo lado</b>, el del laberinto lesionado → <b>vestibular</b> (Romberg laberíntico). <b>Negativo</b> en el <b>cerebeloso</b>: ya se tambalea con los ojos abiertos y cerrarlos casi no cambia nada.</span></div>
+<div class="manio"><span class="n">Romberg sensibilizado</span> · De pie, con <b>un pie delante del otro</b> (talón contra punta), y se le pide que cierre los ojos. Detecta alteraciones más leves.</div>
+<div class="box logica"><span class="t">La lógica del Romberg</span>Para estar parado el cerebro usa la vista, el vestíbulo y la sensibilidad profunda; <b>con dos le alcanza</b>. Si falla la profunda (o el vestíbulo), con los ojos abiertos la vista compensa; al cerrarlos pierde la segunda fuente y se cae: <b>Romberg positivo</b>. El <b>cerebelo</b>, en cambio, es el que coordina toda esa información: si está roto, el paciente es inestable <b>ya con los ojos abiertos</b>, y por eso el Romberg es <b>negativo</b>.</div>
+<div class="box ojo"><span class="t"><span class="star">★</span> Ortega: «La prueba de Romberg es positiva en vestibular y cordonal posterior, y es negativa en el cerebeloso. Eso no se olviden, porque es pregunta».</span></div>
+
+<h3>B) Taxia dinámica (en movimiento)</h3>
+<table>
+<tr><th style="width:21%">Prueba</th><th>Cómo se hace</th><th style="width:30%">Si falla (cerebelo)</th></tr>
+<tr><td class="k">Índice-nariz</td><td>Brazo extendido al costado; se toca la punta de la nariz con el índice, primero con ojos abiertos y después cerrados, varias veces y de los dos lados</td><td><b>Dismetría</b> (se pasa o no llega) y <b>temblor intencional</b> (tiembla más al acercarse)</td></tr>
+<tr><td class="k">Índice-oreja · índice-índice</td><td>Llevar el índice al lóbulo de la oreja; tocar el índice del médico o juntar los dos propios</td><td>Igual</td></tr>
+<tr><td class="k">Diadococinesia («marionetas»)</td><td>Movimientos alternantes rápidos: <b>pronación y supinación</b> de las manos sobre los muslos</td><td><b>Adiadococinesia</b>: lentos, torpes, desordenados</td></tr>
+<tr><td class="k">Prueba del vaso</td><td>Tomar un vaso y llevarlo a la boca</td><td>Dismetría, temblor intencional (derrama)</td></tr>
+<tr><td class="k">Stewart-Holmes</td><td>Ver tono (parte 3): soltar de golpe el antebrazo flexionado</td><td>No frena: <b>rebote</b>, se golpea</td></tr>
+<tr><td class="k">Talón-rodilla</td><td>Acostado, apoyar el talón en la <b>rodilla opuesta</b> y deslizarlo por la tibia hasta el tobillo</td><td>Dismetría, recorrido en <b>zigzag</b></td></tr>
+<tr><td class="k">Marcha y ejercicios de Fournier</td><td>Pararse y sentarse, caminar en línea recta hacia adelante y hacia atrás, frenar de golpe a la orden, subir y bajar escaleras</td><td>Marcha de ebrio, detención brusca</td></tr>
+</table>
+<p><b>Signos de ataxia</b> (Ortega): <b>dismetría</b> (error en la medida: hipermetría o hipometría) · <b>asinergia</b> (los músculos no trabajan juntos) · <b>discronometría</b> (el movimiento se fragmenta, empieza y termina tarde) · <b>temblor intencional</b> · <b>adiadococinesia</b> · aumento de la base de sustentación · <b>disbasia</b> (marcha incoordinada que se detiene de golpe).</p>
+<div class="nobreak"><table>
+<tr><th style="width:21%">Ataxia</th><th>Romberg</th><th>Claves</th></tr>
+<tr><td class="k">Cordonal posterior (sensitiva)</td><td><b>Positivo</b>, cae en cualquier dirección</td><td>Empeora a oscuras; pierde vibración y posición; marcha taloneante; sin vértigo</td></tr>
+<tr><td class="k">Vestibular (laberíntica)</td><td><b>Positivo</b>, cae <b>hacia el lado lesionado</b></td><td>Vértigo, nistagmo, marcha en estrella</td></tr>
+<tr><td class="k">Cerebelosa</td><td><b>Negativo</b></td><td>Dismetría, adiadococinesia, temblor intencional, hipotonía, marcha de ebrio; igual con ojos abiertos</td></tr>
+</table></div>
+
+<h3>C) Actitud y marcha</h3>
+<p><b>Actitud</b> = la postura del paciente (cuadro de la parte 0). <b>Marcha</b> = cómo camina. <b>Cómo se explora</b>: que camine hacia adelante, que vuelva y gire, en línea recta, en puntas de pie y en talones, y con los ojos cerrados. Cada síndrome tiene su marcha y se explica por lo que está roto: es la <b>última fila de la pizarra del profe</b>.</p>
+
+<h4>Las 6 marchas de la pizarra (una por síndrome)</h4>
+<div class="dos">
+<div class="manio"><span class="n">1 · Marcha helicópoda, en guadaña o del segador (de Todd)</span> — <b>Sd piramidal de 1.ª MN (cerebral)</b>
+<span class="r"><b>Cómo camina</b>: actitud de Wernicke-Mann: el brazo paralizado va <b>flexionado y pegado</b> al cuerpo y no se balancea; la pierna va <b>rígida y extendida</b>, sin doblar la rodilla y con el pie caído en punta. Para no arrastrar la punta, lleva la pierna <b>hacia afuera</b> y la hace girar en <b>semicírculo</b> alrededor de la sana (circunducción), como quien corta pasto con una guadaña.</span>
+<span class="r"><b>Por qué</b>: la espasticidad predomina en los <b>flexores del brazo</b> y los <b>extensores de la pierna</b>, así que la pierna queda «larga» y no se puede doblar. Es de un solo lado: hemiplejía espástica, típica del ACV.</span></div>
+<div class="manio"><span class="n">2 · Marcha en tijeras</span> — <b>Sd piramidal de 2.ª MN (medular)</b>
+<span class="r"><b>Cómo camina</b>: las <b>dos piernas</b> rígidas, con los muslos y las rodillas <b>juntos y apretados</b> (aductores contraídos). En cada paso una pierna <b>cruza por delante</b> de la otra, como las hojas de una tijera; pasos cortos y lentos, apoyando la punta. Ortega la llama «marcha de tipo paretoespástico».</span>
+<span class="r"><b>Por qué</b>: en la médula bajan juntas las <b>dos</b> vías piramidales y se cortan a la vez: paraparesia de las dos piernas. Al principio (shock medular) todo queda fláccido y sin reflejos; con el tiempo, por debajo de la lesión, aparece la <b>espasticidad de las dos piernas</b>, que se cruzan al caminar.</span></div>
+<div class="manio"><span class="n">3 · Marcha de Parkinson (festinante)</span> — <b>Sd extrapiramidal</b>
+<span class="r"><b>Cómo camina</b>: tronco y cabeza <b>flexionados hacia adelante</b>, brazos pegados que <b>no se balancean</b>. Le cuesta arrancar (puede quedar «congelado»); da <b>pasos cortitos</b> que arrastran los pies y se van acelerando, como si persiguiera su centro de gravedad para no caerse (festinación). Para darse vuelta <b>gira en bloque</b>, con muchos pasitos.</span>
+<span class="r"><b>Por qué</b>: <b>rigidez</b> (rueda dentada) + <b>bradicinesia</b>: los ganglios basales no arrancan ni regulan los movimientos automáticos, como el balanceo de los brazos.</span></div>
+<div class="manio"><span class="n">4 · Marcha del ebrio (cerebelosa)</span> — <b>Sd cerebeloso</b>
+<span class="r"><b>Cómo camina</b>: <b>piernas separadas</b> (base amplia) y brazos abiertos para no caerse; se tambalea y avanza en <b>zigzag</b>, como un borracho. No puede caminar en línea recta poniendo un pie delante del otro. Está <b>igual con los ojos abiertos que cerrados</b> (Romberg negativo).</span>
+<span class="r"><b>Por qué</b>: el cerebelo es el coordinador: sin él cada paso sale mal medido (dismetría) y con hipotonía, y el cuerpo se desarma al caminar. Si la lesión es de un hemisferio cerebeloso, se desvía hacia ese lado.</span></div>
+<div class="manio"><span class="n">5 · Marcha escarbante o en steppage (polineurítica)</span> — <b>Neuropatía</b>
+<span class="r"><b>Cómo camina</b>: el pie le <b>cuelga en punta</b> (pie caído). Para no tropezar, <b>levanta mucho la rodilla</b>, como si subiera una escalera o como un caballo de trote, y el pie cae apoyando primero la <b>punta</b>, «escarbando» el piso. No puede caminar sobre los talones.</span>
+<span class="r"><b>Por qué</b>: se paralizan los músculos que <b>levantan el pie</b> (dorsiflexores: tibial anterior, inervados por el ciático poplíteo externo). Como la neuropatía es <b>distal</b>, falla primero el pie.</span></div>
+<div class="manio"><span class="n">6 · Marcha del pato (miopática, anadeante)</span> — <b>Miopatía</b>
+<span class="r"><b>Cómo camina</b>: con base amplia, abdomen hacia adelante (hiperlordosis) y <b>balanceando la pelvis y el tronco de un lado al otro</b> en cada paso, como un pato. Para pararse desde el piso «<b>trepa sobre sí mismo</b>», apoyando las manos en las rodillas y los muslos (<b>signo de Gowers</b>).</span>
+<span class="r"><b>Por qué</b>: la miopatía debilita los músculos <b>proximales</b>, los de la <b>cintura pelviana</b> (glúteos). Al levantar un pie, la cadera débil no sostiene la pelvis, que cae hacia ese lado, y el tronco se balancea para compensar.</span></div>
+</div>
+
+<h4>Otras marchas que te pueden preguntar</h4>
+<table>
+<tr><th style="width:25%">Marcha</th><th>Cómo es</th><th style="width:28%">Síndrome / por qué</th></tr>
+<tr><td class="k">Tabética o taloneante</td><td>Levanta mucho los pies y <b>golpea con el talón</b>, mira el piso; empeora a oscuras</td><td><b>Cordonal posterior</b>: compensa con la vista</td></tr>
+<tr><td class="k">En estrella (Babinski-Weil)</td><td>Con ojos cerrados, caminando hacia adelante y atrás, se desvía siempre al mismo lado y dibuja una estrella</td><td><b>Vestibular</b></td></tr>
+<tr><td class="k">Coreica</td><td>Irregular, con movimientos bruscos («payaso con muletas»: Merlín)</td><td>Extrapiramidal hipercinético (corea)</td></tr>
+<tr><td class="k">Apraxia de la marcha</td><td>No puede iniciar la marcha («pies pegados al piso»)</td><td>Hidrocefalia normotensiva, frontal</td></tr>
+</table>
+
+<!-- ============ 7 MENÍNGEOS ============ -->
+<h2><span class="num">7</span>Signos meníngeos</h2>
+<div class="chips"><span class="chip">Bolillas 13 · 17 · 20 (síndrome meníngeo)</span></div>
+<p>Se buscan con el paciente acostado boca arriba. Merlín pide decir siempre: <b>posición del paciente, dónde me pongo, qué hago y cuándo es positivo</b>.</p>
+<table>
+<tr><th style="width:18%">Signo</th><th>Cómo se hace</th><th style="width:30%">Positivo si…</th></tr>
+<tr><td class="k">Rigidez de nuca</td><td>Una mano bajo la nuca: flexionar la cabeza hacia el pecho</td><td>Resistencia y dolor; no toca el pecho con el mentón sin <b>abrir la boca</b> (signo de <b>Lewinsohn</b>)</td></tr>
+<tr><td class="k">Kernig (1)</td><td>Un brazo bajo la espalda lo <b>sienta pasivamente</b>, la otra mano sostiene las rodillas</td><td><b>Flexiona las rodillas</b> pese a la presión</td></tr>
+<tr><td class="k">Kernig (2)</td><td>Elevar un miembro inferior <b>extendido</b> tomándolo del talón (o con la cadera a 90°, intentar extender la rodilla)</td><td>A cierta altura <b>flexiona la rodilla</b>; no la puede extender por dolor</td></tr>
+<tr><td class="k">Brudzinski de nuca</td><td>Una mano en la nuca y la otra en el pecho; flexionar la cabeza con decisión</td><td><b>Flexiona caderas y rodillas</b></td></tr>
+<tr><td class="k">Brudzinski contralateral</td><td>Flexionar una pierna sobre el muslo y el muslo sobre la pelvis</td><td>El <b>otro miembro</b> imita la flexión</td></tr>
+</table>
+<div class="box logica"><span class="t">La lógica</span>Las meninges inflamadas <b>duelen cuando se estiran</b>. Flexionar el cuello o estirar la pierna con la cadera flexionada estira la médula, las raíces y sus meninges. El cuerpo se defiende <b>contrayendo los músculos</b> (rigidez) o <b>flexionando las piernas</b> para aflojarlas (Kernig, Brudzinski).</div>
+<div class="box ojo"><span class="t"><span class="star">★</span> Ortega: «Estas maniobras, chicos, como el Padre Nuestro, porque se las van a preguntar: signo de Kernig, signo de Brudzinski».</span>Y también pregunta la diferencia entre <b>meningitis, meningismo y reacción meníngea</b>, y la tríada de la <b>hipertensión endocraneana</b> (cefalea, vómitos en chorro y edema de papila; el par más lesionado es el <b>VI</b>). Eso lo tenés en el apunte de síndrome meníngeo.</div>
+
+<!-- ============ CIERRE ============ -->
+<div class="nobreak"><h2>Con el examen armás el síndrome: el cuadro de la pizarra del profe</h2>
+<p>Cada síndrome se describe con las mismas filas del examen de la <b>motilidad</b>. Es el cuadro que el profe armó en la pizarra (las celdas que dejó vacías las completé con Ortega y Argente, en gris).</p>
+<table>
+<tr><th style="width:12%"></th><th>Miopatía</th><th>Sd piramidal 1.ª MN (cerebral)</th><th>Sd piramidal 2.ª MN (medular)</th><th>Sd extrapiramidal (Parkinson)</th><th>Sd cerebeloso</th><th>Neuropatía</th></tr>
+<tr><td class="k">Tono</td><td>Hipotonía <b>proximal</b></td><td>Fláccido al inicio → <b>hipotonía</b>; después espástico → <b>hipertonía</b> (navaja)</td><td><b>Hipotonía / atonía</b></td><td><b>Hipertonía rígida</b> (rueda dentada)</td><td>Hipotonía <b>generalizada</b></td><td>Hipotonía <b>distal</b></td></tr>
+<tr><td class="k">Trofismo</td><td colspan="2" style="text-align:center"><b>La atrofia es por desuso</b></td><td><b>Atrofia</b></td><td><span class="pie">Normal</span></td><td><span class="pie">Normal</span></td><td><span class="pie">Atrofia distal</span></td></tr>
+<tr><td class="k">Mot. activa voluntaria (fuerza)</td><td>Fuerza +/−</td><td><b>Hemiparesia / plejía</b></td><td><b>Paraparesia / plejía</b> (depende de la localización)</td><td>Normal</td><td>Normal</td><td>Fuerza +/−</td></tr>
+<tr><td class="k">Reflejos</td><td>Normales</td><td><b>Superficiales</b>: arreflexia cutaneoabdominal y cremasteriana, <b>Babinski</b> + sucedáneos · <b>Profundos</b>: <b>hiperreflexia</b></td><td><b>Arreflexia</b> · <b>Babinski bilateral</b></td><td>Normales (reflejo palmomentoniano)</td><td>Normales</td><td>Normales <span class="pie">(Ortega/Argente: disminuidos)</span></td></tr>
+<tr><td class="k">Mov. automáticos medulares</td><td>—</td><td><b>Clonus, sincinesias</b></td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td class="k">Actitud / marcha</td><td>Marcha del <b>pato</b></td><td>Marcha <b>helicópoda</b> o en <b>guadaña</b></td><td>Marcha en <b>tijeras</b></td><td>Marcha de <b>Parkinson</b></td><td>Marcha del <b>ebrio</b></td><td>Marcha <b>escarbante</b> o en <b>steppage</b></td></tr>
+</table>
+</div>
+<div class="box ojo"><span class="t">Cómo leer el cuadro</span>Las columnas van <b>bajando por el camino del movimiento</b>: corteza (1.ª MN) → médula (2.ª MN) → nervio (neuropatía) → músculo (miopatía). Al costado están los <b>moduladores</b> (extrapiramidal y cerebelo), que no dan debilidad. En la <b>columna medular</b>, la arreflexia, la atonía y la atrofia salen de la destrucción del asta anterior a la altura de la lesión. Como se cortan las dos vías piramidales, el Babinski es <b>bilateral</b>, y con el tiempo la espasticidad de las piernas da la marcha en <b>tijeras</b>. El <b>cordonal posterior</b> (fuerza normal, Romberg +, marcha taloneante) y el vestibular no están en la pizarra porque no son motores: están en el cuadro completo de abajo.</div>
+<div class="nobreak"><h3>Cuadro completo: suma la sensibilidad, el Babinski y la coordinación</h3>
+<p>Es el mismo razonamiento, pero con las columnas que la pizarra no tiene (Babinski, sensibilidad, coordinación) y con el cordonal posterior y el vestibular, para ubicar <b>cualquier</b> lesión.</p>
+<table>
+<tr><th style="width:14%">Síndrome</th><th>Fuerza</th><th>Tono</th><th>Trofismo</th><th>Reflejos</th><th>Babinski</th><th>Sensibilidad</th><th>Coordinación y marcha</th></tr>
+<tr><td class="k">Piramidal 1.ª MN (cerebral)</td><td>Hemiparesia contralateral</td><td>Fláccido al inicio, después espástico (navaja)</td><td>Normal (atrofia por desuso)</td><td>Profundos ↑, clonus; superficiales abolidos</td><td><b>Sí</b></td><td>Normal</td><td>Guadaña (helicópoda)</td></tr>
+<tr><td class="k">Piramidal 2.ª MN (medular)</td><td>Paraparesia (o cuadri)</td><td>Hipotonía / atonía (al inicio); con el tiempo, espasticidad por debajo</td><td><b>Atrofia</b> (asta anterior)</td><td><b>Arreflexia</b> a nivel de la lesión</td><td><b>Bilateral</b></td><td>Nivel sensitivo</td><td>En tijeras</td></tr>
+<tr><td class="k">Neuropatía</td><td>Distal (+/−)</td><td>Hipotonía distal</td><td>Atrofia distal</td><td>Normales o disminuidos</td><td>No</td><td><b>Guante y bota</b></td><td>Steppage (escarbante)</td></tr>
+<tr><td class="k">Miopatía</td><td><b>Proximal</b> (+/−)</td><td>Hipotonía proximal</td><td>Atrofia proximal (o seudohipertrofia)</td><td>Normales</td><td>No</td><td>Normal</td><td>Del pato, Gowers</td></tr>
+<tr><td class="k">Extrapiramidal (Parkinson)</td><td>Normal</td><td><b>Rigidez</b> (rueda dentada)</td><td>Normal</td><td>Normales (palmomentoniano)</td><td>No</td><td>Normal</td><td>De Parkinson (festinante), temblor de reposo, bradicinesia</td></tr>
+<tr><td class="k">Cerebeloso</td><td>Normal</td><td><b>Hipotonía</b> generalizada</td><td>Normal</td><td>Normales o pendulares</td><td>No</td><td>Normal</td><td>Del ebrio; dismetría, adiadococinesia; <b>Romberg −</b></td></tr>
+<tr><td class="k">Cordonal posterior</td><td>Normal</td><td>Hipotonía</td><td>Normal</td><td>Disminuidos</td><td>No</td><td><b>Profunda</b> perdida</td><td>Taloneante; <b>Romberg +</b></td></tr>
+<tr><td class="k">Vestibular</td><td>Normal</td><td>Normal</td><td>Normal</td><td>Normales</td><td>No</td><td>Normal</td><td>En estrella, nistagmo; <b>Romberg +</b> hacia un lado</td></tr>
+</table>
+</div>
+<div class="box logica"><span class="t">¿La miopatía y la neuropatía son del piramidal de 2.ª motoneurona?</span><b>No</b>: son síndromes distintos que están más abajo en el camino. La <b>neuropatía</b> es del nervio, que es la prolongación de la 2.ª motoneurona: por eso se parece (hipotonía, debilidad), pero es <b>distal</b> y además altera la <b>sensibilidad</b>, porque el nervio también lleva fibras sensitivas. La <b>miopatía</b> es del músculo: el nervio está sano, así que la sensibilidad y los reflejos están normales y la debilidad es <b>proximal</b>.</div>
+
+<h3>Cómo contar el examen en el oral, en orden</h3>
+<div class="box oral"><span class="t">Para decirlo</span><p>«Empiezo por la <b>inspección</b> apenas entra el paciente: facies, actitud y marcha. Después evalúo la <b>conciencia</b>: la orientación en tiempo, espacio y persona y el nivel, que cuantifico con la escala de <b>Glasgow</b> (ocular 4, verbal 5, motora 6; 15 es lúcido y 8 o menos es coma). Sigo con los <b>pares craneales</b>, del I al XII. Luego exploro la <b>motilidad</b>: la pasiva, que es el <b>tono</b> (inspección, palpación, maniobras muñeca-hombro y talón-isquion, buscando navaja o rueda dentada) y el <b>trofismo</b>; la activa voluntaria, que es la <b>fuerza</b>, con maniobras de oposición, la escala de 0 a 5 y las maniobras deficitarias de Barré y Mingazzini; y la activa involuntaria: los <b>reflejos profundos</b> (bicipital C5, estilorradial C6, tricipital C7, rotuliano L4 y aquiliano S1), los <b>superficiales</b> (cutaneoabdominales, cremasteriano y plantar) y los patológicos, como el <b>Babinski</b> y sus sucedáneos, el clonus y las sincinesias. Después la <b>sensibilidad</b>, con los ojos cerrados y comparando lados: superficial (táctil, dolorosa y térmica, por la vía espinotalámica), profunda (palestesia, batiestesia, barestesia y barognosia, por los cordones posteriores) y combinada (estereognosia y grafestesia, del lóbulo parietal). Exploro las <b>gnosias, praxias y el lenguaje</b>. Evalúo la <b>taxia</b>, estática con el Romberg y dinámica con índice-nariz, talón-rodilla y diadococinesia, y la <b>marcha</b>. Termino con los <b>signos meníngeos</b>: rigidez de nuca, Kernig y Brudzinski.»</p></div>
+
+</body>
+</html>

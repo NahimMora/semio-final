@@ -449,9 +449,32 @@ export function ApuntesNuevo() {
           })}
         </section>
       ))}
+      <section className="nx-sis">
+        <h3>Apuntes de repaso</h3>
+        {PDF_EXTRA.map((x) => (
+          <div key={x.archivo} className="nx-ir nx-ir--rosa">
+            <span>
+              <strong>{x.titulo}</strong>
+              <small>{x.detalle}</small>
+            </span>
+            <a className="nx-btn nx-btn--chico nx-btn--pri" href={`${base}pdf/${x.archivo}?v=${__VERSION_PDF__}`} target="_blank" rel="noreferrer" download>
+              PDF
+            </a>
+          </div>
+        ))}
+      </section>
     </main>
   );
 }
+
+/** PDF de repaso fuera de los apuntes por sistema (public/pdf/<archivo>). */
+const PDF_EXTRA: { archivo: string; titulo: string; detalle: string }[] = [
+  {
+    archivo: 'examen-neurologico.pdf',
+    titulo: 'Examen neurológico completo',
+    detalle: 'Mapa conceptual, orden del examen, todas las maniobras, marchas y el cuadro de la pizarra',
+  },
+];
 
 /* ═════════ PRÁCTICA ORAL ═════════ */
 type TipoFicha = 'dia' | 'unidad' | 'bolilla' | 'sistema';
