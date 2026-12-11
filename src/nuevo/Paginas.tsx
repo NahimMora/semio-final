@@ -474,6 +474,11 @@ const PDF_EXTRA: { archivo: string; titulo: string; detalle: string }[] = [
     titulo: 'Examen neurológico completo',
     detalle: 'Mapa conceptual, orden del examen, todas las maniobras, marchas y el cuadro de la pizarra',
   },
+  {
+    archivo: 'apunte-semiologia.pdf',
+    titulo: 'Apunte de Semiología (primera y segunda era)',
+    detalle: 'Los 32 temas con definición, mecanismo, clínica, maniobras con figuras, ictericia desarrollada y reflejos',
+  },
 ];
 
 /* ═════════ PRÁCTICA ORAL ═════════ */

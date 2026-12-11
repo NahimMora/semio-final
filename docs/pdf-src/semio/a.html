@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Apunte de Semiología · Primera y segunda era</title>
+<!-- Las figuras salen de las bolillas (carpeta privada, no se sube al repo) -->
+<base href="../../bolillas%20teoria/_img/">
+<style>
+@page { size: A4; margin: 11mm 11mm 13mm 11mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 9pt; line-height: 1.34; color: #1d1f24; margin: 0; }
+b, strong { font-weight: 700; }
+h1 { font-size: 21pt; color: #a51c30; text-align: center; margin: 0 0 1mm; letter-spacing: .5px; }
+.sub { text-align: center; color: #333; margin: 0 0 1mm; font-size: 10pt; }
+.fuentes { text-align: center; color: #555; font-size: 8pt; margin: 0 0 3mm; }
+.era { background: #a51c30; color: #fff; border-radius: 2mm; padding: 2mm 3mm; margin: 0 0 2mm; break-after: avoid; }
+.era b { font-size: 14pt; display: block; letter-spacing: .4px; }
+.era span { font-size: 8.6pt; opacity: .95; }
+.bloque { font-size: 12pt; color: #fff; background: #5b6170; border-radius: 1.5mm; padding: 1mm 2.5mm; margin: 3mm 0 2mm; break-after: avoid; display: block; }
+h2 { font-size: 14pt; color: #a51c30; margin: 4mm 0 1.2mm; break-after: avoid; border-bottom: 1.5px solid #e2c3c8; padding-bottom: .6mm; }
+h2 .num { display: inline-block; background: #a51c30; color: #fff; border-radius: 50%; width: 7mm; height: 7mm; line-height: 7mm; text-align: center; font-size: 10.5pt; margin-right: 1.5mm; vertical-align: 1px; }
+h3 { font-size: 10.6pt; color: #7a1222; margin: 2.6mm 0 .9mm; break-after: avoid; }
+h4 { font-size: 9.4pt; margin: 1.8mm 0 .6mm; color: #222; break-after: avoid; }
+p { margin: .8mm 0 1.2mm; }
+ul, ol { margin: .5mm 0 1.2mm; padding-left: 5mm; }
+li { margin: .3mm 0; }
+.chips { margin: 0 0 1.3mm; break-after: avoid; }
+.chip { display: inline-block; border: 1px solid #a51c30; color: #a51c30; border-radius: 9px; padding: 0 2mm; font-size: 7.8pt; font-weight: 700; margin-right: 1mm; }
+.chip.gris { border-color: #888; color: #666; }
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; font-size: 8.5pt; break-inside: auto; }
+tr { break-inside: avoid; }
+th { background: #b3202f; color: #fff; text-align: left; padding: 1mm 1.5mm; font-weight: 700; }
+td { border: 1px solid #c9c9cf; padding: .8mm 1.5mm; vertical-align: top; }
+tr:nth-child(even) td { background: #f6f3f4; }
+td.k { font-weight: 700; width: 1%; min-width: 22mm; }
+.box { border-radius: 2mm; padding: 1.6mm 2.4mm; margin: 1.5mm 0 2.2mm; break-inside: avoid; }
+.box .t { font-weight: 800; margin-bottom: .5mm; display: block; }
+.box.def { break-before: avoid; }
+.logica { background: #eef6ee; border: 1.3px solid #3f7d4f; } .logica .t { color: #2f6b3f; }
+.oral { background: #eef3fb; border: 1.3px solid #2f5d9e; } .oral .t { color: #234a82; } .oral p { font-style: italic; }
+.ojo { background: #fff6dc; border: 1.3px solid #c79a12; } .ojo .t { color: #8a6500; }
+.def { background: #fbeef0; border-left: 4px solid #a51c30; border-radius: 0 2mm 2mm 0; }
+.star { color: #c47f00; font-weight: 800; }
+.manio { border: 1px solid #c9c9cf; border-radius: 2mm; padding: 1.2mm 2mm; margin: 1.2mm 0; break-inside: avoid; }
+.manio .n { font-weight: 800; color: #7a1222; }
+.manio .r { display: block; margin-top: .4mm; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm; }
+.tres { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2mm; }
+.salto { break-before: page; }
+.nobreak { break-inside: avoid; }
+.pie { font-size: 7.8pt; color: #555; }
+/* figuras de las bolillas */
+.figs { display: grid; gap: 2mm; margin: 1.2mm 0 2mm; break-inside: avoid; align-items: end; }
+.f2 { grid-template-columns: repeat(2, 1fr); } .f3 { grid-template-columns: repeat(3, 1fr); }
+.f4 { grid-template-columns: repeat(4, 1fr); } .f5 { grid-template-columns: repeat(5, 1fr); } .f6 { grid-template-columns: repeat(6, 1fr); }
+figure { margin: 0; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 36mm; object-fit: contain; border: 1px solid #ddd; border-radius: 1mm; background: #fff; }
+.alto img { max-height: 52mm; } .bajo img { max-height: 25mm; } .muyalto img { max-height: 78mm; }
+figcaption { font-size: 7.3pt; color: #444; line-height: 1.2; margin-top: .5mm; }
+figcaption b { color: #7a1222; }
+.lado { display: grid; grid-template-columns: 1fr 44mm; gap: 3mm; align-items: start; }
+.lado.ancho { grid-template-columns: 1fr 62mm; }
+.indice { columns: 2; column-gap: 6mm; font-size: 8.6pt; margin: 1mm 0 2mm; }
+.indice div { break-inside: avoid; margin: 0 0 .5mm; }
+.indice .g { font-weight: 800; color: #a51c30; margin-top: 1.2mm; }
+.leyenda { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; margin: 2mm 0; }
+.leyenda .box { margin: 0; font-size: 8pt; }
+</style>
+</head>
+<body>
+
+<h1>Apunte de Semiología</h1>
+<p class="sub"><b>Primera era</b> (semiología general, respiratorio, cardiovascular) · <b>Segunda era</b> (digestivo, renal, neurológico)</p>
+<p class="fuentes">Fuente principal: las <b>bolillas de teoría</b> (las figuras salen de ellas) · completado con el <b>apunte de Ortega</b> y el <b>Instituto Merlín</b> · verificado con <b>Argente-Álvarez</b>.<br>Cada tema sigue el mismo orden: <b>definición → clasificación → mecanismo → causas → clínica → examen físico → diagnóstico</b>. Las maniobras dicen <b>cómo se hacen, qué evalúan y cómo se interpretan</b>.</p>
+
+<div class="leyenda">
+  <div class="box def"><span class="t">Definición</span>Lo primero que decís en el oral.</div>
+  <div class="box logica"><span class="t">Por qué pasa</span>El mecanismo: para entender, no memorizar.</div>
+  <div class="box ojo"><span class="t">Ojo / ★ Ortega</span>Trampas, diferencias entre fuentes y lo que Ortega marcó como pregunta de examen.</div>
+  <div class="box oral"><span class="t">Para el oral</span>El tema contado en voz alta, en orden.</div>
+</div>
+
+<div class="indice">
+  <div class="g">PRIMERA ERA · Semiología general</div>
+  <div>1. Toma de los signos vitales (y la TA)</div>
+  <div>2. Cráneo, ojos, oído, nariz y boca</div>
+  <div>3. Cuello y glándula tiroides</div>
+  <div>4. Tejido celular subcutáneo y ganglios linfáticos</div>
+  <div>5. Exploración de las articulaciones (SOMA)</div>
+  <div>6. Síndrome anémico e índices hematimétricos</div>
+  <div class="g">PRIMERA ERA · Respiratorio</div>
+  <div>7. Hemoptisis</div>
+  <div>8. Exploración física del tórax</div>
+  <div>9. Ruidos respiratorios y agregados</div>
+  <div>10. Insuficiencia respiratoria</div>
+  <div class="g">PRIMERA ERA · Cardiovascular</div>
+  <div>11. Pulso arterial</div>
+  <div>12. Pulso venoso</div>
+  <div class="g">SEGUNDA ERA · Digestivo</div>
+  <div>13. Exploración del abdomen</div>
+  <div>14. Pared abdominal: puntos dolorosos y hernias</div>
+  <div>15. Hígado · 16. Bazo · 17. Intestino</div>
+  <div>18. Síntomas digestivos altos y dolor abdominal agudo</div>
+  <div>19. Vómitos · 20. Constipación</div>
+  <div>21. Ictericia (desarrollada)</div>
+  <div>22. Hipertensión portal · 23. Ascitis · 24. Líquido ascítico</div>
+  <div>25. Hemorragia digestiva alta y baja</div>
+  <div class="g">SEGUNDA ERA · Renal</div>
+  <div>26. Análisis de orina · 27. ITU altas y bajas · 28. Edema</div>
+  <div class="g">SEGUNDA ERA · Neurológico</div>
+  <div>29. Sensibilidad superficial · 30. Profunda y combinada</div>
+  <div>31. Líquido cefalorraquídeo</div>
+  <div>32. Reflejos profundos y superficiales (con figuras)</div>
+</div>
+
+<!-- ===================================================== PRIMERA ERA -->
+<div class="era"><b>PRIMERA ERA</b><span>Semiología general · Respiratorio · Cardiovascular</span></div>
+<span class="bloque">Semiología general</span>
+
+<!-- 1 SIGNOS VITALES -->
+<h2><span class="num">1</span>Toma de los signos vitales</h2>
+<div class="chips"><span class="chip">Bolilla 12</span><span class="chip gris">Ortega p. 21 · Merlín · Argente cap. 9 y 11</span></div>
+<div class="box def"><span class="t">Definición</span>Parámetros fisiológicos objetivos, medibles, de cuya integridad depende la vida. Reflejan el estado de los sistemas cardiovascular, respiratorio, neurológico y termorregulador y detectan alteraciones en forma precoz. Son cuatro clásicos — <b>frecuencia cardíaca (pulso), presión arterial, frecuencia respiratoria y temperatura</b> — y se suma la <b>saturación de O₂</b>.</div>
+
+<div class="lado ancho">
+<div>
+<table>
+<tr><th>Signo</th><th>Normal (adulto)</th><th>Alteraciones</th></tr>
+<tr><td class="k">FC / pulso</td><td>60–100 lpm</td><td>Taquicardia &gt; 100 · bradicardia &lt; 60 (en el pulso: taquifigmia / bradifigmia)</td></tr>
+<tr><td class="k">PA</td><td>≈ 120/80 mmHg (normal &lt; 130/85)</td><td>Limítrofe 130–139/85–89 · HTA ≥ 140/90 · hipotensión</td></tr>
+<tr><td class="k">FR</td><td>12–20 rpm</td><td>Taquipnea &gt; 20 · bradipnea &lt; 12 · apnea</td></tr>
+<tr><td class="k">Temperatura</td><td>36–37,5 °C (axilar)</td><td>Febrícula · fiebre ≥ 38 °C · hipertermia · hipotermia &lt; 35 °C</td></tr>
+<tr><td class="k">SatO₂</td><td>95–100 %</td><td>&lt; 90 %: hipoxemia importante → gases en sangre</td></tr>
+</table>
+<div class="box logica"><span class="t">Por qué la PA y los ruidos de Korotkoff</span>PA = gasto cardíaco × resistencia periférica. La sistólica depende de la fuerza de eyección y de la distensibilidad arterial; la diastólica, de la resistencia periférica. Al desinflar el manguito la sangre pasa turbulenta por la arteria parcialmente comprimida: eso se oye (Korotkoff). Primer ruido = sistólica; cuando la arteria queda libre el flujo vuelve a ser laminar y los ruidos desaparecen = diastólica.</div>
+</div>
+<figure class="muyalto"><img src="b12_p02_0.jpg"><figcaption><b>AFRATIPS</b>: qué se evalúa en el pulso (bolilla 12).</figcaption></figure>
+</div>
+
+<h3>Cómo se toma cada uno (secuencia de examen: T → pulso → FR → PA → SatO₂)</h3>
+<div class="dos">
+<div class="manio"><span class="n">Pulso / frecuencia cardíaca</span> Palpar una arteria periférica (radial, la más usada; carotídea, braquial, femoral, pedia) con <b>índice y medio, nunca el pulgar</b> (tiene pulso propio). Contar 30 s × 2 si es regular, 60 s si es irregular. Evaluar <b>AFRATIPS</b>: anatomía de la arteria, frecuencia, ritmo, amplitud, tensión, igualdad, forma y simetría. <span class="r">Si es irregular, contar auscultando el corazón: en la fibrilación auricular hay <b>déficit de pulso</b>.</span></div>
+<div class="manio"><span class="n">Presión arterial (método auscultatorio)</span> Paciente <b>sentado, 5 min de reposo</b>, espalda apoyada, piernas sin cruzar, brazo descubierto <b>a la altura del corazón</b>; sin café, mate ni tabaco 30 min antes. Manguito adecuado <b>2–3 cm sobre el pliegue del codo</b>. <span class="r">1) Palpar la radial/braquial e inflar hasta que desaparezca el pulso (estima la sistólica y evita el agujero auscultatorio). 2) Membrana sobre la braquial e inflar <b>20–30 mmHg por encima</b>. 3) Desinflar <b>2–3 mmHg/s</b>. 4) <b>Korotkoff I = sistólica · fase V (desaparición) = diastólica</b>. La primera vez, ambos brazos (diferencia &gt; 15–20 mmHg es patológica); 2–3 tomas y promediar.</span></div>
+<div class="manio"><span class="n">Hipotensión ortostática</span> Medir acostado y luego de pie: es positiva si al pararse la sistólica cae <b>≥ 20 mmHg</b> o la diastólica <b>≥ 10 mmHg</b>. Evalúa la volemia (hemorragia, deshidratación) y la disautonomía.</div>
+<div class="manio"><span class="n">Frecuencia respiratoria</span> Mirar el tórax o el abdomen y contar <b>1 minuto sin avisarle</b> (si sabe, la modifica): disimular como si se siguiera tomando el pulso. Evaluar además ritmo, profundidad y trabajo respiratorio: <b>músculos accesorios, tiraje, aleteo nasal</b>. Patrones: Cheyne-Stokes, Kussmaul, Biot (ver tórax).</div>
+<div class="manio"><span class="n">Temperatura</span> Axilar (la más usada, axila seca, la más baja), oral, <b>rectal (la más confiable, ≈ +0,5 °C)</b>, timpánica. Termómetro digital: esperar el registro completo. Alteraciones: febrícula, fiebre, hipertermia, hipotermia.</div>
+<div class="manio"><span class="n">Saturación de O₂</span> Oxímetro de pulso en un dedo (o lóbulo de la oreja); esperar una lectura estable. Errores: <b>mala perfusión, frío, movimiento, esmalte de uñas</b>, hipoperfusión.</div>
+</div>
+<div class="box ojo"><span class="t">Ojo</span><b>Agujero auscultatorio</b>: los ruidos desaparecen y reaparecen (hipertensos, estenosis aórtica); si no palpaste antes la sistólica, la subestimás. Si los ruidos no desaparecen nunca, la diastólica se toma en la fase IV. La FR normal es 12–20 en la bolilla; Argente da 12–24 (promedio 18). Los signos vitales detectan síndrome febril, disneico, shock, sepsis, insuficiencia respiratoria y emergencias hemodinámicas.</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«Los signos vitales son parámetros objetivos y medibles de cuya integridad depende la vida: pulso, presión arterial, frecuencia respiratoria, temperatura y saturación. La presión la tomo con el paciente sentado cinco minutos, el brazo a la altura del corazón y el manguito dos a tres centímetros sobre el codo: primero palpo e inflo hasta que desaparece el pulso, después ausculto la braquial, inflo 20–30 mmHg por encima y desinflo de a 2–3 por segundo; el primer ruido de Korotkoff es la sistólica y la desaparición, la diastólica.»</p></div>
+
+<!-- 2 CABEZA -->
+<h2><span class="num">2</span>Cráneo, ojos, oído, nariz y boca</h2>
+<div class="chips"><span class="chip">Bolilla 17</span><span class="chip gris">Califano cap. 2 · Argente cap. 25</span></div>
+<div class="box def"><span class="t">Qué es</span>Se examina como cualquier región, con <b>inspección, palpación, percusión y auscultación</b>, estructura por estructura, comparando ambos lados. Empieza por el aspecto global: hábito y facies.</div>
+<table>
+<tr><th>Región</th><th>Qué se evalúa y cómo</th><th>Qué significa</th></tr>
+<tr><td class="k">Cráneo y facies</td><td>Forma: <b>dolicocefalia</b> (alargada, longilíneos) / <b>braquicefalia</b> (corta, brevilíneos); suturas, deformidades. <b>Facies</b>: rasgos, color y forma de la cara.</td><td>Parálisis facial periférica (toda la hemicara, signo de Bell y de Negro) vs central (solo el cuadrante inferior contralateral) · parkinsoniana (amímica, «jugador de póker») · hipertiroidea (exoftalmos, mirada brillante) · hipotiroidea (abotagada, <b>signo de Levi</b>: cae la cola de las cejas) · acromegálica (prognatismo, macroglosia) · mitral (pómulos rubicundos, labios cianóticos) · cushingoide (luna llena)</td></tr>
+<tr><td class="k">Ojos</td><td><b>Agudeza visual</b>: Snellen (lejos), Jaeger (cerca) · <b>colores</b>: Ishihara · <b>campos</b>: por confrontación · <b>motilidad extrínseca</b> (III, IV, VI): seguir el dedo dibujando una «H» · <b>pupilas</b>: forma, simetría, tamaño · reflejos <b>fotomotor, consensual y de acomodación</b> · <b>fondo de ojo</b></td><td>Isocoria 2–4 mm · midriasis &gt; 4 · miosis &lt; 2 · estrabismo, diplopía, nistagmo · <b>edema de papila = hipertensión endocraneana</b> · amaurosis = ceguera total</td></tr>
+<tr><td class="k">Oído (VIII)</td><td><b>Weber</b>: diapasón en el vértex · <b>Rinne</b>: compara vía ósea (mastoides) con aérea · <b>Schwabach</b>: duración de la percepción ósea · rama vestibular: vértigo, prueba de los índices, <b>Unterberger</b> (marchar en el lugar con ojos cerrados)</td><td>Weber lateraliza al lado <b>enfermo = conducción</b>; al <b>sano = percepción</b> · Rinne (+) normal (aérea &gt; ósea) · en los índices y el Unterberger se desvía hacia el laberinto afectado</td></tr>
+<tr><td class="k">Nariz (I)</td><td>Olfato: ocluir una narina y presentar sustancias no irritantes (café, menta) · forma externa</td><td>Anosmia, hiposmia, cacosmia · nariz en silla de montar (sífilis congénita) · aleteo nasal (disnea grave)</td></tr>
+<tr><td class="k">Boca</td><td>Mucosa (hidratación, color, higiene, candidiasis, queilitis) · lengua: sacarla · gusto · velo: decir «A» · reflejo nauseoso · dentadura</td><td><b>XII</b>: la lengua se desvía <b>hacia el lado de la lesión</b> (atrofia, fasciculaciones) · gusto 2/3 anteriores VII, 1/3 posterior IX · <b>X</b>: la úvula se desvía <b>al lado sano</b> · diastemas (acromegalia), dientes en destornillador (sífilis)</td></tr>
+</table>
+<div class="dos">
+<div>
+<h4>Puntos y maniobras de la cara (Califano)</h4>
+<table>
+<tr><th>Maniobra</th><th>Positiva</th></tr>
+<tr><td class="k">Punto sinomaxilar / frontal</td><td>Dolor desproporcionado a la presión, comparando lados: sinusitis</td></tr>
+<tr><td class="k">Punto preauricular (trago)</td><td>Dolor: otitis</td></tr>
+<tr><td class="k">Tensión endoocular</td><td>Ojos cerrados mirando abajo, deprimir con ambos índices: muy duro = glaucoma</td></tr>
+<tr><td class="k">Stenon · Wharton</td><td>Palpación bimanual (índice adentro, pulgar afuera): cálculo salival</td></tr>
+<tr><td class="k">Arteria temporal</td><td>Dura, dolorosa, sin pulso: arteritis</td></tr>
+</table>
+</div>
+<figure class="alto"><img src="b15_p02_0.jpg"><figcaption><b>Diapasón</b>: Weber en el vértex y Rinne (mastoides → frente al conducto).</figcaption></figure>
+</div>
+
+<!-- 3 CUELLO Y TIROIDES -->
+<h2><span class="num">3</span>Cuello y glándula tiroides</h2>
+<div class="chips"><span class="chip">Bolilla 5</span><span class="chip gris">Ortega pp. 323–325 · Califano cap. 2</span></div>
+<div class="box def"><span class="t">Anatomía y concepto</span>La tiroides tiene dos lóbulos unidos por un istmo, a ambos lados del cartílago tiroides. Normalmente <b>no se ve ni se palpa</b>; si se agranda es un <b>bocio</b> (difuso o nodular).</div>
+<div class="box logica"><span class="t">Por qué se palpa haciendo tragar</span>La tiroides está unida a la laringe y <b>asciende con la deglución</b>: así se la reconoce y se la diferencia de un ganglio, que no se mueve al tragar (sí se mueve el quiste tirogloso, en la línea media).</div>
+<div class="dos">
+<div>
+<h4>Inspección (paciente sentado, cuello en hiperextensión, médico de frente)</h4>
+<ul>
+<li>Planos anterior, posterior y laterales; región submandibular (restos del conducto tirogloso).</li>
+<li>Tráquea en la línea media y su relación con los ECM.</li>
+<li>Pulso carotídeo e <b>ingurgitación yugular</b>.</li>
+<li>Asimetrías del istmo o los lóbulos, adenopatías laterales; latidos arteriales visibles (hiperfunción).</li>
+<li><b>Signo de Pemberton</b>: al levantar ambos brazos se ingurgitan las yugulares (bocio que ocluye el estrecho torácico superior).</li>
+</ul>
+<h4>Auscultación</h4>
+<p>En el <b>Graves-Basedow</b> el hiperflujo da <b>soplo y frémito</b> sobre la glándula.</p>
+</div>
+<div>
+<div class="manio"><span class="n">De Quervain (abordaje posterior)</span> Médico detrás del paciente; ambas manos rodean el cuello, <b>pulgares en la nuca</b> y los demás dedos sobre los lóbulos; se palpa <b>mientras el paciente traga</b>.</div>
+<div class="manio"><span class="n">Lahey (anterolateral)</span> Con el pulgar de una mano se <b>desplaza la tráquea</b> hacia el lado opuesto y con la otra se palpa el lóbulo que queda expuesto.</div>
+<div class="manio"><span class="n">Crile (monomanual)</span> Pulgar y demás dedos de una mano palpan un lóbulo mientras el paciente <b>deglute</b>.</div>
+<p class="pie">El apunte de Ortega nombra solo el abordaje de cada una; la técnica es la de la bolilla y Califano.</p>
+</div>
+</div>
+<div class="dos">
+<table>
+<tr><th>Consistencia</th><th>Pensar en</th></tr>
+<tr><td class="k">Blanda</td><td>Bocio simple, Graves-Basedow</td></tr>
+<tr><td class="k">Semidura</td><td>Bocio nodular, Hashimoto</td></tr>
+<tr><td class="k">Dura o pétrea</td><td>Cáncer, calcificaciones, tiroiditis de Riedel</td></tr>
+<tr><td class="k">Dolorosa</td><td>Tiroiditis aguda o subaguda (De Quervain), hemorragia de un nódulo</td></tr>
+<tr><td class="k">Craqueo traqueal</td><td>Normal; si desaparece: prolongación retrotraqueal</td></tr>
+</table>
+<table>
+<tr><th>Grado (OMS)</th><th>Bocio</th></tr>
+<tr><td class="k">0</td><td>No hay bocio</td></tr>
+<tr><td class="k">1a</td><td>Palpable, no visible</td></tr>
+<tr><td class="k">1b</td><td>Palpable y visible solo con el cuello en extensión</td></tr>
+<tr><td class="k">2</td><td>Visible con el cuello en posición normal</td></tr>
+<tr><td class="k">3</td><td>Voluminoso, se reconoce a distancia</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Estigmas</th><th>Hipertiroidismo</th><th>Hipotiroidismo</th></tr>
+<tr><td class="k">Signos</td><td><b>Plummer</b>: no se incorpora del decúbito sin apoyar las manos (debilidad proximal) · <b>Graefe</b>: el párpado no sigue al ojo al mirar abajo · <b>Stellwag</b>: parpadeo infrecuente · exoftalmos, mixedema pretibial</td><td>Facies abotagada, macroglosia con marcas dentarias · <b>Levi</b>: pierde la cola de las cejas · <b>rodete miotónico</b> al pellizcar un músculo · piel fría, seca, rugosa, amarillenta en palmas (carotenos)</td></tr>
+</table>
+<div class="box oral"><span class="t">Para el oral</span><p>«Inspecciono con el cuello en leve hiperextensión pidiéndole que trague, porque la tiroides asciende con la deglución. La palpo por detrás con la maniobra de De Quervain, pulgares en la nuca y dedos sobre los lóbulos, o por delante con Lahey o Crile desplazando la tráquea; describo forma, tamaño, consistencia, superficie, movilidad y dolor, y ausculto buscando soplo, que indica hiperfunción como en el Graves.»</p></div>
+
+<!-- 4 TCS Y GANGLIOS -->
+<h2><span class="num">4</span>Tejido celular subcutáneo y ganglios linfáticos</h2>
+<div class="chips"><span class="chip">Bolillas 4 y 16</span><span class="chip gris">Ortega pp. 54–56 · Argente cap. 20 y 22</span></div>
+<div class="lado ancho">
+<div>
+<div class="box def"><span class="t">Definición</span><b>TCS (hipodermis)</b>: capa debajo de la dermis, de tejido adiposo y conectivo, con vasos, linfáticos y nervios. Funciones: reserva energética, aislamiento térmico, amortiguación y protección. <b>Partes blandas</b>: todos los tejidos no óseos (piel, TCS, músculo, fascia, vasos, nervios, linfáticos).</div>
+<p><b>Distribución de la grasa</b>: <b>ginecoide</b> (caderas, glúteos, muslos: «pera», menor riesgo cardiovascular) vs <b>androide</b> (abdominal, visceral: «manzana»; síndrome metabólico, diabetes, enfermedad cardiovascular).</p>
+<p><b>Examen del TCS</b> — inspección: aumento de volumen, edema, tumefacciones, lipomas, lesiones · palpación: grosor, sensibilidad, temperatura, nódulos, consistencia; <b>signo de Godet</b> (presionar unos segundos: si queda la fóvea, hay edema); <b>enfisema subcutáneo</b> (crepitación «como pisar nieve»).</p>
+</div>
+<figure><img src="b04_p02_0.jpg"><figcaption>Tipo <b>androide</b> («manzana») y <b>ginecoide</b> («pera»).</figcaption></figure>
+</div>
+<div class="box logica"><span class="t">Por qué un ganglio duele o se endurece</span>El ganglio filtra la linfa y monta la respuesta inmune (linfocitos, macrófagos). Si se distiende rápido la cápsula (infección), <b>duele</b>. Si un proceso la rompe e infiltra (neoplasia), queda <b>duro, indoloro y fijo</b>.</div>
+<div class="dos">
+<div>
+<div class="manio"><span class="n">Técnica de palpación</span> Paciente sentado, examinador detrás (o adelante). <b>Pulpejos de índice, medio y anular</b>, movimientos <b>suaves y circulares, comparando ambos lados</b>. Flexionar la cabeza hacia el lado que se palpa (relaja los músculos). <b>Valsalva</b> para los supraclaviculares.</div>
+<p><b>Grupos</b>: cabeza y cuello (occipitales, retroauriculares, preauriculares, submandibulares, submentonianos, cervicales superficiales y profundos, <b>supraclaviculares</b>) · miembro superior (axilares, <b>epitrocleares</b>: si se palpan suelen ser patológicos) · miembro inferior (inguinales superficiales y profundos).</p>
+<p><b>De cada ganglio describir</b>: tamaño, consistencia, movilidad, sensibilidad, número, localización (y la piel). Normal: ovoide, 0,5–1 cm (inguinales hasta 2), blando, móvil, indoloro.</p>
+</div>
+<figure class="alto"><img src="b16_p04_0.jpg"><figcaption>Ganglio <b>inflamatorio</b> vs <b>metastásico</b> (bolilla 16).</figcaption></figure>
+</div>
+<table>
+<tr><th></th><th>Inflamatorio (reactivo)</th><th>Neoplásico</th></tr>
+<tr><td class="k">Dolor</td><td>Doloroso</td><td>Indoloro</td></tr>
+<tr><td class="k">Consistencia</td><td>Blando o elástico</td><td>Duro, <b>pétreo</b> (metástasis) · gomoso, «goma de borrar» (linfoma)</td></tr>
+<tr><td class="k">Movilidad</td><td>Móvil</td><td>Fijo, adherido entre sí, a la piel o a planos profundos</td></tr>
+<tr><td class="k">Crecimiento</td><td>Rápido</td><td>Progresivo</td></tr>
+<tr><td class="k">Contexto</td><td>Infección en su territorio (faringitis, dental, piel); jóvenes</td><td>Linfoma, metástasis; &gt; 40–50 años, pérdida de peso</td></tr>
+</table>
+<div class="box ojo"><span class="t">★ Ortega</span><b>Ganglio de Virchow</b> (supraclavicular izquierdo, signo de Troisier): metástasis de un cáncer abdominal o pelviano (gástrico), porque el conducto torácico desemboca en la región supraclavicular izquierda. Adenopatías + esplenomegalia → mononucleosis, linfoma, leucemia: <b>siempre buscar hígado y bazo</b>.</div>
+
+<!-- 5 SOMA -->
+<h2><span class="num">5</span>Exploración de las articulaciones (SOMA)</h2>
+<div class="chips"><span class="chip">Bolilla 8</span><span class="chip gris">Ortega pp. 57–63 · Argente cap. 23</span></div>
+<div class="box def"><span class="t">Definición</span>Evaluación clínica sistemática de las articulaciones para identificar alteraciones <b>inflamatorias, mecánicas o degenerativas</b>: detectar dolor, inflamación o deformidad, evaluar la movilidad y diferenciar <b>patología articular de periarticular</b>.</div>
+<div class="dos">
+<div>
+<h4>Secuencia (clave para el oral)</h4>
+<ol>
+<li><b>Inspección</b>, siempre comparando: tumefacción, eritema, deformidades, asimetría, atrofia muscular, posición antálgica.</li>
+<li><b>Palpación</b>: temperatura (↑ en inflamación), dolor localizado, consistencia, derrame (fluctuación = líquido), crepitación.</li>
+<li><b>Movilidad activa</b> (la hace el paciente: dolor + función) y <b>pasiva</b> (la hace el médico: limitación mecánica).</li>
+<li><b>Maniobras específicas</b> de cada articulación.</li>
+</ol>
+<div class="box logica"><span class="t">Por qué activa vs pasiva</span>Activa perdida con pasiva conservada = causa <b>neurológica</b> (paresia) o <b>rotura tendinosa</b>. Ambas limitadas = causa <b>articular</b>.</div>
+</div>
+<div>
+<table>
+<tr><th></th><th>Dolor inflamatorio</th><th>Dolor mecánico</th></tr>
+<tr><td class="k">Rigidez</td><td>Matinal &gt; 30 min</td><td>Breve</td></tr>
+<tr><td class="k">Movimiento</td><td>Mejora</td><td>Empeora (mejora con reposo)</td></tr>
+<tr><td class="k">Signos</td><td>Calor, tumefacción</td><td>Sin signos inflamatorios</td></tr>
+</table>
+<p><b>Diagnóstico sindrómico</b>: síndrome articular inflamatorio · degenerativo · periarticular.</p>
+</div>
+</div>
+<table>
+<tr><th>Región</th><th>Maniobra: cómo se hace</th><th>Positiva → qué evalúa</th></tr>
+<tr><td class="k">Columna cervical</td><td><b>Spurling</b>: comprimir la cabeza hacia abajo y lateralizarla</td><td>Dolor o parestesias en el brazo: raíz comprimida en el agujero de conjunción</td></tr>
+<tr><td class="k">Columna lumbar</td><td><b>Lasègue</b>: decúbito dorsal, elevar la pierna extendida · <b>Bragard</b>: bajarla hasta que no duela y dorsiflexionar el pie · <b>Schober</b>: marca en L5 y 10 cm arriba, flexión máxima</td><td>Dolor radicular antes de 70°: ciática (hernia de disco) · reaparece el dolor: radiculitis · aumento &lt; 3 cm: rigidez (espondilitis)</td></tr>
+<tr><td class="k">Cadera y sacroilíaca</td><td><b>Trendelenburg</b>: de pie sobre una pierna · <b>Thomas</b>: flexionar al máximo un muslo · <b>Patrick (FABERE)</b>: pierna en «4», presionar la rodilla</td><td>Cae la hemipelvis contraria: glúteo medio · el otro muslo se flexiona: flexo de cadera · dolor inguinal: cadera; posterior: sacroilíaca</td></tr>
+<tr><td class="k">Rodilla ★</td><td><b>Choque rotuliano</b>: exprimir el fondo de saco y deprimir la rótula · <b>cajón</b> anterior/posterior: rodilla a 90°, traccionar o empujar la tibia · <b>bostezo</b>: forzar valgo y varo en extensión · <b>McMurray</b>: rotar la pierna y extender palpando la interlínea</td><td>La rótula «choca» y rebota: derrame · desplazamiento: cruzado anterior / posterior · se abre la interlínea: ligamento lateral interno (valgo) o externo (varo) · chasquido o dolor: menisco</td></tr>
+<tr><td class="k">Hombro · codo · muñeca</td><td><b>Caída del brazo</b> a 90° de abducción · <b>Cozen</b>: extender la muñeca contra resistencia · <b>Phalen</b>: flexión máxima de ambas muñecas 1 min · <b>Tinel</b>: percutir el mediano · <b>Finkelstein</b>: pulgar en el puño + desviación cubital</td><td>Rotura del supraespinoso · epicondilitis · parestesias del mediano: túnel carpiano · tenosinovitis de De Quervain</td></tr>
+<tr><td class="k">Tobillo</td><td><b>Thompson</b>: decúbito ventral, apretar la pantorrilla</td><td>No hay flexión plantar: rotura del tendón de Aquiles</td></tr>
+</table>
+<div class="box ojo"><span class="t">★ Ortega</span>Avisó que las <b>maniobras de rodilla</b> son las que más preguntan: cajón, bostezo, McMurray y choque rotuliano.</div>
+
+<!-- 6 ANEMIA -->
+<h2><span class="num">6</span>Síndrome anémico e índices hematimétricos</h2>
+<div class="chips"><span class="chip">Bolilla 5</span><span class="chip gris">Ortega pp. 290–294 · Argente cap. 60-1 y 61-1</span></div>
+<div class="box def"><span class="t">Definición</span>Conjunto de signos y síntomas por la <b>disminución de la hemoglobina</b> por debajo de lo normal, con descenso del hematocrito y de los glóbulos rojos: <b>Hb &lt; 13 g/dL en el hombre y &lt; 12 g/dL en la mujer</b> (&lt; 11 en la embarazada). <b>No es una enfermedad sino un signo</b> de un trastorno subyacente.</div>
+<div class="dos">
+<table>
+<tr><th>Mecanismo</th><th>Causas</th></tr>
+<tr><td class="k">↓ Producción medular (arregenerativa)</td><td>Primaria: aplasia · secundaria: déficit de hierro, B12, folatos o eritropoyetina (IRC), enfermedad crónica</td></tr>
+<tr><td class="k">↑ Destrucción (hemólisis)</td><td>Vida media del GR &lt; 100 días · hereditarias (membranopatías, talasemias) o adquiridas (infecciones, mecánicas, fármacos, inmunes)</td></tr>
+<tr><td class="k">Pérdidas (la causa más frecuente)</td><td>Agudas (hipovolemia) o crónicas (ferropenia); digestivas y genitales femeninas</td></tr>
+</table>
+<div class="box logica"><span class="t">Por qué da lo que da</span>Menos Hb → llega menos O₂ a los tejidos: palidez, astenia, disnea de esfuerzo. El organismo <b>compensa</b>: los tejidos extraen más O₂ (de 25 % hasta 60 %) y el corazón late más rápido y eyecta más → taquicardia, palpitaciones, <b>soplo sistólico funcional</b>. La clínica depende de <b>4 factores</b>: magnitud del descenso, <b>rapidez de instalación</b>, la enfermedad causal y la compensación (una anemia lenta se tolera; la brusca da síntomas ya).</div>
+</div>
+<table>
+<tr><th>Clínica</th><th>Qué buscar</th></tr>
+<tr><td class="k">General</td><td>Palidez (evidente pero inespecífica), disnea de esfuerzo, astenia, fatiga, taquicardia y palpitaciones, acúfenos, vértigo; confusión o deterioro del sensorio en el anciano</td></tr>
+<tr><td class="k">Ferropenia</td><td><b>Pica</b>, glositis atrófica, queilitis angular, <b>coiloniquia</b> (uñas en cuchara), pelo seco y quebradizo</td></tr>
+<tr><td class="k">Megaloblástica (B12/folato)</td><td><b>Síndrome neuroanémico</b>: parestesias, confusión, trastornos de la marcha, pérdida de la palestesia (cordonal posterior, «seudotabes») · <b>glositis de Hunter</b> (lengua roja, lisa, depapilada)</td></tr>
+<tr><td class="k">Hemólisis</td><td><b>Ictericia flavínica sin coluria</b>, fiebre, esplenomegalia</td></tr>
+</table>
+<p><b>Examen físico dirigido</b>: piel y mucosas (palidez, ictericia, petequias y equimosis → plaquetas) · faneras · fiebre, <b>adenomegalias y esplenomegalia</b> (linfoproliferativos) · <b>signo de Craven</b>: dolor a la percusión del esternón → infiltración medular (leucemia aguda) · soplos eyectivos, edema · abdomen, <b>examen pelviano, prostático y anorrectal</b> (tumores, hemorroides: ahí está la causa) · neurológico (palestesia) · color de heces y orina (melena, hematoquecia, hematuria, hemoglobinuria).</p>
+<div class="dos">
+<table>
+<tr><th>Índice</th><th>Qué mide · cómo clasifica</th></tr>
+<tr><td class="k">VCM</td><td>Tamaño del GR: <b>microcítica &lt; 80 fL</b> (ferropenia, talasemia) · <b>normocítica 80–100</b> (crónicas, IRC, hemorragia aguda, hemólisis) · <b>macrocítica &gt; 100</b> (B12, folatos, alcohol, hipotiroidismo)</td></tr>
+<tr><td class="k">HCM y CHCM</td><td>Contenido y concentración de Hb: normocrómica / hipocrómica</td></tr>
+<tr><td class="k">RDW</td><td>Variación del tamaño: alto = <b>anisocitosis</b> (ferropenia)</td></tr>
+<tr><td class="k">Reticulocitos</td><td><b>Regenerativa</b> (altos: la médula responde, pérdida o hemólisis) vs <b>arregenerativa</b> (normales o bajos: falla de producción)</td></tr>
+</table>
+<div>
+<div class="box logica"><span class="t">Por qué cambia el tamaño</span>Sin hierro la célula se divide sin hemoglobina suficiente y queda <b>chica</b>; sin B12 o folato el núcleo no madura y queda <b>grande</b>.</div>
+<table>
+<tr><th></th><th>Ferropénica</th><th>Trast. crónicos</th></tr>
+<tr><td class="k">Ferritina</td><td>Baja</td><td>Normal o alta</td></tr>
+<tr><td class="k">Transferrina</td><td>Alta</td><td>Baja</td></tr>
+<tr><td class="k">Saturación</td><td>&lt; 16 %</td><td>Normal o baja</td></tr>
+</table>
+</div>
+</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«El síndrome anémico es el conjunto de signos y síntomas por la disminución de la hemoglobina, menos de 13 en el hombre y 12 en la mujer; no es una enfermedad sino un signo. Se produce por falta de producción, aumento de la destrucción o pérdidas, que son la causa más frecuente. Da palidez, astenia, disnea de esfuerzo, taquicardia y soplo funcional, más signos según la causa: coiloniquia en la ferropenia, glositis de Hunter y parestesias en el déficit de B12, ictericia sin coluria en la hemólisis. Con el VCM la clasifico en micro, normo y macrocítica, y con los reticulocitos en regenerativa o arregenerativa.»</p></div>
+
+<!-- ===================================== RESPIRATORIO -->
+<span class="bloque">Respiratorio</span>
+
+<!-- 7 HEMOPTISIS -->
+<h2><span class="num">7</span>Hemoptisis</h2>
+<div class="chips"><span class="chip">Bolilla 20</span><span class="chip gris">Ortega pp. 75–76 · Argente cap. 33 · Merlín</span></div>
+<div class="box def"><span class="t">Definición</span>Expectoración de sangre proveniente del <b>árbol respiratorio por debajo de la glotis</b>. Puede ser sangre mezclada con secreciones (esputo hemoptoico) o sangre pura. Sale tras un golpe de tos, con cosquilleo faríngeo y sabor salobre; es <b>roja rutilante, espumosa y alcalina</b>.</div>
+<div class="box logica"><span class="t">Por qué sangra tanto</span>El pulmón tiene doble irrigación: la arteria pulmonar (baja presión) y las <b>arterias bronquiales, con presión sistémica</b>: de ellas sale la mayoría de las hemoptisis, por eso pueden ser abundantes. Otras fuentes: rotura de un aneurisma de Rasmussen en una caverna (arteria pulmonar) y capilares con hipertensión venocapilar (estenosis mitral, edema agudo de pulmón).</div>
+<div class="dos">
+<table>
+<tr><th></th><th>Hemoptisis</th><th>Hematemesis</th></tr>
+<tr><td class="k">Sale con</td><td>Tos, cosquilleo</td><td>Vómito, náuseas</td></tr>
+<tr><td class="k">Color</td><td>Roja, rutilante, espumosa</td><td>Oscura, «borra de café»</td></tr>
+<tr><td class="k">Contenido</td><td>Sin alimento</td><td>Restos de alimento</td></tr>
+<tr><td class="k">pH</td><td>Alcalina</td><td>Ácida</td></tr>
+<tr><td class="k">Después</td><td>Esputos hemoptoicos</td><td>Melena</td></tr>
+<tr><td class="k">Antecedentes</td><td>Tabaco, TBC, cardiopatía</td><td>Úlcera, AINE, alcohol, cirrosis</td></tr>
+</table>
+<div>
+<table>
+<tr><th>Causas</th><th></th></tr>
+<tr><td class="k">Inflamatorias</td><td>Bronquitis, bronquiectasias, <b>TBC</b>, absceso, neumonía, aspergiloma</td></tr>
+<tr><td class="k">Neoplásicas</td><td>Carcinoma broncógeno, adenoma bronquial, metástasis</td></tr>
+<tr><td class="k">Vasculares</td><td>Estenosis mitral, IVI, <b>TEP</b> con infarto, malformaciones</td></tr>
+<tr><td class="k">Otras</td><td>Coagulopatías, traumatismos, quiste hidatídico, catamenial</td></tr>
+</table>
+<p class="pie"><b>Más frecuentes en nuestro medio (Ortega)</b>: 1) TBC, 2) bronquitis crónica, 3) cáncer de pulmón, 4) bronquiectasias.</p>
+</div>
+</div>
+<div class="dos">
+<div><b>Magnitud (Ortega)</b>: leve &lt; 250 mL · moderada 250–500 · grave 500–600 en 24–48 h · masiva &gt; 600 mL. Lo que define la masiva es la <b>repercusión</b> (taquipnea, hipoxia, mala mecánica): mata por <b>asfixia</b> e hipovolemia.</div>
+<div><b>Examen</b>: estado general y peso (TBC, cáncer), fiebre, examen cardiovascular (estenosis mitral), roncus o estertores localizados (ubican el sangrado), signos de repercusión. <b>Estudios</b>: hemograma y coagulación, <b>Rx de tórax</b> primero, <b>fibrobroncoscopia</b>, TC, esputo (BAAR, citología).</div>
+</div>
+<div class="box ojo"><span class="t">★ Ortega</span>«Ese cuadrito <b>(hemoptisis vs hematemesis)</b> tienen que sabérselo.» Descartar antes la <b>epistaxis</b> y la <b>gingivorragia</b> (examen ORL).</div>
+
+<!-- 8 TÓRAX -->
+<h2><span class="num">8</span>Exploración física del tórax</h2>
+<div class="chips"><span class="chip">Bolilla 6 (y 3)</span><span class="chip gris">Ortega pp. 78–89 · Argente cap. 35 · Merlín</span></div>
+<div class="box logica"><span class="t">La lógica: qué hay debajo de la pared</span>Cada método detecta si debajo hay <b>aire, líquido o tejido sólido</b>. El pulmón normal es aire en una esponja: vibra bien (VV normales), suena sonoro y se ausculta el murmullo vesicular. Si se vuelve sólido con el bronquio abierto (neumonía) transmite <b>más</b>; si algo bloquea (bronquio tapado, aire o líquido en la pleura) transmite <b>menos</b>.</div>
+<div class="lado ancho">
+<div>
+<h3>Preparación y reparos</h3>
+<ul>
+<li>Paciente <b>sentado, tórax descubierto</b>; comparar siempre un hemitórax con el otro. Orden: inspección → palpación → percusión → auscultación.</li>
+<li><b>Ángulo de Louis</b>: unión manubrio-cuerpo del esternón = 2.º cartílago costal; debajo, el 2.º espacio (desde ahí se cuenta).</li>
+<li>Escápula: espina = <b>T3</b>, ángulo inferior = <b>T7</b>; C7: apófisis espinosa prominente.</li>
+<li><b>Regiones</b>: anterior (supraclavicular, infraclavicular, mamaria, hipocondrio), lateral (axilar, infraaxilar) y posterior (supraescapular, escapular, interescapulovertebral, infraescapular). Líneas: medioesternal, paraesternal, medioclavicular, axilares anterior, media y posterior, escapular, vertebral.</li>
+</ul>
+</div>
+<figure class="alto"><img src="b06_p01_0.jpg"><figcaption><b>Topografía torácica</b>: líneas y regiones anteriores.</figcaption></figure>
+</div>
+<div class="figs f2"><figure><img src="b06_p01_1.jpg"><figcaption>Regiones de la cara anterior.</figcaption></figure><figure><img src="b06_p02_0.jpg"><figcaption>Regiones y líneas de la cara posterior.</figcaption></figure></div>
+
+<h3>1) Inspección</h3>
+<div class="dos">
+<div>
+<p><b>General</b>: nutrición, cianosis, aleteo nasal, músculos accesorios, facies (bronquítico «abotagado azul», neumónica), cicatrices, ginecomastia, edema en esclavina (síndrome mediastínico).</p>
+<p><b>Estática</b> (forma): <b>en tonel</b> (↑ diámetro AP: enfisema) · <b>paralítico</b> (alargado y plano) · cifoescoliótico · <b>pectus excavatum</b> (en embudo) · <b>pectus carinatum</b> (en quilla, «pecho de pollo») · raquítico (rosario) · abovedamiento unilateral (derrame, neumotórax a tensión) o retracción (atelectasia, paquipleuritis).</p>
+</div>
+<div>
+<p><b>Dinámica</b>: tipo (costal superior en la mujer, costoabdominal en el hombre), <b>frecuencia</b>, amplitud y ritmo (inspiración : espiración : pausa = 3 : 2 : 1). Signos de dificultad: <b>aleteo, tiraje, músculos accesorios, respiración en balancín</b> (claudicación diafragmática).</p>
+<table>
+<tr><th>Patrón</th><th>Cómo es → causa</th></tr>
+<tr><td class="k">Cheyne-Stokes</td><td>Amplitud creciente-decreciente + apnea de 10–30 s → IC, lesiones del SNC</td></tr>
+<tr><td class="k">Biot</td><td>Respiraciones irregulares con apneas variables → meningitis, lesión bulbar</td></tr>
+<tr><td class="k">Kussmaul</td><td>Inspiración amplia y ruidosa, pausa, espiración corta → acidosis metabólica (cetoacidosis, uremia)</td></tr>
+</table>
+</div>
+</div>
+<div class="figs f3 bajo"><figure><img src="b04_p05_0.jpg"><figcaption>Trazado de <b>Cheyne-Stokes</b>.</figcaption></figure><figure><img src="b18_p25_1.jpg"><figcaption><b>Aleteo nasal</b>.</figcaption></figure><figure><img src="b18_p25_0.jpg"><figcaption><b>Cianosis central</b> (lengua).</figcaption></figure></div>
+<div class="box ojo"><span class="t">Pregunta de examen (Merlín)</span>La inspección dinámica ya presume el trastorno: <b>restrictivo</b> = taquipnea con hipopnea (condensación, derrame, neumotórax) · <b>obstructivo</b> = tiraje, bradipnea y espiración prolongada (asma, EPOC) · <b>obstrucción alta</b> = dificultad inspiratoria con estridor.</div>
+
+<h3>2) Palpación</h3>
+<div class="dos">
+<div class="manio"><span class="n">Elasticidad (amplexión)</span> Una palma sobre el esternón y la otra opuesta sobre la columna; al final de la espiración comprimir acercándolas, comparando lados. <span class="r">Disminuida en enfisema, derrame, rigidez de la pared.</span></div>
+<div class="manio"><span class="n">Expansión de vértices: maniobra de Ruault</span> Médico detrás; manos sobre los trapecios, <b>pulgares juntos en la línea media (C7)</b>, dedos hacia las fosas supraclaviculares. Inspiración profunda: se mira cuánto se separan los pulgares. <span class="r">Menor separación de un lado = lesión de ese vértice (TBC, tumor).</span></div>
+<div class="manio"><span class="n">Infraclaviculares: maniobra de Loewenberg</span> Manos planas debajo de las clavículas, pulgares hacia el esternón; se compara el ascenso de ambos lados en la inspiración.</div>
+<div class="manio"><span class="n">Expansión de las bases</span> Por detrás: pulgares juntos en la columna debajo de los ángulos escapulares, dedos abrazando la línea axilar media (por delante: pulgares junto al xifoides siguiendo el reborde). Inspiración profunda: los pulgares deben separarse simétricamente.</div>
+</div>
+<div class="figs f4"><figure><img src="b06_p04_0.jpg"><figcaption><b>Amplexión</b> (elasticidad).</figcaption></figure><figure><img src="b06_p04_1.jpg"><figcaption><b>Ruault</b> (vértices).</figcaption></figure><figure><img src="b06_p04_2.jpg"><figcaption><b>Loewenberg</b> (infraclaviculares).</figcaption></figure><figure><img src="b06_p04_3.jpg"><figcaption>Expansión de las <b>bases</b>.</figcaption></figure></div>
+<div class="manio"><span class="n">Vibraciones vocales (VV)</span> Palma (o borde cubital) recorriendo comparativamente ambos hemitórax de arriba abajo, por detrás, adelante y los costados, mientras el paciente dice <b>«treinta y tres»</b>. <span class="r"><b>Aumentadas</b>: condensación + bronquio permeable + contacto con la pared (neumonía) · <b>disminuidas o abolidas</b>: bronquio tapado (atelectasia), aire o líquido entre pulmón y pared (neumotórax, derrame), enfisema, obesidad.</span></div>
+<p>Además: dolor de la pared (Tietze, fracturas, puntos de Valleix), <b>enfisema subcutáneo</b> (crepitación), <b>frote pleural</b> palpable, frémito bronquial (roncus palpable), adenopatías.</p>
+
+<h3>3) Percusión</h3>
+<div class="lado ancho">
+<div>
+<p>Dígito-digital, de arriba abajo, comparando lados. <b>Sonoridad</b> (pulmón aireado) · <b>submatidez</b> (menos aire: borde hepático, 4.º–5.º espacio derecho) · <b>matidez</b> (sin aire: hígado, corazón; neumonía, atelectasia, derrame) · <b>timpanismo</b> (Traube) · <b>hipersonoridad</b> (enfisema, asma, neumotórax).</p>
+<ul>
+<li><b>Campos de Krönig</b>: banda de sonoridad sobre los hombros (vértices).</li>
+<li><b>Excursión de las bases</b>: marcar la matidez en respiración normal y en inspiración sostenida: desciende <b>4–6 cm</b>.</li>
+<li><b>Columna</b> (C7–T11): normalmente sonora; <b>mate en el derrame</b>.</li>
+<li>Región lateral: la base está en el 9.º espacio (a la derecha, matidez hepática; a la izquierda, Traube o bazo).</li>
+</ul>
+</div>
+<div><figure><img src="b06_p05_0.jpg"><figcaption>Mapa de percusión: <b>sonoridad, submatidez, matidez y timpanismo</b>.</figcaption></figure><figure class="bajo" style="margin-top:1.5mm"><img src="b06_p05_1.jpg"><figcaption><b>Campos de Krönig</b>.</figcaption></figure></div>
+</div>
+
+<h3>4) Auscultación</h3>
+<div class="lado ancho">
+<p>Membrana, paciente con la <b>boca entreabierta respirando profundo</b>; metódicamente de arriba abajo, comparando simétricamente, por detrás, adelante y los costados. Se ausculta: ruidos normales, soplos patológicos, ruidos agregados y la voz (ver tema 9).</p>
+<figure class="bajo"><img src="b06_p06_0.jpg"><figcaption>Orden de auscultación anterior y posterior.</figcaption></figure>
+</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«Con el paciente sentado y comparando ambos lados: ubico el ángulo de Louis y cuento espacios. Inspecciono forma, tipo, frecuencia, ritmo y signos de dificultad. Palpo elasticidad, expansión de vértices con Ruault, infraclaviculares con Loewenberg y bases, y las vibraciones vocales con el 33, que aumentan solo en la condensación con bronquio permeable. Percuto buscando sonoridad, matidez o hipersonoridad, los campos de Krönig, la excursión de las bases de 4 a 6 cm y la columna, que se vuelve mate en el derrame. Y ausculto el murmullo, los soplos, los ruidos agregados y la voz.»</p></div>
+
+<!-- 9 RUIDOS -->
+<h2><span class="num">9</span>Ruidos respiratorios normales y agregados</h2>
+<div class="chips"><span class="chip">Bolilla 14</span><span class="chip gris">Ortega pp. 87–89 · Argente cap. 35</span></div>
+<div class="box logica"><span class="t">Por qué suenan</span>Los ruidos nacen del aire: turbulento en la tráquea (<b>soplo laringotraqueal</b>: áspero, agudo) y alvéolos que se distienden (<b>murmullo vesicular</b>: suave, grave, inspiratorio). El pulmón aireado filtra los agudos; si se condensa con el bronquio abierto transmite el ruido traqueal: <b>soplo tubario</b>. <b>Continuos</b> (secos, musicales) = aire por un bronquio estrechado; <b>discontinuos</b> = alvéolos que se despegan o aire que atraviesa secreciones.</div>
+<div class="dos">
+<table>
+<tr><th>Normales</th><th>Dónde · cómo</th></tr>
+<tr><td class="k">Laringotraqueal</td><td>Cuello; áspero, agudo, ambas fases</td></tr>
+<tr><td class="k">Broncovesicular</td><td>Manubrio, interescapular; intermedio</td></tr>
+<tr><td class="k">Murmullo vesicular</td><td>Todo el pulmón; suave, grave, inspiratorio. ↓ o abolido: enfisema, atelectasia, derrame, neumotórax</td></tr>
+</table>
+<table>
+<tr><th>Soplos patológicos</th><th>Dónde</th></tr>
+<tr><td class="k">Tubario</td><td>Neumonía (condensación con bronquio permeable)</td></tr>
+<tr><td class="k">Cavitario</td><td>Caverna comunicada con un bronquio</td></tr>
+<tr><td class="k">Pleurítico</td><td>Borde superior del derrame; suave, espiratorio</td></tr>
+<tr><td class="k">Anfórico</td><td>Neumotórax; metálico</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Ruido agregado</th><th>Cómo es</th><th>Origen</th><th>Ejemplo</th></tr>
+<tr><td class="k">Sibilancias</td><td>Silbido agudo, musical, continuo, sobre todo espiratorio</td><td>Bronquios finos estrechados</td><td>Asma (difusas); tumor o cuerpo extraño (localizada, fija)</td></tr>
+<tr><td class="k">Roncus</td><td>Grave, ronquido; <b>cambia con la tos</b></td><td>Bronquios gruesos con secreciones</td><td>Bronquitis, EPOC</td></tr>
+<tr><td class="k">Crepitantes</td><td>Finos, al <b>final de la inspiración</b>, «frotar un mechón de pelo»; <b>no cambian con la tos</b></td><td>Alvéolos que se despegan</td><td>Neumonía, IC (bases), fibrosis («velcro»)</td></tr>
+<tr><td class="k">Subcrepitantes</td><td>Burbujeo más grueso, ambas fases; <b>cambian con la tos</b></td><td>Aire que atraviesa secreciones</td><td>Bronconeumonía, bronquiectasias, edema</td></tr>
+<tr><td class="k">Frote pleural</td><td>Superficial, «cuero»; ambas fases; no cambia con la tos; <b>desaparece en apnea</b></td><td>Pleuras inflamadas que rozan</td><td>Pleuritis seca (se va al aparecer derrame)</td></tr>
+<tr><td class="k">Estridor / cornaje</td><td>Audible a distancia, inspiratorio</td><td>Obstrucción alta</td><td>Cuerpo extraño, laringitis</td></tr>
+</table>
+<div class="dos">
+<table>
+<tr><th>Voz («33»)</th><th>Qué se oye → dónde</th></tr>
+<tr><td class="k">Broncofonía</td><td>Voz resonante sin nitidez → condensación</td></tr>
+<tr><td class="k">Pectoriloquia (áfona)</td><td>La voz (o el cuchicheo) se entiende clara → condensación, caverna</td></tr>
+<tr><td class="k">Egofonía</td><td>Voz temblorosa, «de cabra» → borde superior del derrame</td></tr>
+</table>
+<div class="box ojo"><span class="t">Ojo con los nombres</span>Merlín dice «crepitantes = secos, subcrepitantes = húmedos», al revés de Argente. Para Argente, <b>secos = continuos</b> (sibilancias y roncus) y <b>húmedos = discontinuos</b> (crepitantes finos y subcrepitantes gruesos). Respondé con Argente.</div>
+</div>
+
+<!-- 10 INSUF RESP -->
+<h2><span class="num">10</span>Insuficiencia respiratoria</h2>
+<div class="chips"><span class="chip">Bolilla 18</span><span class="chip gris">Ortega pp. 95–100 · Argente cap. 37</span></div>
+<div class="box def"><span class="t">Definición (Ortega)</span>Síndrome en el que el sistema respiratorio no mantiene el intercambio gaseoso que el organismo necesita: <b>PaO₂ &lt; 60 mmHg, con o sin PaCO₂ &gt; 45 mmHg</b>, respirando aire ambiente a nivel del mar, sin cortocircuito intracardíaco ni compensación de una alcalosis metabólica.</div>
+<div class="box logica"><span class="t">Por qué hay dos tipos</span>El pulmón tiene dos tareas: <b>meter O₂</b> (oxigenación) y <b>sacar CO₂</b> (ventilación). Si falla la oxigenación → hipoxemia (<b>tipo I</b>). Si falla la «bomba» ventilatoria → se acumula CO₂ (<b>tipo II, hipercápnica</b>). El gradiente A-a y la respuesta al O₂ separan los mecanismos.</div>
+<div class="lado ancho">
+<table>
+<tr><th>Clasificación</th><th></th></tr>
+<tr><td class="k">Por gases</td><td><b>Tipo I</b> (hipoxémica, parcial): PaO₂ &lt; 60 con PaCO₂ normal o baja (neumonía, edema, distrés, TEP) · <b>Tipo II</b> (hipercápnica, global, ventilatoria): PaO₂ &lt; 60 y PaCO₂ &gt; 45 (EPOC, sedantes, neuromusculares, pared)</td></tr>
+<tr><td class="k">Por tiempo</td><td><b>Aguda</b> (sin compensación: acidosis) · <b>crónica</b> (el riñón retiene bicarbonato) · <b>crónica agudizada</b> (EPOC con infección)</td></tr>
+<tr><td class="k">Gradiente A-a</td><td>Normal → causa extrapulmonar (hipoventilación, ↓ PO₂ inspirada) · elevado → enfermedad pulmonar</td></tr>
+</table>
+<figure><img src="b18_p24_0.jpg"><figcaption>Argente: <b>mecanismos de hipoxemia</b>, gradiente y respuesta al O₂.</figcaption></figure>
+</div>
+<table>
+<tr><th>Mecanismo</th><th>PaCO₂</th><th>Gradiente A-a</th><th>¿Mejora con O₂?</th><th>Ejemplo</th></tr>
+<tr><td class="k">↓ PO₂ inspirada</td><td>↓</td><td>Normal</td><td>Sí</td><td>Altura</td></tr>
+<tr><td class="k">Hipoventilación</td><td>↑</td><td>Normal</td><td>Sí</td><td>Sedantes, neuromusculares, cifoescoliosis</td></tr>
+<tr><td class="k">Difusión</td><td>↓</td><td>↑</td><td>Sí</td><td>Fibrosis (aparece en el ejercicio)</td></tr>
+<tr><td class="k">Shunt</td><td>↓ o N</td><td>↑</td><td><b>NO</b></td><td>Neumonía, edema, atelectasia</td></tr>
+<tr><td class="k">Alteración V/Q (la más frecuente)</td><td>↓ o N</td><td>↑</td><td>Sí</td><td>EPOC, asma, TEP</td></tr>
+</table>
+<div class="lado">
+<div>
+<p><b>Causas por nivel</b>: SNC (sedantes, opioides, ACV) · médula y nervio (Guillain-Barré) · neuromuscular (miastenia, botulismo) · pared y pleura (obesidad, cifoescoliosis, tórax inestable, derrame, neumotórax) · vía aérea (obstrucción alta, asma, EPOC) · parénquima (neumonía, intersticiales, distrés) · cardiovascular (edema pulmonar, TEP).</p>
+<p><b>Clínica</b>: hipoxemia → disnea, taquipnea, <b>cianosis central</b>, taquicardia, agitación, confusión · hipercapnia → cefalea, sudoración, somnolencia, <b>asterixis (flapping)</b>, vasodilatación, coma (narcosis) · fatiga muscular → tiraje, accesorios, respiración paradójica · crónica → poliglobulia, acropaquia, cor pulmonale.</p>
+<p><b>Diagnóstico</b>: <b>gasometría arterial</b> (imprescindible; prueba de Allen antes de punzar la radial) · oximetría (SatO₂ 90 % ≈ PaO₂ 60) · Rx y estudios de la causa.</p>
+</div>
+<figure class="alto"><img src="b18_p25_3.jpg"><figcaption><b>Asterixis</b> («flapping»): hipercapnia (también encefalopatía hepática).</figcaption></figure>
+</div>
+<div class="box ojo"><span class="t">Por qué el shunt no mejora con O₂</span>La sangre pasa por alvéolos sin ventilación y nunca se expone al oxígeno agregado. Las unidades con V/Q baja sí mejoran.</div>
+
+<!-- ===================================== CARDIO -->
+<span class="bloque">Cardiovascular</span>
+
+<!-- 11 PULSO ARTERIAL -->
+<h2><span class="num">11</span>Semiología del pulso arterial</h2>
+<div class="chips"><span class="chip">Bolilla 19 (y 3)</span><span class="chip gris">Ortega pp. 163–168 · Merlín · Argente cap. 29</span></div>
+<div class="box def"><span class="t">Definición</span>Onda de presión y expansión que se transmite a las arterias desde el ventrículo izquierdo en cada sístole, percibida al palpar una arteria superficial.</div>
+<div class="box logica"><span class="t">Por qué cambia la forma</span>El pulso refleja cómo eyecta el VI y cómo es la válvula aórtica. Si la válvula está estrecha, la onda sale <b>pequeña y lenta</b> (parvus et tardus). Si no cierra, el VI eyecta mucho volumen y la aorta se vacía hacia atrás: pulso <b>amplio y rápido</b> (magnus et celer).</div>
+<div class="manio"><span class="n">Técnica</span> Pulpejos de <b>índice, medio y anular</b> (nunca el pulgar), muñeca levemente flexionada, <b>comparando ambos lados</b>. Pulsos: temporal, carotídeo (de a uno), humeral, radial, femoral, poplíteo, tibial posterior y pedio. <span class="r">Se analiza <b>AFRATIPS</b> (figura del tema 1).</span></div>
+<table>
+<tr><th>Carácter</th><th>Normal</th><th>Alterado</th></tr>
+<tr><td class="k">Arteria</td><td>Lisa, blanda, recta, depresible</td><td>Dura, «en cuerda», «tráquea de pollo» (aterosclerosis, calcificación)</td></tr>
+<tr><td class="k">Frecuencia</td><td>60–100</td><td><b>Taquifigmia</b> (fiebre, anemia, hipertiroidismo, shock, intoxicaciones) · <b>bradifigmia</b> (atletas, bloqueos, <b>hipertensión endocraneana</b>, ictericia obstructiva, hipotiroidismo)</td></tr>
+<tr><td class="k">Ritmo</td><td>Regular (arritmia respiratoria fisiológica)</td><td>Irregular: fibrilación auricular, extrasístoles, bigeminado</td></tr>
+<tr><td class="k">Amplitud</td><td>Normal</td><td>Magnus (insuficiencia aórtica) · parvus (estenosis aórtica)</td></tr>
+<tr><td class="k">Tensión</td><td>Normal</td><td>Duro (HTA) · blando (hipotensión)</td></tr>
+<tr><td class="k">Igualdad</td><td>Ondas iguales</td><td>Alternante · paradójico</td></tr>
+<tr><td class="k">Forma</td><td>Ascenso rápido, descenso lento</td><td>Celer · tardus · bisferiens · dícroto</td></tr>
+<tr><td class="k">Simetría</td><td>Iguales</td><td>Asimetría: obstrucción arterial, disección</td></tr>
+</table>
+<div class="figs f4 bajo">
+<figure><img src="b19_p02_0.jpg"><figcaption><b>Taquicardia</b></figcaption></figure>
+<figure><img src="b19_p02_1.jpg"><figcaption><b>Bradicardia</b></figcaption></figure>
+<figure><img src="b19_p03_0.jpg"><figcaption><b>Arritmia respiratoria</b> (fisiológica)</figcaption></figure>
+<figure><img src="b19_p03_1.jpg"><figcaption><b>Bigeminado</b> (extrasístoles)</figcaption></figure>
+<figure><img src="b19_p03_2.jpg"><figcaption><b>Celer</b></figcaption></figure>
+<figure><img src="b19_p04_0.jpg"><figcaption><b>Parvus et tardus</b></figcaption></figure>
+<figure><img src="b19_p05_0.jpg"><figcaption><b>Paradójico</b></figcaption></figure>
+<figure><img src="b19_p05_1.jpg"><figcaption><b>Alternante</b></figcaption></figure>
+</div>
+<table>
+<tr><th>Pulso patológico</th><th>Cómo es</th><th>Pensar en</th></tr>
+<tr><td class="k">Saltón, Corrigan (magnus et celer)</td><td>Amplio, sube y cae rápido; «martillo de agua»</td><td>Insuficiencia aórtica</td></tr>
+<tr><td class="k">Parvus et tardus</td><td>Pequeño y lento en alcanzar el pico</td><td>Estenosis aórtica grave</td></tr>
+<tr><td class="k">Bisferiens</td><td>Doble onda en la sístole</td><td>Doble lesión aórtica</td></tr>
+<tr><td class="k">Paradójico (Kussmaul)</td><td>Disminuye <b>&gt; 10 mmHg en la inspiración</b></td><td>Taponamiento, pericarditis constrictiva, asma grave</td></tr>
+<tr><td class="k">Alternante (Traube)</td><td>Una onda fuerte y una débil con ritmo regular</td><td>Insuficiencia ventricular izquierda</td></tr>
+<tr><td class="k">Dícroto</td><td>Onda dícrota exagerada</td><td>Fiebre (tifoidea)</td></tr>
+</table>
+
+<!-- 12 PULSO VENOSO -->
+<h2><span class="num">12</span>Semiología del pulso venoso</h2>
+<div class="chips"><span class="chip">Bolilla 4</span><span class="chip gris">Ortega pp. 171–175 · Merlín · Argente cap. 29-4</span></div>
+<div class="box def"><span class="t">Definición</span>Oscilación visible de la columna de sangre de la <b>vena yugular interna</b>, que traduce los cambios de presión y volumen de la <b>aurícula derecha</b> durante el ciclo cardíaco.</div>
+<div class="box logica"><span class="t">Por qué se ve en el cuello</span>Las yugulares <b>no tienen válvulas</b> y están conectadas en línea recta con la aurícula derecha: lo que pasa en el corazón derecho se ve en el cuello. La <b>altura de la columna</b> dice la presión venosa; las <b>ondas</b>, el ciclo auricular. Si el corazón derecho no evacua la sangre (IC derecha, taponamiento), la columna sube: <b>ingurgitación yugular</b>.</div>
+<div class="figs f2"><figure class="alto"><img src="b04_p08_0.jpg"><figcaption><b>Ondas a, c, v y descensos x, y</b> del pulso venoso yugular.</figcaption></figure><figure class="alto"><img src="b04_p10_0.jpg"><figcaption>Cada onda con su momento del ciclo cardíaco.</figcaption></figure></div>
+<div class="manio"><span class="n">Técnica</span> Decúbito dorsal con la cabecera a <b>30–45°</b>, cabeza levemente rotada al lado opuesto, <b>luz tangencial</b>. Se mira la yugular interna (y externa). La altura del menisco sobre el <b>ángulo de Louis</b> estima la presión venosa (normal <b>8–12 cm H₂O</b>; si supera el plano de Lewis = hipertensión venosa).</div>
+<table>
+<tr><th>Onda</th><th>Qué es</th><th>Alteración</th></tr>
+<tr><td class="k">a</td><td>Contracción auricular (antes de R1)</td><td><b>Gigante</b>: estenosis tricuspídea, hipertensión pulmonar · <b>en cañón</b>: bloqueo AV completo · <b>ausente</b>: fibrilación auricular</td></tr>
+<tr><td class="k">c</td><td>Cierre de la tricúspide (poco visible)</td><td>—</td></tr>
+<tr><td class="k">x</td><td>Relajación auricular</td><td>Profundo en el taponamiento</td></tr>
+<tr><td class="k">v</td><td>Llenado auricular con la tricúspide cerrada</td><td><b>Gigante</b>: insuficiencia tricuspídea</td></tr>
+<tr><td class="k">y</td><td>Apertura de la tricúspide</td><td>Profundo y rápido en la pericarditis constrictiva</td></tr>
+</table>
+<div class="dos">
+<div class="manio"><span class="n">Reflujo hepatoyugular</span> Paciente a 45°, comprimir <b>firme y sostenido el hipocondrio derecho ~10 s</b>, respirando normal, mirando la yugular. <span class="r"><b>Positivo</b>: la yugular se ingurgita y se mantiene mientras dura la compresión → el corazón derecho no recibe el retorno aumentado (IC derecha; criterio mayor de Framingham).</span></div>
+<div class="manio"><span class="n">Signo de Kussmaul</span> Mirar la yugular en la inspiración: normalmente se colapsa. <span class="r"><b>Positivo</b>: se ingurgita en la inspiración → pericarditis constrictiva, taponamiento.</span></div>
+</div>
+<table>
+<tr><th></th><th>Pulso venoso (yugular)</th><th>Pulso arterial (carotídeo)</th></tr>
+<tr><td class="k">Palpación</td><td>No se palpa</td><td>Se palpa</td></tr>
+<tr><td class="k">Ondas</td><td>2–3 por latido, ondulante</td><td>1, brusca</td></tr>
+<tr><td class="k">Posición y respiración</td><td>Baja al sentar y en la inspiración</td><td>No cambia</td></tr>
+<tr><td class="k">Compresión de la base del cuello</td><td>Desaparece</td><td>No se modifica</td></tr>
+</table>
+<p class="pie">Presión venosa periférica (Ortega): <b>Von Recklinghausen</b> — un brazo sobre el abdomen y otro en el plano de la cama; ambas venas ingurgitadas = presión aumentada; ambas colapsadas = disminuida.</p>
+<div class="box oral"><span class="t">Para el oral</span><p>«El pulso venoso refleja la aurícula derecha y se mira en la yugular interna con el paciente a 30–45 grados, la cabeza rotada y luz tangencial. Evalúo la presión venosa por la altura de la columna, normal 8 a 12 cm de agua, y las ondas: a, contracción auricular, gigante en la estenosis tricuspídea, en cañón en el bloqueo completo y ausente en la fibrilación; v, gigante en la insuficiencia tricuspídea. Hago el reflujo hepatoyugular, positivo en la IC derecha, y busco el signo de Kussmaul. Lo diferencio del carotídeo porque no se palpa, tiene varias ondas y cambia con la posición y la respiración.»</p></div>

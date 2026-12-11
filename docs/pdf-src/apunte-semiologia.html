@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Apunte de Semiología · Primera y segunda era</title>
+<!-- Las figuras salen de las bolillas (carpeta privada, no se sube al repo) -->
+<base href="../../bolillas%20teoria/_img/">
+<style>
+@page { size: A4; margin: 11mm 11mm 13mm 11mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 9pt; line-height: 1.34; color: #1d1f24; margin: 0; }
+b, strong { font-weight: 700; }
+h1 { font-size: 21pt; color: #a51c30; text-align: center; margin: 0 0 1mm; letter-spacing: .5px; }
+.sub { text-align: center; color: #333; margin: 0 0 1mm; font-size: 10pt; }
+.fuentes { text-align: center; color: #555; font-size: 8pt; margin: 0 0 3mm; }
+.era { background: #a51c30; color: #fff; border-radius: 2mm; padding: 2mm 3mm; margin: 0 0 2mm; break-after: avoid; }
+.era b { font-size: 14pt; display: block; letter-spacing: .4px; }
+.era span { font-size: 8.6pt; opacity: .95; }
+.bloque { font-size: 12pt; color: #fff; background: #5b6170; border-radius: 1.5mm; padding: 1mm 2.5mm; margin: 3mm 0 2mm; break-after: avoid; display: block; }
+h2 { font-size: 14pt; color: #a51c30; margin: 4mm 0 1.2mm; break-after: avoid; border-bottom: 1.5px solid #e2c3c8; padding-bottom: .6mm; }
+h2 .num { display: inline-block; background: #a51c30; color: #fff; border-radius: 50%; width: 7mm; height: 7mm; line-height: 7mm; text-align: center; font-size: 10.5pt; margin-right: 1.5mm; vertical-align: 1px; }
+h3 { font-size: 10.6pt; color: #7a1222; margin: 2.6mm 0 .9mm; break-after: avoid; }
+h4 { font-size: 9.4pt; margin: 1.8mm 0 .6mm; color: #222; break-after: avoid; }
+p { margin: .8mm 0 1.2mm; }
+ul, ol { margin: .5mm 0 1.2mm; padding-left: 5mm; }
+li { margin: .3mm 0; }
+.chips { margin: 0 0 1.3mm; break-after: avoid; }
+.chip { display: inline-block; border: 1px solid #a51c30; color: #a51c30; border-radius: 9px; padding: 0 2mm; font-size: 7.8pt; font-weight: 700; margin-right: 1mm; }
+.chip.gris { border-color: #888; color: #666; }
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; font-size: 8.5pt; break-inside: auto; }
+tr { break-inside: avoid; }
+th { background: #b3202f; color: #fff; text-align: left; padding: 1mm 1.5mm; font-weight: 700; }
+td { border: 1px solid #c9c9cf; padding: .8mm 1.5mm; vertical-align: top; }
+tr:nth-child(even) td { background: #f6f3f4; }
+td.k { font-weight: 700; width: 1%; min-width: 22mm; }
+.box { border-radius: 2mm; padding: 1.6mm 2.4mm; margin: 1.5mm 0 2.2mm; break-inside: avoid; }
+.box .t { font-weight: 800; margin-bottom: .5mm; display: block; }
+.box.def { break-before: avoid; }
+.logica { background: #eef6ee; border: 1.3px solid #3f7d4f; } .logica .t { color: #2f6b3f; }
+.oral { background: #eef3fb; border: 1.3px solid #2f5d9e; } .oral .t { color: #234a82; } .oral p { font-style: italic; }
+.ojo { background: #fff6dc; border: 1.3px solid #c79a12; } .ojo .t { color: #8a6500; }
+.def { background: #fbeef0; border-left: 4px solid #a51c30; border-radius: 0 2mm 2mm 0; }
+.star { color: #c47f00; font-weight: 800; }
+.manio { border: 1px solid #c9c9cf; border-radius: 2mm; padding: 1.2mm 2mm; margin: 1.2mm 0; break-inside: avoid; }
+.manio .n { font-weight: 800; color: #7a1222; }
+.manio .r { display: block; margin-top: .4mm; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm; }
+.tres { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2mm; }
+.salto { break-before: page; }
+.nobreak { break-inside: avoid; }
+.pie { font-size: 7.8pt; color: #555; }
+/* figuras de las bolillas */
+.figs { display: grid; gap: 2mm; margin: 1.2mm 0 2mm; break-inside: avoid; align-items: end; }
+.f2 { grid-template-columns: repeat(2, 1fr); } .f3 { grid-template-columns: repeat(3, 1fr); }
+.f4 { grid-template-columns: repeat(4, 1fr); } .f5 { grid-template-columns: repeat(5, 1fr); } .f6 { grid-template-columns: repeat(6, 1fr); }
+figure { margin: 0; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 36mm; object-fit: contain; border: 1px solid #ddd; border-radius: 1mm; background: #fff; }
+.alto img { max-height: 52mm; } .bajo img { max-height: 25mm; } .muyalto img { max-height: 78mm; }
+figcaption { font-size: 7.3pt; color: #444; line-height: 1.2; margin-top: .5mm; }
+figcaption b { color: #7a1222; }
+.lado { display: grid; grid-template-columns: 1fr 44mm; gap: 3mm; align-items: start; }
+.lado.ancho { grid-template-columns: 1fr 62mm; }
+.indice { columns: 2; column-gap: 6mm; font-size: 8.6pt; margin: 1mm 0 2mm; }
+.indice div { break-inside: avoid; margin: 0 0 .5mm; }
+.indice .g { font-weight: 800; color: #a51c30; margin-top: 1.2mm; }
+.leyenda { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; margin: 2mm 0; }
+.leyenda .box { margin: 0; font-size: 8pt; }
+</style>
+</head>
+<body>
+
+<h1>Apunte de Semiología</h1>
+<p class="sub"><b>Primera era</b> (semiología general, respiratorio, cardiovascular) · <b>Segunda era</b> (digestivo, renal, neurológico)</p>
+<p class="fuentes">Fuente principal: las <b>bolillas de teoría</b> (las figuras salen de ellas) · completado con el <b>apunte de Ortega</b> y el <b>Instituto Merlín</b> · verificado con <b>Argente-Álvarez</b>.<br>Cada tema sigue el mismo orden: <b>definición → clasificación → mecanismo → causas → clínica → examen físico → diagnóstico</b>. Las maniobras dicen <b>cómo se hacen, qué evalúan y cómo se interpretan</b>.</p>
+
+<div class="leyenda">
+  <div class="box def"><span class="t">Definición</span>Lo primero que decís en el oral.</div>
+  <div class="box logica"><span class="t">Por qué pasa</span>El mecanismo: para entender, no memorizar.</div>
+  <div class="box ojo"><span class="t">Ojo / ★ Ortega</span>Trampas, diferencias entre fuentes y lo que Ortega marcó como pregunta de examen.</div>
+  <div class="box oral"><span class="t">Para el oral</span>El tema contado en voz alta, en orden.</div>
+</div>
+
+<div class="indice">
+  <div class="g">PRIMERA ERA · Semiología general</div>
+  <div>1. Toma de los signos vitales (y la TA)</div>
+  <div>2. Cráneo, ojos, oído, nariz y boca</div>
+  <div>3. Cuello y glándula tiroides</div>
+  <div>4. Tejido celular subcutáneo y ganglios linfáticos</div>
+  <div>5. Exploración de las articulaciones (SOMA)</div>
+  <div>6. Síndrome anémico e índices hematimétricos</div>
+  <div class="g">PRIMERA ERA · Respiratorio</div>
+  <div>7. Hemoptisis</div>
+  <div>8. Exploración física del tórax</div>
+  <div>9. Ruidos respiratorios y agregados</div>
+  <div>10. Insuficiencia respiratoria</div>
+  <div class="g">PRIMERA ERA · Cardiovascular</div>
+  <div>11. Pulso arterial</div>
+  <div>12. Pulso venoso</div>
+  <div class="g">SEGUNDA ERA · Digestivo</div>
+  <div>13. Exploración del abdomen</div>
+  <div>14. Pared abdominal: puntos dolorosos y hernias</div>
+  <div>15. Hígado · 16. Bazo · 17. Intestino</div>
+  <div>18. Síntomas digestivos altos y dolor abdominal agudo</div>
+  <div>19. Vómitos · 20. Constipación</div>
+  <div>21. Ictericia (desarrollada)</div>
+  <div>22. Hipertensión portal · 23. Ascitis · 24. Líquido ascítico</div>
+  <div>25. Hemorragia digestiva alta y baja</div>
+  <div class="g">SEGUNDA ERA · Renal</div>
+  <div>26. Análisis de orina · 27. ITU altas y bajas · 28. Edema</div>
+  <div class="g">SEGUNDA ERA · Neurológico</div>
+  <div>29. Sensibilidad superficial · 30. Profunda y combinada</div>
+  <div>31. Líquido cefalorraquídeo</div>
+  <div>32. Reflejos profundos y superficiales (con figuras)</div>
+</div>
+
+<!-- ===================================================== PRIMERA ERA -->
+<div class="era"><b>PRIMERA ERA</b><span>Semiología general · Respiratorio · Cardiovascular</span></div>
+<span class="bloque">Semiología general</span>
+
+<!-- 1 SIGNOS VITALES -->
+<h2><span class="num">1</span>Toma de los signos vitales</h2>
+<div class="chips"><span class="chip">Bolilla 12</span><span class="chip gris">Ortega p. 21 · Merlín · Argente cap. 9 y 11</span></div>
+<div class="box def"><span class="t">Definición</span>Parámetros fisiológicos objetivos, medibles, de cuya integridad depende la vida. Reflejan el estado de los sistemas cardiovascular, respiratorio, neurológico y termorregulador y detectan alteraciones en forma precoz. Son cuatro clásicos — <b>frecuencia cardíaca (pulso), presión arterial, frecuencia respiratoria y temperatura</b> — y se suma la <b>saturación de O₂</b>.</div>
+
+<div class="lado ancho">
+<div>
+<table>
+<tr><th>Signo</th><th>Normal (adulto)</th><th>Alteraciones</th></tr>
+<tr><td class="k">FC / pulso</td><td>60–100 lpm</td><td>Taquicardia &gt; 100 · bradicardia &lt; 60 (en el pulso: taquifigmia / bradifigmia)</td></tr>
+<tr><td class="k">PA</td><td>≈ 120/80 mmHg (normal &lt; 130/85)</td><td>Limítrofe 130–139/85–89 · HTA ≥ 140/90 · hipotensión</td></tr>
+<tr><td class="k">FR</td><td>12–20 rpm</td><td>Taquipnea &gt; 20 · bradipnea &lt; 12 · apnea</td></tr>
+<tr><td class="k">Temperatura</td><td>36–37,5 °C (axilar)</td><td>Febrícula · fiebre ≥ 38 °C · hipertermia · hipotermia &lt; 35 °C</td></tr>
+<tr><td class="k">SatO₂</td><td>95–100 %</td><td>&lt; 90 %: hipoxemia importante → gases en sangre</td></tr>
+</table>
+<div class="box logica"><span class="t">Por qué la PA y los ruidos de Korotkoff</span>PA = gasto cardíaco × resistencia periférica. La sistólica depende de la fuerza de eyección y de la distensibilidad arterial; la diastólica, de la resistencia periférica. Al desinflar el manguito la sangre pasa turbulenta por la arteria parcialmente comprimida: eso se oye (Korotkoff). Primer ruido = sistólica; cuando la arteria queda libre el flujo vuelve a ser laminar y los ruidos desaparecen = diastólica.</div>
+</div>
+<figure class="muyalto"><img src="b12_p02_0.jpg"><figcaption><b>AFRATIPS</b>: qué se evalúa en el pulso (bolilla 12).</figcaption></figure>
+</div>
+
+<h3>Cómo se toma cada uno (secuencia de examen: T → pulso → FR → PA → SatO₂)</h3>
+<div class="dos">
+<div class="manio"><span class="n">Pulso / frecuencia cardíaca</span> Palpar una arteria periférica (radial, la más usada; carotídea, braquial, femoral, pedia) con <b>índice y medio, nunca el pulgar</b> (tiene pulso propio). Contar 30 s × 2 si es regular, 60 s si es irregular. Evaluar <b>AFRATIPS</b>: anatomía de la arteria, frecuencia, ritmo, amplitud, tensión, igualdad, forma y simetría. <span class="r">Si es irregular, contar auscultando el corazón: en la fibrilación auricular hay <b>déficit de pulso</b>.</span></div>
+<div class="manio"><span class="n">Presión arterial (método auscultatorio)</span> Paciente <b>sentado, 5 min de reposo</b>, espalda apoyada, piernas sin cruzar, brazo descubierto <b>a la altura del corazón</b>; sin café, mate ni tabaco 30 min antes. Manguito adecuado <b>2–3 cm sobre el pliegue del codo</b>. <span class="r">1) Palpar la radial/braquial e inflar hasta que desaparezca el pulso (estima la sistólica y evita el agujero auscultatorio). 2) Membrana sobre la braquial e inflar <b>20–30 mmHg por encima</b>. 3) Desinflar <b>2–3 mmHg/s</b>. 4) <b>Korotkoff I = sistólica · fase V (desaparición) = diastólica</b>. La primera vez, ambos brazos (diferencia &gt; 15–20 mmHg es patológica); 2–3 tomas y promediar.</span></div>
+<div class="manio"><span class="n">Hipotensión ortostática</span> Medir acostado y luego de pie: es positiva si al pararse la sistólica cae <b>≥ 20 mmHg</b> o la diastólica <b>≥ 10 mmHg</b>. Evalúa la volemia (hemorragia, deshidratación) y la disautonomía.</div>
+<div class="manio"><span class="n">Frecuencia respiratoria</span> Mirar el tórax o el abdomen y contar <b>1 minuto sin avisarle</b> (si sabe, la modifica): disimular como si se siguiera tomando el pulso. Evaluar además ritmo, profundidad y trabajo respiratorio: <b>músculos accesorios, tiraje, aleteo nasal</b>. Patrones: Cheyne-Stokes, Kussmaul, Biot (ver tórax).</div>
+<div class="manio"><span class="n">Temperatura</span> Axilar (la más usada, axila seca, la más baja), oral, <b>rectal (la más confiable, ≈ +0,5 °C)</b>, timpánica. Termómetro digital: esperar el registro completo. Alteraciones: febrícula, fiebre, hipertermia, hipotermia.</div>
+<div class="manio"><span class="n">Saturación de O₂</span> Oxímetro de pulso en un dedo (o lóbulo de la oreja); esperar una lectura estable. Errores: <b>mala perfusión, frío, movimiento, esmalte de uñas</b>, hipoperfusión.</div>
+</div>
+<div class="box ojo"><span class="t">Ojo</span><b>Agujero auscultatorio</b>: los ruidos desaparecen y reaparecen (hipertensos, estenosis aórtica); si no palpaste antes la sistólica, la subestimás. Si los ruidos no desaparecen nunca, la diastólica se toma en la fase IV. La FR normal es 12–20 en la bolilla; Argente da 12–24 (promedio 18). Los signos vitales detectan síndrome febril, disneico, shock, sepsis, insuficiencia respiratoria y emergencias hemodinámicas.</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«Los signos vitales son parámetros objetivos y medibles de cuya integridad depende la vida: pulso, presión arterial, frecuencia respiratoria, temperatura y saturación. La presión la tomo con el paciente sentado cinco minutos, el brazo a la altura del corazón y el manguito dos a tres centímetros sobre el codo: primero palpo e inflo hasta que desaparece el pulso, después ausculto la braquial, inflo 20–30 mmHg por encima y desinflo de a 2–3 por segundo; el primer ruido de Korotkoff es la sistólica y la desaparición, la diastólica.»</p></div>
+
+<!-- 2 CABEZA -->
+<h2><span class="num">2</span>Cráneo, ojos, oído, nariz y boca</h2>
+<div class="chips"><span class="chip">Bolilla 17</span><span class="chip gris">Califano cap. 2 · Argente cap. 25</span></div>
+<div class="box def"><span class="t">Qué es</span>Se examina como cualquier región, con <b>inspección, palpación, percusión y auscultación</b>, estructura por estructura, comparando ambos lados. Empieza por el aspecto global: hábito y facies.</div>
+<table>
+<tr><th>Región</th><th>Qué se evalúa y cómo</th><th>Qué significa</th></tr>
+<tr><td class="k">Cráneo y facies</td><td>Forma: <b>dolicocefalia</b> (alargada, longilíneos) / <b>braquicefalia</b> (corta, brevilíneos); suturas, deformidades. <b>Facies</b>: rasgos, color y forma de la cara.</td><td>Parálisis facial periférica (toda la hemicara, signo de Bell y de Negro) vs central (solo el cuadrante inferior contralateral) · parkinsoniana (amímica, «jugador de póker») · hipertiroidea (exoftalmos, mirada brillante) · hipotiroidea (abotagada, <b>signo de Levi</b>: cae la cola de las cejas) · acromegálica (prognatismo, macroglosia) · mitral (pómulos rubicundos, labios cianóticos) · cushingoide (luna llena)</td></tr>
+<tr><td class="k">Ojos</td><td><b>Agudeza visual</b>: Snellen (lejos), Jaeger (cerca) · <b>colores</b>: Ishihara · <b>campos</b>: por confrontación · <b>motilidad extrínseca</b> (III, IV, VI): seguir el dedo dibujando una «H» · <b>pupilas</b>: forma, simetría, tamaño · reflejos <b>fotomotor, consensual y de acomodación</b> · <b>fondo de ojo</b></td><td>Isocoria 2–4 mm · midriasis &gt; 4 · miosis &lt; 2 · estrabismo, diplopía, nistagmo · <b>edema de papila = hipertensión endocraneana</b> · amaurosis = ceguera total</td></tr>
+<tr><td class="k">Oído (VIII)</td><td><b>Weber</b>: diapasón en el vértex · <b>Rinne</b>: compara vía ósea (mastoides) con aérea · <b>Schwabach</b>: duración de la percepción ósea · rama vestibular: vértigo, prueba de los índices, <b>Unterberger</b> (marchar en el lugar con ojos cerrados)</td><td>Weber lateraliza al lado <b>enfermo = conducción</b>; al <b>sano = percepción</b> · Rinne (+) normal (aérea &gt; ósea) · en los índices y el Unterberger se desvía hacia el laberinto afectado</td></tr>
+<tr><td class="k">Nariz (I)</td><td>Olfato: ocluir una narina y presentar sustancias no irritantes (café, menta) · forma externa</td><td>Anosmia, hiposmia, cacosmia · nariz en silla de montar (sífilis congénita) · aleteo nasal (disnea grave)</td></tr>
+<tr><td class="k">Boca</td><td>Mucosa (hidratación, color, higiene, candidiasis, queilitis) · lengua: sacarla · gusto · velo: decir «A» · reflejo nauseoso · dentadura</td><td><b>XII</b>: la lengua se desvía <b>hacia el lado de la lesión</b> (atrofia, fasciculaciones) · gusto 2/3 anteriores VII, 1/3 posterior IX · <b>X</b>: la úvula se desvía <b>al lado sano</b> · diastemas (acromegalia), dientes en destornillador (sífilis)</td></tr>
+</table>
+<div class="dos">
+<div>
+<h4>Puntos y maniobras de la cara (Califano)</h4>
+<table>
+<tr><th>Maniobra</th><th>Positiva</th></tr>
+<tr><td class="k">Punto sinomaxilar / frontal</td><td>Dolor desproporcionado a la presión, comparando lados: sinusitis</td></tr>
+<tr><td class="k">Punto preauricular (trago)</td><td>Dolor: otitis</td></tr>
+<tr><td class="k">Tensión endoocular</td><td>Ojos cerrados mirando abajo, deprimir con ambos índices: muy duro = glaucoma</td></tr>
+<tr><td class="k">Stenon · Wharton</td><td>Palpación bimanual (índice adentro, pulgar afuera): cálculo salival</td></tr>
+<tr><td class="k">Arteria temporal</td><td>Dura, dolorosa, sin pulso: arteritis</td></tr>
+</table>
+</div>
+<figure class="alto"><img src="b15_p02_0.jpg"><figcaption><b>Diapasón</b>: Weber en el vértex y Rinne (mastoides → frente al conducto).</figcaption></figure>
+</div>
+
+<!-- 3 CUELLO Y TIROIDES -->
+<h2><span class="num">3</span>Cuello y glándula tiroides</h2>
+<div class="chips"><span class="chip">Bolilla 5</span><span class="chip gris">Ortega pp. 323–325 · Califano cap. 2</span></div>
+<div class="box def"><span class="t">Anatomía y concepto</span>La tiroides tiene dos lóbulos unidos por un istmo, a ambos lados del cartílago tiroides. Normalmente <b>no se ve ni se palpa</b>; si se agranda es un <b>bocio</b> (difuso o nodular).</div>
+<div class="box logica"><span class="t">Por qué se palpa haciendo tragar</span>La tiroides está unida a la laringe y <b>asciende con la deglución</b>: así se la reconoce y se la diferencia de un ganglio, que no se mueve al tragar (sí se mueve el quiste tirogloso, en la línea media).</div>
+<div class="dos">
+<div>
+<h4>Inspección (paciente sentado, cuello en hiperextensión, médico de frente)</h4>
+<ul>
+<li>Planos anterior, posterior y laterales; región submandibular (restos del conducto tirogloso).</li>
+<li>Tráquea en la línea media y su relación con los ECM.</li>
+<li>Pulso carotídeo e <b>ingurgitación yugular</b>.</li>
+<li>Asimetrías del istmo o los lóbulos, adenopatías laterales; latidos arteriales visibles (hiperfunción).</li>
+<li><b>Signo de Pemberton</b>: al levantar ambos brazos se ingurgitan las yugulares (bocio que ocluye el estrecho torácico superior).</li>
+</ul>
+<h4>Auscultación</h4>
+<p>En el <b>Graves-Basedow</b> el hiperflujo da <b>soplo y frémito</b> sobre la glándula.</p>
+</div>
+<div>
+<div class="manio"><span class="n">De Quervain (abordaje posterior)</span> Médico detrás del paciente; ambas manos rodean el cuello, <b>pulgares en la nuca</b> y los demás dedos sobre los lóbulos; se palpa <b>mientras el paciente traga</b>.</div>
+<div class="manio"><span class="n">Lahey (anterolateral)</span> Con el pulgar de una mano se <b>desplaza la tráquea</b> hacia el lado opuesto y con la otra se palpa el lóbulo que queda expuesto.</div>
+<div class="manio"><span class="n">Crile (monomanual)</span> Pulgar y demás dedos de una mano palpan un lóbulo mientras el paciente <b>deglute</b>.</div>
+<p class="pie">El apunte de Ortega nombra solo el abordaje de cada una; la técnica es la de la bolilla y Califano.</p>
+</div>
+</div>
+<div class="dos">
+<table>
+<tr><th>Consistencia</th><th>Pensar en</th></tr>
+<tr><td class="k">Blanda</td><td>Bocio simple, Graves-Basedow</td></tr>
+<tr><td class="k">Semidura</td><td>Bocio nodular, Hashimoto</td></tr>
+<tr><td class="k">Dura o pétrea</td><td>Cáncer, calcificaciones, tiroiditis de Riedel</td></tr>
+<tr><td class="k">Dolorosa</td><td>Tiroiditis aguda o subaguda (De Quervain), hemorragia de un nódulo</td></tr>
+<tr><td class="k">Craqueo traqueal</td><td>Normal; si desaparece: prolongación retrotraqueal</td></tr>
+</table>
+<table>
+<tr><th>Grado (OMS)</th><th>Bocio</th></tr>
+<tr><td class="k">0</td><td>No hay bocio</td></tr>
+<tr><td class="k">1a</td><td>Palpable, no visible</td></tr>
+<tr><td class="k">1b</td><td>Palpable y visible solo con el cuello en extensión</td></tr>
+<tr><td class="k">2</td><td>Visible con el cuello en posición normal</td></tr>
+<tr><td class="k">3</td><td>Voluminoso, se reconoce a distancia</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Estigmas</th><th>Hipertiroidismo</th><th>Hipotiroidismo</th></tr>
+<tr><td class="k">Signos</td><td><b>Plummer</b>: no se incorpora del decúbito sin apoyar las manos (debilidad proximal) · <b>Graefe</b>: el párpado no sigue al ojo al mirar abajo · <b>Stellwag</b>: parpadeo infrecuente · exoftalmos, mixedema pretibial</td><td>Facies abotagada, macroglosia con marcas dentarias · <b>Levi</b>: pierde la cola de las cejas · <b>rodete miotónico</b> al pellizcar un músculo · piel fría, seca, rugosa, amarillenta en palmas (carotenos)</td></tr>
+</table>
+<div class="box oral"><span class="t">Para el oral</span><p>«Inspecciono con el cuello en leve hiperextensión pidiéndole que trague, porque la tiroides asciende con la deglución. La palpo por detrás con la maniobra de De Quervain, pulgares en la nuca y dedos sobre los lóbulos, o por delante con Lahey o Crile desplazando la tráquea; describo forma, tamaño, consistencia, superficie, movilidad y dolor, y ausculto buscando soplo, que indica hiperfunción como en el Graves.»</p></div>
+
+<!-- 4 TCS Y GANGLIOS -->
+<h2><span class="num">4</span>Tejido celular subcutáneo y ganglios linfáticos</h2>
+<div class="chips"><span class="chip">Bolillas 4 y 16</span><span class="chip gris">Ortega pp. 54–56 · Argente cap. 20 y 22</span></div>
+<div class="lado ancho">
+<div>
+<div class="box def"><span class="t">Definición</span><b>TCS (hipodermis)</b>: capa debajo de la dermis, de tejido adiposo y conectivo, con vasos, linfáticos y nervios. Funciones: reserva energética, aislamiento térmico, amortiguación y protección. <b>Partes blandas</b>: todos los tejidos no óseos (piel, TCS, músculo, fascia, vasos, nervios, linfáticos).</div>
+<p><b>Distribución de la grasa</b>: <b>ginecoide</b> (caderas, glúteos, muslos: «pera», menor riesgo cardiovascular) vs <b>androide</b> (abdominal, visceral: «manzana»; síndrome metabólico, diabetes, enfermedad cardiovascular).</p>
+<p><b>Examen del TCS</b> — inspección: aumento de volumen, edema, tumefacciones, lipomas, lesiones · palpación: grosor, sensibilidad, temperatura, nódulos, consistencia; <b>signo de Godet</b> (presionar unos segundos: si queda la fóvea, hay edema); <b>enfisema subcutáneo</b> (crepitación «como pisar nieve»).</p>
+</div>
+<figure><img src="b04_p02_0.jpg"><figcaption>Tipo <b>androide</b> («manzana») y <b>ginecoide</b> («pera»).</figcaption></figure>
+</div>
+<div class="box logica"><span class="t">Por qué un ganglio duele o se endurece</span>El ganglio filtra la linfa y monta la respuesta inmune (linfocitos, macrófagos). Si se distiende rápido la cápsula (infección), <b>duele</b>. Si un proceso la rompe e infiltra (neoplasia), queda <b>duro, indoloro y fijo</b>.</div>
+<div class="dos">
+<div>
+<div class="manio"><span class="n">Técnica de palpación</span> Paciente sentado, examinador detrás (o adelante). <b>Pulpejos de índice, medio y anular</b>, movimientos <b>suaves y circulares, comparando ambos lados</b>. Flexionar la cabeza hacia el lado que se palpa (relaja los músculos). <b>Valsalva</b> para los supraclaviculares.</div>
+<p><b>Grupos</b>: cabeza y cuello (occipitales, retroauriculares, preauriculares, submandibulares, submentonianos, cervicales superficiales y profundos, <b>supraclaviculares</b>) · miembro superior (axilares, <b>epitrocleares</b>: si se palpan suelen ser patológicos) · miembro inferior (inguinales superficiales y profundos).</p>
+<p><b>De cada ganglio describir</b>: tamaño, consistencia, movilidad, sensibilidad, número, localización (y la piel). Normal: ovoide, 0,5–1 cm (inguinales hasta 2), blando, móvil, indoloro.</p>
+</div>
+<figure class="alto"><img src="b16_p04_0.jpg"><figcaption>Ganglio <b>inflamatorio</b> vs <b>metastásico</b> (bolilla 16).</figcaption></figure>
+</div>
+<table>
+<tr><th></th><th>Inflamatorio (reactivo)</th><th>Neoplásico</th></tr>
+<tr><td class="k">Dolor</td><td>Doloroso</td><td>Indoloro</td></tr>
+<tr><td class="k">Consistencia</td><td>Blando o elástico</td><td>Duro, <b>pétreo</b> (metástasis) · gomoso, «goma de borrar» (linfoma)</td></tr>
+<tr><td class="k">Movilidad</td><td>Móvil</td><td>Fijo, adherido entre sí, a la piel o a planos profundos</td></tr>
+<tr><td class="k">Crecimiento</td><td>Rápido</td><td>Progresivo</td></tr>
+<tr><td class="k">Contexto</td><td>Infección en su territorio (faringitis, dental, piel); jóvenes</td><td>Linfoma, metástasis; &gt; 40–50 años, pérdida de peso</td></tr>
+</table>
+<div class="box ojo"><span class="t">★ Ortega</span><b>Ganglio de Virchow</b> (supraclavicular izquierdo, signo de Troisier): metástasis de un cáncer abdominal o pelviano (gástrico), porque el conducto torácico desemboca en la región supraclavicular izquierda. Adenopatías + esplenomegalia → mononucleosis, linfoma, leucemia: <b>siempre buscar hígado y bazo</b>.</div>
+
+<!-- 5 SOMA -->
+<h2><span class="num">5</span>Exploración de las articulaciones (SOMA)</h2>
+<div class="chips"><span class="chip">Bolilla 8</span><span class="chip gris">Ortega pp. 57–63 · Argente cap. 23</span></div>
+<div class="box def"><span class="t">Definición</span>Evaluación clínica sistemática de las articulaciones para identificar alteraciones <b>inflamatorias, mecánicas o degenerativas</b>: detectar dolor, inflamación o deformidad, evaluar la movilidad y diferenciar <b>patología articular de periarticular</b>.</div>
+<div class="dos">
+<div>
+<h4>Secuencia (clave para el oral)</h4>
+<ol>
+<li><b>Inspección</b>, siempre comparando: tumefacción, eritema, deformidades, asimetría, atrofia muscular, posición antálgica.</li>
+<li><b>Palpación</b>: temperatura (↑ en inflamación), dolor localizado, consistencia, derrame (fluctuación = líquido), crepitación.</li>
+<li><b>Movilidad activa</b> (la hace el paciente: dolor + función) y <b>pasiva</b> (la hace el médico: limitación mecánica).</li>
+<li><b>Maniobras específicas</b> de cada articulación.</li>
+</ol>
+<div class="box logica"><span class="t">Por qué activa vs pasiva</span>Activa perdida con pasiva conservada = causa <b>neurológica</b> (paresia) o <b>rotura tendinosa</b>. Ambas limitadas = causa <b>articular</b>.</div>
+</div>
+<div>
+<table>
+<tr><th></th><th>Dolor inflamatorio</th><th>Dolor mecánico</th></tr>
+<tr><td class="k">Rigidez</td><td>Matinal &gt; 30 min</td><td>Breve</td></tr>
+<tr><td class="k">Movimiento</td><td>Mejora</td><td>Empeora (mejora con reposo)</td></tr>
+<tr><td class="k">Signos</td><td>Calor, tumefacción</td><td>Sin signos inflamatorios</td></tr>
+</table>
+<p><b>Diagnóstico sindrómico</b>: síndrome articular inflamatorio · degenerativo · periarticular.</p>
+</div>
+</div>
+<table>
+<tr><th>Región</th><th>Maniobra: cómo se hace</th><th>Positiva → qué evalúa</th></tr>
+<tr><td class="k">Columna cervical</td><td><b>Spurling</b>: comprimir la cabeza hacia abajo y lateralizarla</td><td>Dolor o parestesias en el brazo: raíz comprimida en el agujero de conjunción</td></tr>
+<tr><td class="k">Columna lumbar</td><td><b>Lasègue</b>: decúbito dorsal, elevar la pierna extendida · <b>Bragard</b>: bajarla hasta que no duela y dorsiflexionar el pie · <b>Schober</b>: marca en L5 y 10 cm arriba, flexión máxima</td><td>Dolor radicular antes de 70°: ciática (hernia de disco) · reaparece el dolor: radiculitis · aumento &lt; 3 cm: rigidez (espondilitis)</td></tr>
+<tr><td class="k">Cadera y sacroilíaca</td><td><b>Trendelenburg</b>: de pie sobre una pierna · <b>Thomas</b>: flexionar al máximo un muslo · <b>Patrick (FABERE)</b>: pierna en «4», presionar la rodilla</td><td>Cae la hemipelvis contraria: glúteo medio · el otro muslo se flexiona: flexo de cadera · dolor inguinal: cadera; posterior: sacroilíaca</td></tr>
+<tr><td class="k">Rodilla ★</td><td><b>Choque rotuliano</b>: exprimir el fondo de saco y deprimir la rótula · <b>cajón</b> anterior/posterior: rodilla a 90°, traccionar o empujar la tibia · <b>bostezo</b>: forzar valgo y varo en extensión · <b>McMurray</b>: rotar la pierna y extender palpando la interlínea</td><td>La rótula «choca» y rebota: derrame · desplazamiento: cruzado anterior / posterior · se abre la interlínea: ligamento lateral interno (valgo) o externo (varo) · chasquido o dolor: menisco</td></tr>
+<tr><td class="k">Hombro · codo · muñeca</td><td><b>Caída del brazo</b> a 90° de abducción · <b>Cozen</b>: extender la muñeca contra resistencia · <b>Phalen</b>: flexión máxima de ambas muñecas 1 min · <b>Tinel</b>: percutir el mediano · <b>Finkelstein</b>: pulgar en el puño + desviación cubital</td><td>Rotura del supraespinoso · epicondilitis · parestesias del mediano: túnel carpiano · tenosinovitis de De Quervain</td></tr>
+<tr><td class="k">Tobillo</td><td><b>Thompson</b>: decúbito ventral, apretar la pantorrilla</td><td>No hay flexión plantar: rotura del tendón de Aquiles</td></tr>
+</table>
+<div class="box ojo"><span class="t">★ Ortega</span>Avisó que las <b>maniobras de rodilla</b> son las que más preguntan: cajón, bostezo, McMurray y choque rotuliano.</div>
+
+<!-- 6 ANEMIA -->
+<h2><span class="num">6</span>Síndrome anémico e índices hematimétricos</h2>
+<div class="chips"><span class="chip">Bolilla 5</span><span class="chip gris">Ortega pp. 290–294 · Argente cap. 60-1 y 61-1</span></div>
+<div class="box def"><span class="t">Definición</span>Conjunto de signos y síntomas por la <b>disminución de la hemoglobina</b> por debajo de lo normal, con descenso del hematocrito y de los glóbulos rojos: <b>Hb &lt; 13 g/dL en el hombre y &lt; 12 g/dL en la mujer</b> (&lt; 11 en la embarazada). <b>No es una enfermedad sino un signo</b> de un trastorno subyacente.</div>
+<div class="dos">
+<table>
+<tr><th>Mecanismo</th><th>Causas</th></tr>
+<tr><td class="k">↓ Producción medular (arregenerativa)</td><td>Primaria: aplasia · secundaria: déficit de hierro, B12, folatos o eritropoyetina (IRC), enfermedad crónica</td></tr>
+<tr><td class="k">↑ Destrucción (hemólisis)</td><td>Vida media del GR &lt; 100 días · hereditarias (membranopatías, talasemias) o adquiridas (infecciones, mecánicas, fármacos, inmunes)</td></tr>
+<tr><td class="k">Pérdidas (la causa más frecuente)</td><td>Agudas (hipovolemia) o crónicas (ferropenia); digestivas y genitales femeninas</td></tr>
+</table>
+<div class="box logica"><span class="t">Por qué da lo que da</span>Menos Hb → llega menos O₂ a los tejidos: palidez, astenia, disnea de esfuerzo. El organismo <b>compensa</b>: los tejidos extraen más O₂ (de 25 % hasta 60 %) y el corazón late más rápido y eyecta más → taquicardia, palpitaciones, <b>soplo sistólico funcional</b>. La clínica depende de <b>4 factores</b>: magnitud del descenso, <b>rapidez de instalación</b>, la enfermedad causal y la compensación (una anemia lenta se tolera; la brusca da síntomas ya).</div>
+</div>
+<table>
+<tr><th>Clínica</th><th>Qué buscar</th></tr>
+<tr><td class="k">General</td><td>Palidez (evidente pero inespecífica), disnea de esfuerzo, astenia, fatiga, taquicardia y palpitaciones, acúfenos, vértigo; confusión o deterioro del sensorio en el anciano</td></tr>
+<tr><td class="k">Ferropenia</td><td><b>Pica</b>, glositis atrófica, queilitis angular, <b>coiloniquia</b> (uñas en cuchara), pelo seco y quebradizo</td></tr>
+<tr><td class="k">Megaloblástica (B12/folato)</td><td><b>Síndrome neuroanémico</b>: parestesias, confusión, trastornos de la marcha, pérdida de la palestesia (cordonal posterior, «seudotabes») · <b>glositis de Hunter</b> (lengua roja, lisa, depapilada)</td></tr>
+<tr><td class="k">Hemólisis</td><td><b>Ictericia flavínica sin coluria</b>, fiebre, esplenomegalia</td></tr>
+</table>
+<p><b>Examen físico dirigido</b>: piel y mucosas (palidez, ictericia, petequias y equimosis → plaquetas) · faneras · fiebre, <b>adenomegalias y esplenomegalia</b> (linfoproliferativos) · <b>signo de Craven</b>: dolor a la percusión del esternón → infiltración medular (leucemia aguda) · soplos eyectivos, edema · abdomen, <b>examen pelviano, prostático y anorrectal</b> (tumores, hemorroides: ahí está la causa) · neurológico (palestesia) · color de heces y orina (melena, hematoquecia, hematuria, hemoglobinuria).</p>
+<div class="dos">
+<table>
+<tr><th>Índice</th><th>Qué mide · cómo clasifica</th></tr>
+<tr><td class="k">VCM</td><td>Tamaño del GR: <b>microcítica &lt; 80 fL</b> (ferropenia, talasemia) · <b>normocítica 80–100</b> (crónicas, IRC, hemorragia aguda, hemólisis) · <b>macrocítica &gt; 100</b> (B12, folatos, alcohol, hipotiroidismo)</td></tr>
+<tr><td class="k">HCM y CHCM</td><td>Contenido y concentración de Hb: normocrómica / hipocrómica</td></tr>
+<tr><td class="k">RDW</td><td>Variación del tamaño: alto = <b>anisocitosis</b> (ferropenia)</td></tr>
+<tr><td class="k">Reticulocitos</td><td><b>Regenerativa</b> (altos: la médula responde, pérdida o hemólisis) vs <b>arregenerativa</b> (normales o bajos: falla de producción)</td></tr>
+</table>
+<div>
+<div class="box logica"><span class="t">Por qué cambia el tamaño</span>Sin hierro la célula se divide sin hemoglobina suficiente y queda <b>chica</b>; sin B12 o folato el núcleo no madura y queda <b>grande</b>.</div>
+<table>
+<tr><th></th><th>Ferropénica</th><th>Trast. crónicos</th></tr>
+<tr><td class="k">Ferritina</td><td>Baja</td><td>Normal o alta</td></tr>
+<tr><td class="k">Transferrina</td><td>Alta</td><td>Baja</td></tr>
+<tr><td class="k">Saturación</td><td>&lt; 16 %</td><td>Normal o baja</td></tr>
+</table>
+</div>
+</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«El síndrome anémico es el conjunto de signos y síntomas por la disminución de la hemoglobina, menos de 13 en el hombre y 12 en la mujer; no es una enfermedad sino un signo. Se produce por falta de producción, aumento de la destrucción o pérdidas, que son la causa más frecuente. Da palidez, astenia, disnea de esfuerzo, taquicardia y soplo funcional, más signos según la causa: coiloniquia en la ferropenia, glositis de Hunter y parestesias en el déficit de B12, ictericia sin coluria en la hemólisis. Con el VCM la clasifico en micro, normo y macrocítica, y con los reticulocitos en regenerativa o arregenerativa.»</p></div>
+
+<!-- ===================================== RESPIRATORIO -->
+<span class="bloque">Respiratorio</span>
+
+<!-- 7 HEMOPTISIS -->
+<h2><span class="num">7</span>Hemoptisis</h2>
+<div class="chips"><span class="chip">Bolilla 20</span><span class="chip gris">Ortega pp. 75–76 · Argente cap. 33 · Merlín</span></div>
+<div class="box def"><span class="t">Definición</span>Expectoración de sangre proveniente del <b>árbol respiratorio por debajo de la glotis</b>. Puede ser sangre mezclada con secreciones (esputo hemoptoico) o sangre pura. Sale tras un golpe de tos, con cosquilleo faríngeo y sabor salobre; es <b>roja rutilante, espumosa y alcalina</b>.</div>
+<div class="box logica"><span class="t">Por qué sangra tanto</span>El pulmón tiene doble irrigación: la arteria pulmonar (baja presión) y las <b>arterias bronquiales, con presión sistémica</b>: de ellas sale la mayoría de las hemoptisis, por eso pueden ser abundantes. Otras fuentes: rotura de un aneurisma de Rasmussen en una caverna (arteria pulmonar) y capilares con hipertensión venocapilar (estenosis mitral, edema agudo de pulmón).</div>
+<div class="dos">
+<table>
+<tr><th></th><th>Hemoptisis</th><th>Hematemesis</th></tr>
+<tr><td class="k">Sale con</td><td>Tos, cosquilleo</td><td>Vómito, náuseas</td></tr>
+<tr><td class="k">Color</td><td>Roja, rutilante, espumosa</td><td>Oscura, «borra de café»</td></tr>
+<tr><td class="k">Contenido</td><td>Sin alimento</td><td>Restos de alimento</td></tr>
+<tr><td class="k">pH</td><td>Alcalina</td><td>Ácida</td></tr>
+<tr><td class="k">Después</td><td>Esputos hemoptoicos</td><td>Melena</td></tr>
+<tr><td class="k">Antecedentes</td><td>Tabaco, TBC, cardiopatía</td><td>Úlcera, AINE, alcohol, cirrosis</td></tr>
+</table>
+<div>
+<table>
+<tr><th>Causas</th><th></th></tr>
+<tr><td class="k">Inflamatorias</td><td>Bronquitis, bronquiectasias, <b>TBC</b>, absceso, neumonía, aspergiloma</td></tr>
+<tr><td class="k">Neoplásicas</td><td>Carcinoma broncógeno, adenoma bronquial, metástasis</td></tr>
+<tr><td class="k">Vasculares</td><td>Estenosis mitral, IVI, <b>TEP</b> con infarto, malformaciones</td></tr>
+<tr><td class="k">Otras</td><td>Coagulopatías, traumatismos, quiste hidatídico, catamenial</td></tr>
+</table>
+<p class="pie"><b>Más frecuentes en nuestro medio (Ortega)</b>: 1) TBC, 2) bronquitis crónica, 3) cáncer de pulmón, 4) bronquiectasias.</p>
+</div>
+</div>
+<div class="dos">
+<div><b>Magnitud (Ortega)</b>: leve &lt; 250 mL · moderada 250–500 · grave 500–600 en 24–48 h · masiva &gt; 600 mL. Lo que define la masiva es la <b>repercusión</b> (taquipnea, hipoxia, mala mecánica): mata por <b>asfixia</b> e hipovolemia.</div>
+<div><b>Examen</b>: estado general y peso (TBC, cáncer), fiebre, examen cardiovascular (estenosis mitral), roncus o estertores localizados (ubican el sangrado), signos de repercusión. <b>Estudios</b>: hemograma y coagulación, <b>Rx de tórax</b> primero, <b>fibrobroncoscopia</b>, TC, esputo (BAAR, citología).</div>
+</div>
+<div class="box ojo"><span class="t">★ Ortega</span>«Ese cuadrito <b>(hemoptisis vs hematemesis)</b> tienen que sabérselo.» Descartar antes la <b>epistaxis</b> y la <b>gingivorragia</b> (examen ORL).</div>
+
+<!-- 8 TÓRAX -->
+<h2><span class="num">8</span>Exploración física del tórax</h2>
+<div class="chips"><span class="chip">Bolilla 6 (y 3)</span><span class="chip gris">Ortega pp. 78–89 · Argente cap. 35 · Merlín</span></div>
+<div class="box logica"><span class="t">La lógica: qué hay debajo de la pared</span>Cada método detecta si debajo hay <b>aire, líquido o tejido sólido</b>. El pulmón normal es aire en una esponja: vibra bien (VV normales), suena sonoro y se ausculta el murmullo vesicular. Si se vuelve sólido con el bronquio abierto (neumonía) transmite <b>más</b>; si algo bloquea (bronquio tapado, aire o líquido en la pleura) transmite <b>menos</b>.</div>
+<div class="lado ancho">
+<div>
+<h3>Preparación y reparos</h3>
+<ul>
+<li>Paciente <b>sentado, tórax descubierto</b>; comparar siempre un hemitórax con el otro. Orden: inspección → palpación → percusión → auscultación.</li>
+<li><b>Ángulo de Louis</b>: unión manubrio-cuerpo del esternón = 2.º cartílago costal; debajo, el 2.º espacio (desde ahí se cuenta).</li>
+<li>Escápula: espina = <b>T3</b>, ángulo inferior = <b>T7</b>; C7: apófisis espinosa prominente.</li>
+<li><b>Regiones</b>: anterior (supraclavicular, infraclavicular, mamaria, hipocondrio), lateral (axilar, infraaxilar) y posterior (supraescapular, escapular, interescapulovertebral, infraescapular). Líneas: medioesternal, paraesternal, medioclavicular, axilares anterior, media y posterior, escapular, vertebral.</li>
+</ul>
+</div>
+<figure class="alto"><img src="b06_p01_0.jpg"><figcaption><b>Topografía torácica</b>: líneas y regiones anteriores.</figcaption></figure>
+</div>
+<div class="figs f2"><figure><img src="b06_p01_1.jpg"><figcaption>Regiones de la cara anterior.</figcaption></figure><figure><img src="b06_p02_0.jpg"><figcaption>Regiones y líneas de la cara posterior.</figcaption></figure></div>
+
+<h3>1) Inspección</h3>
+<div class="dos">
+<div>
+<p><b>General</b>: nutrición, cianosis, aleteo nasal, músculos accesorios, facies (bronquítico «abotagado azul», neumónica), cicatrices, ginecomastia, edema en esclavina (síndrome mediastínico).</p>
+<p><b>Estática</b> (forma): <b>en tonel</b> (↑ diámetro AP: enfisema) · <b>paralítico</b> (alargado y plano) · cifoescoliótico · <b>pectus excavatum</b> (en embudo) · <b>pectus carinatum</b> (en quilla, «pecho de pollo») · raquítico (rosario) · abovedamiento unilateral (derrame, neumotórax a tensión) o retracción (atelectasia, paquipleuritis).</p>
+</div>
+<div>
+<p><b>Dinámica</b>: tipo (costal superior en la mujer, costoabdominal en el hombre), <b>frecuencia</b>, amplitud y ritmo (inspiración : espiración : pausa = 3 : 2 : 1). Signos de dificultad: <b>aleteo, tiraje, músculos accesorios, respiración en balancín</b> (claudicación diafragmática).</p>
+<table>
+<tr><th>Patrón</th><th>Cómo es → causa</th></tr>
+<tr><td class="k">Cheyne-Stokes</td><td>Amplitud creciente-decreciente + apnea de 10–30 s → IC, lesiones del SNC</td></tr>
+<tr><td class="k">Biot</td><td>Respiraciones irregulares con apneas variables → meningitis, lesión bulbar</td></tr>
+<tr><td class="k">Kussmaul</td><td>Inspiración amplia y ruidosa, pausa, espiración corta → acidosis metabólica (cetoacidosis, uremia)</td></tr>
+</table>
+</div>
+</div>
+<div class="figs f3 bajo"><figure><img src="b04_p05_0.jpg"><figcaption>Trazado de <b>Cheyne-Stokes</b>.</figcaption></figure><figure><img src="b18_p25_1.jpg"><figcaption><b>Aleteo nasal</b>.</figcaption></figure><figure><img src="b18_p25_0.jpg"><figcaption><b>Cianosis central</b> (lengua).</figcaption></figure></div>
+<div class="box ojo"><span class="t">Pregunta de examen (Merlín)</span>La inspección dinámica ya presume el trastorno: <b>restrictivo</b> = taquipnea con hipopnea (condensación, derrame, neumotórax) · <b>obstructivo</b> = tiraje, bradipnea y espiración prolongada (asma, EPOC) · <b>obstrucción alta</b> = dificultad inspiratoria con estridor.</div>
+
+<h3>2) Palpación</h3>
+<div class="dos">
+<div class="manio"><span class="n">Elasticidad (amplexión)</span> Una palma sobre el esternón y la otra opuesta sobre la columna; al final de la espiración comprimir acercándolas, comparando lados. <span class="r">Disminuida en enfisema, derrame, rigidez de la pared.</span></div>
+<div class="manio"><span class="n">Expansión de vértices: maniobra de Ruault</span> Médico detrás; manos sobre los trapecios, <b>pulgares juntos en la línea media (C7)</b>, dedos hacia las fosas supraclaviculares. Inspiración profunda: se mira cuánto se separan los pulgares. <span class="r">Menor separación de un lado = lesión de ese vértice (TBC, tumor).</span></div>
+<div class="manio"><span class="n">Infraclaviculares: maniobra de Loewenberg</span> Manos planas debajo de las clavículas, pulgares hacia el esternón; se compara el ascenso de ambos lados en la inspiración.</div>
+<div class="manio"><span class="n">Expansión de las bases</span> Por detrás: pulgares juntos en la columna debajo de los ángulos escapulares, dedos abrazando la línea axilar media (por delante: pulgares junto al xifoides siguiendo el reborde). Inspiración profunda: los pulgares deben separarse simétricamente.</div>
+</div>
+<div class="figs f4"><figure><img src="b06_p04_0.jpg"><figcaption><b>Amplexión</b> (elasticidad).</figcaption></figure><figure><img src="b06_p04_1.jpg"><figcaption><b>Ruault</b> (vértices).</figcaption></figure><figure><img src="b06_p04_2.jpg"><figcaption><b>Loewenberg</b> (infraclaviculares).</figcaption></figure><figure><img src="b06_p04_3.jpg"><figcaption>Expansión de las <b>bases</b>.</figcaption></figure></div>
+<div class="manio"><span class="n">Vibraciones vocales (VV)</span> Palma (o borde cubital) recorriendo comparativamente ambos hemitórax de arriba abajo, por detrás, adelante y los costados, mientras el paciente dice <b>«treinta y tres»</b>. <span class="r"><b>Aumentadas</b>: condensación + bronquio permeable + contacto con la pared (neumonía) · <b>disminuidas o abolidas</b>: bronquio tapado (atelectasia), aire o líquido entre pulmón y pared (neumotórax, derrame), enfisema, obesidad.</span></div>
+<p>Además: dolor de la pared (Tietze, fracturas, puntos de Valleix), <b>enfisema subcutáneo</b> (crepitación), <b>frote pleural</b> palpable, frémito bronquial (roncus palpable), adenopatías.</p>
+
+<h3>3) Percusión</h3>
+<div class="lado ancho">
+<div>
+<p>Dígito-digital, de arriba abajo, comparando lados. <b>Sonoridad</b> (pulmón aireado) · <b>submatidez</b> (menos aire: borde hepático, 4.º–5.º espacio derecho) · <b>matidez</b> (sin aire: hígado, corazón; neumonía, atelectasia, derrame) · <b>timpanismo</b> (Traube) · <b>hipersonoridad</b> (enfisema, asma, neumotórax).</p>
+<ul>
+<li><b>Campos de Krönig</b>: banda de sonoridad sobre los hombros (vértices).</li>
+<li><b>Excursión de las bases</b>: marcar la matidez en respiración normal y en inspiración sostenida: desciende <b>4–6 cm</b>.</li>
+<li><b>Columna</b> (C7–T11): normalmente sonora; <b>mate en el derrame</b>.</li>
+<li>Región lateral: la base está en el 9.º espacio (a la derecha, matidez hepática; a la izquierda, Traube o bazo).</li>
+</ul>
+</div>
+<div><figure><img src="b06_p05_0.jpg"><figcaption>Mapa de percusión: <b>sonoridad, submatidez, matidez y timpanismo</b>.</figcaption></figure><figure class="bajo" style="margin-top:1.5mm"><img src="b06_p05_1.jpg"><figcaption><b>Campos de Krönig</b>.</figcaption></figure></div>
+</div>
+
+<h3>4) Auscultación</h3>
+<div class="lado ancho">
+<p>Membrana, paciente con la <b>boca entreabierta respirando profundo</b>; metódicamente de arriba abajo, comparando simétricamente, por detrás, adelante y los costados. Se ausculta: ruidos normales, soplos patológicos, ruidos agregados y la voz (ver tema 9).</p>
+<figure class="bajo"><img src="b06_p06_0.jpg"><figcaption>Orden de auscultación anterior y posterior.</figcaption></figure>
+</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«Con el paciente sentado y comparando ambos lados: ubico el ángulo de Louis y cuento espacios. Inspecciono forma, tipo, frecuencia, ritmo y signos de dificultad. Palpo elasticidad, expansión de vértices con Ruault, infraclaviculares con Loewenberg y bases, y las vibraciones vocales con el 33, que aumentan solo en la condensación con bronquio permeable. Percuto buscando sonoridad, matidez o hipersonoridad, los campos de Krönig, la excursión de las bases de 4 a 6 cm y la columna, que se vuelve mate en el derrame. Y ausculto el murmullo, los soplos, los ruidos agregados y la voz.»</p></div>
+
+<!-- 9 RUIDOS -->
+<h2><span class="num">9</span>Ruidos respiratorios normales y agregados</h2>
+<div class="chips"><span class="chip">Bolilla 14</span><span class="chip gris">Ortega pp. 87–89 · Argente cap. 35</span></div>
+<div class="box logica"><span class="t">Por qué suenan</span>Los ruidos nacen del aire: turbulento en la tráquea (<b>soplo laringotraqueal</b>: áspero, agudo) y alvéolos que se distienden (<b>murmullo vesicular</b>: suave, grave, inspiratorio). El pulmón aireado filtra los agudos; si se condensa con el bronquio abierto transmite el ruido traqueal: <b>soplo tubario</b>. <b>Continuos</b> (secos, musicales) = aire por un bronquio estrechado; <b>discontinuos</b> = alvéolos que se despegan o aire que atraviesa secreciones.</div>
+<div class="dos">
+<table>
+<tr><th>Normales</th><th>Dónde · cómo</th></tr>
+<tr><td class="k">Laringotraqueal</td><td>Cuello; áspero, agudo, ambas fases</td></tr>
+<tr><td class="k">Broncovesicular</td><td>Manubrio, interescapular; intermedio</td></tr>
+<tr><td class="k">Murmullo vesicular</td><td>Todo el pulmón; suave, grave, inspiratorio. ↓ o abolido: enfisema, atelectasia, derrame, neumotórax</td></tr>
+</table>
+<table>
+<tr><th>Soplos patológicos</th><th>Dónde</th></tr>
+<tr><td class="k">Tubario</td><td>Neumonía (condensación con bronquio permeable)</td></tr>
+<tr><td class="k">Cavitario</td><td>Caverna comunicada con un bronquio</td></tr>
+<tr><td class="k">Pleurítico</td><td>Borde superior del derrame; suave, espiratorio</td></tr>
+<tr><td class="k">Anfórico</td><td>Neumotórax; metálico</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Ruido agregado</th><th>Cómo es</th><th>Origen</th><th>Ejemplo</th></tr>
+<tr><td class="k">Sibilancias</td><td>Silbido agudo, musical, continuo, sobre todo espiratorio</td><td>Bronquios finos estrechados</td><td>Asma (difusas); tumor o cuerpo extraño (localizada, fija)</td></tr>
+<tr><td class="k">Roncus</td><td>Grave, ronquido; <b>cambia con la tos</b></td><td>Bronquios gruesos con secreciones</td><td>Bronquitis, EPOC</td></tr>
+<tr><td class="k">Crepitantes</td><td>Finos, al <b>final de la inspiración</b>, «frotar un mechón de pelo»; <b>no cambian con la tos</b></td><td>Alvéolos que se despegan</td><td>Neumonía, IC (bases), fibrosis («velcro»)</td></tr>
+<tr><td class="k">Subcrepitantes</td><td>Burbujeo más grueso, ambas fases; <b>cambian con la tos</b></td><td>Aire que atraviesa secreciones</td><td>Bronconeumonía, bronquiectasias, edema</td></tr>
+<tr><td class="k">Frote pleural</td><td>Superficial, «cuero»; ambas fases; no cambia con la tos; <b>desaparece en apnea</b></td><td>Pleuras inflamadas que rozan</td><td>Pleuritis seca (se va al aparecer derrame)</td></tr>
+<tr><td class="k">Estridor / cornaje</td><td>Audible a distancia, inspiratorio</td><td>Obstrucción alta</td><td>Cuerpo extraño, laringitis</td></tr>
+</table>
+<div class="dos">
+<table>
+<tr><th>Voz («33»)</th><th>Qué se oye → dónde</th></tr>
+<tr><td class="k">Broncofonía</td><td>Voz resonante sin nitidez → condensación</td></tr>
+<tr><td class="k">Pectoriloquia (áfona)</td><td>La voz (o el cuchicheo) se entiende clara → condensación, caverna</td></tr>
+<tr><td class="k">Egofonía</td><td>Voz temblorosa, «de cabra» → borde superior del derrame</td></tr>
+</table>
+<div class="box ojo"><span class="t">Ojo con los nombres</span>Merlín dice «crepitantes = secos, subcrepitantes = húmedos», al revés de Argente. Para Argente, <b>secos = continuos</b> (sibilancias y roncus) y <b>húmedos = discontinuos</b> (crepitantes finos y subcrepitantes gruesos). Respondé con Argente.</div>
+</div>
+
+<!-- 10 INSUF RESP -->
+<h2><span class="num">10</span>Insuficiencia respiratoria</h2>
+<div class="chips"><span class="chip">Bolilla 18</span><span class="chip gris">Ortega pp. 95–100 · Argente cap. 37</span></div>
+<div class="box def"><span class="t">Definición (Ortega)</span>Síndrome en el que el sistema respiratorio no mantiene el intercambio gaseoso que el organismo necesita: <b>PaO₂ &lt; 60 mmHg, con o sin PaCO₂ &gt; 45 mmHg</b>, respirando aire ambiente a nivel del mar, sin cortocircuito intracardíaco ni compensación de una alcalosis metabólica.</div>
+<div class="box logica"><span class="t">Por qué hay dos tipos</span>El pulmón tiene dos tareas: <b>meter O₂</b> (oxigenación) y <b>sacar CO₂</b> (ventilación). Si falla la oxigenación → hipoxemia (<b>tipo I</b>). Si falla la «bomba» ventilatoria → se acumula CO₂ (<b>tipo II, hipercápnica</b>). El gradiente A-a y la respuesta al O₂ separan los mecanismos.</div>
+<div class="lado ancho">
+<table>
+<tr><th>Clasificación</th><th></th></tr>
+<tr><td class="k">Por gases</td><td><b>Tipo I</b> (hipoxémica, parcial): PaO₂ &lt; 60 con PaCO₂ normal o baja (neumonía, edema, distrés, TEP) · <b>Tipo II</b> (hipercápnica, global, ventilatoria): PaO₂ &lt; 60 y PaCO₂ &gt; 45 (EPOC, sedantes, neuromusculares, pared)</td></tr>
+<tr><td class="k">Por tiempo</td><td><b>Aguda</b> (sin compensación: acidosis) · <b>crónica</b> (el riñón retiene bicarbonato) · <b>crónica agudizada</b> (EPOC con infección)</td></tr>
+<tr><td class="k">Gradiente A-a</td><td>Normal → causa extrapulmonar (hipoventilación, ↓ PO₂ inspirada) · elevado → enfermedad pulmonar</td></tr>
+</table>
+<figure><img src="b18_p24_0.jpg"><figcaption>Argente: <b>mecanismos de hipoxemia</b>, gradiente y respuesta al O₂.</figcaption></figure>
+</div>
+<table>
+<tr><th>Mecanismo</th><th>PaCO₂</th><th>Gradiente A-a</th><th>¿Mejora con O₂?</th><th>Ejemplo</th></tr>
+<tr><td class="k">↓ PO₂ inspirada</td><td>↓</td><td>Normal</td><td>Sí</td><td>Altura</td></tr>
+<tr><td class="k">Hipoventilación</td><td>↑</td><td>Normal</td><td>Sí</td><td>Sedantes, neuromusculares, cifoescoliosis</td></tr>
+<tr><td class="k">Difusión</td><td>↓</td><td>↑</td><td>Sí</td><td>Fibrosis (aparece en el ejercicio)</td></tr>
+<tr><td class="k">Shunt</td><td>↓ o N</td><td>↑</td><td><b>NO</b></td><td>Neumonía, edema, atelectasia</td></tr>
+<tr><td class="k">Alteración V/Q (la más frecuente)</td><td>↓ o N</td><td>↑</td><td>Sí</td><td>EPOC, asma, TEP</td></tr>
+</table>
+<div class="lado">
+<div>
+<p><b>Causas por nivel</b>: SNC (sedantes, opioides, ACV) · médula y nervio (Guillain-Barré) · neuromuscular (miastenia, botulismo) · pared y pleura (obesidad, cifoescoliosis, tórax inestable, derrame, neumotórax) · vía aérea (obstrucción alta, asma, EPOC) · parénquima (neumonía, intersticiales, distrés) · cardiovascular (edema pulmonar, TEP).</p>
+<p><b>Clínica</b>: hipoxemia → disnea, taquipnea, <b>cianosis central</b>, taquicardia, agitación, confusión · hipercapnia → cefalea, sudoración, somnolencia, <b>asterixis (flapping)</b>, vasodilatación, coma (narcosis) · fatiga muscular → tiraje, accesorios, respiración paradójica · crónica → poliglobulia, acropaquia, cor pulmonale.</p>
+<p><b>Diagnóstico</b>: <b>gasometría arterial</b> (imprescindible; prueba de Allen antes de punzar la radial) · oximetría (SatO₂ 90 % ≈ PaO₂ 60) · Rx y estudios de la causa.</p>
+</div>
+<figure class="alto"><img src="b18_p25_3.jpg"><figcaption><b>Asterixis</b> («flapping»): hipercapnia (también encefalopatía hepática).</figcaption></figure>
+</div>
+<div class="box ojo"><span class="t">Por qué el shunt no mejora con O₂</span>La sangre pasa por alvéolos sin ventilación y nunca se expone al oxígeno agregado. Las unidades con V/Q baja sí mejoran.</div>
+
+<!-- ===================================== CARDIO -->
+<span class="bloque">Cardiovascular</span>
+
+<!-- 11 PULSO ARTERIAL -->
+<h2><span class="num">11</span>Semiología del pulso arterial</h2>
+<div class="chips"><span class="chip">Bolilla 19 (y 3)</span><span class="chip gris">Ortega pp. 163–168 · Merlín · Argente cap. 29</span></div>
+<div class="box def"><span class="t">Definición</span>Onda de presión y expansión que se transmite a las arterias desde el ventrículo izquierdo en cada sístole, percibida al palpar una arteria superficial.</div>
+<div class="box logica"><span class="t">Por qué cambia la forma</span>El pulso refleja cómo eyecta el VI y cómo es la válvula aórtica. Si la válvula está estrecha, la onda sale <b>pequeña y lenta</b> (parvus et tardus). Si no cierra, el VI eyecta mucho volumen y la aorta se vacía hacia atrás: pulso <b>amplio y rápido</b> (magnus et celer).</div>
+<div class="manio"><span class="n">Técnica</span> Pulpejos de <b>índice, medio y anular</b> (nunca el pulgar), muñeca levemente flexionada, <b>comparando ambos lados</b>. Pulsos: temporal, carotídeo (de a uno), humeral, radial, femoral, poplíteo, tibial posterior y pedio. <span class="r">Se analiza <b>AFRATIPS</b> (figura del tema 1).</span></div>
+<table>
+<tr><th>Carácter</th><th>Normal</th><th>Alterado</th></tr>
+<tr><td class="k">Arteria</td><td>Lisa, blanda, recta, depresible</td><td>Dura, «en cuerda», «tráquea de pollo» (aterosclerosis, calcificación)</td></tr>
+<tr><td class="k">Frecuencia</td><td>60–100</td><td><b>Taquifigmia</b> (fiebre, anemia, hipertiroidismo, shock, intoxicaciones) · <b>bradifigmia</b> (atletas, bloqueos, <b>hipertensión endocraneana</b>, ictericia obstructiva, hipotiroidismo)</td></tr>
+<tr><td class="k">Ritmo</td><td>Regular (arritmia respiratoria fisiológica)</td><td>Irregular: fibrilación auricular, extrasístoles, bigeminado</td></tr>
+<tr><td class="k">Amplitud</td><td>Normal</td><td>Magnus (insuficiencia aórtica) · parvus (estenosis aórtica)</td></tr>
+<tr><td class="k">Tensión</td><td>Normal</td><td>Duro (HTA) · blando (hipotensión)</td></tr>
+<tr><td class="k">Igualdad</td><td>Ondas iguales</td><td>Alternante · paradójico</td></tr>
+<tr><td class="k">Forma</td><td>Ascenso rápido, descenso lento</td><td>Celer · tardus · bisferiens · dícroto</td></tr>
+<tr><td class="k">Simetría</td><td>Iguales</td><td>Asimetría: obstrucción arterial, disección</td></tr>
+</table>
+<div class="figs f4 bajo">
+<figure><img src="b19_p02_0.jpg"><figcaption><b>Taquicardia</b></figcaption></figure>
+<figure><img src="b19_p02_1.jpg"><figcaption><b>Bradicardia</b></figcaption></figure>
+<figure><img src="b19_p03_0.jpg"><figcaption><b>Arritmia respiratoria</b> (fisiológica)</figcaption></figure>
+<figure><img src="b19_p03_1.jpg"><figcaption><b>Bigeminado</b> (extrasístoles)</figcaption></figure>
+<figure><img src="b19_p03_2.jpg"><figcaption><b>Celer</b></figcaption></figure>
+<figure><img src="b19_p04_0.jpg"><figcaption><b>Parvus et tardus</b></figcaption></figure>
+<figure><img src="b19_p05_0.jpg"><figcaption><b>Paradójico</b></figcaption></figure>
+<figure><img src="b19_p05_1.jpg"><figcaption><b>Alternante</b></figcaption></figure>
+</div>
+<table>
+<tr><th>Pulso patológico</th><th>Cómo es</th><th>Pensar en</th></tr>
+<tr><td class="k">Saltón, Corrigan (magnus et celer)</td><td>Amplio, sube y cae rápido; «martillo de agua»</td><td>Insuficiencia aórtica</td></tr>
+<tr><td class="k">Parvus et tardus</td><td>Pequeño y lento en alcanzar el pico</td><td>Estenosis aórtica grave</td></tr>
+<tr><td class="k">Bisferiens</td><td>Doble onda en la sístole</td><td>Doble lesión aórtica</td></tr>
+<tr><td class="k">Paradójico (Kussmaul)</td><td>Disminuye <b>&gt; 10 mmHg en la inspiración</b></td><td>Taponamiento, pericarditis constrictiva, asma grave</td></tr>
+<tr><td class="k">Alternante (Traube)</td><td>Una onda fuerte y una débil con ritmo regular</td><td>Insuficiencia ventricular izquierda</td></tr>
+<tr><td class="k">Dícroto</td><td>Onda dícrota exagerada</td><td>Fiebre (tifoidea)</td></tr>
+</table>
+
+<!-- 12 PULSO VENOSO -->
+<h2><span class="num">12</span>Semiología del pulso venoso</h2>
+<div class="chips"><span class="chip">Bolilla 4</span><span class="chip gris">Ortega pp. 171–175 · Merlín · Argente cap. 29-4</span></div>
+<div class="box def"><span class="t">Definición</span>Oscilación visible de la columna de sangre de la <b>vena yugular interna</b>, que traduce los cambios de presión y volumen de la <b>aurícula derecha</b> durante el ciclo cardíaco.</div>
+<div class="box logica"><span class="t">Por qué se ve en el cuello</span>Las yugulares <b>no tienen válvulas</b> y están conectadas en línea recta con la aurícula derecha: lo que pasa en el corazón derecho se ve en el cuello. La <b>altura de la columna</b> dice la presión venosa; las <b>ondas</b>, el ciclo auricular. Si el corazón derecho no evacua la sangre (IC derecha, taponamiento), la columna sube: <b>ingurgitación yugular</b>.</div>
+<div class="figs f2"><figure class="alto"><img src="b04_p08_0.jpg"><figcaption><b>Ondas a, c, v y descensos x, y</b> del pulso venoso yugular.</figcaption></figure><figure class="alto"><img src="b04_p10_0.jpg"><figcaption>Cada onda con su momento del ciclo cardíaco.</figcaption></figure></div>
+<div class="manio"><span class="n">Técnica</span> Decúbito dorsal con la cabecera a <b>30–45°</b>, cabeza levemente rotada al lado opuesto, <b>luz tangencial</b>. Se mira la yugular interna (y externa). La altura del menisco sobre el <b>ángulo de Louis</b> estima la presión venosa (normal <b>8–12 cm H₂O</b>; si supera el plano de Lewis = hipertensión venosa).</div>
+<table>
+<tr><th>Onda</th><th>Qué es</th><th>Alteración</th></tr>
+<tr><td class="k">a</td><td>Contracción auricular (antes de R1)</td><td><b>Gigante</b>: estenosis tricuspídea, hipertensión pulmonar · <b>en cañón</b>: bloqueo AV completo · <b>ausente</b>: fibrilación auricular</td></tr>
+<tr><td class="k">c</td><td>Cierre de la tricúspide (poco visible)</td><td>—</td></tr>
+<tr><td class="k">x</td><td>Relajación auricular</td><td>Profundo en el taponamiento</td></tr>
+<tr><td class="k">v</td><td>Llenado auricular con la tricúspide cerrada</td><td><b>Gigante</b>: insuficiencia tricuspídea</td></tr>
+<tr><td class="k">y</td><td>Apertura de la tricúspide</td><td>Profundo y rápido en la pericarditis constrictiva</td></tr>
+</table>
+<div class="dos">
+<div class="manio"><span class="n">Reflujo hepatoyugular</span> Paciente a 45°, comprimir <b>firme y sostenido el hipocondrio derecho ~10 s</b>, respirando normal, mirando la yugular. <span class="r"><b>Positivo</b>: la yugular se ingurgita y se mantiene mientras dura la compresión → el corazón derecho no recibe el retorno aumentado (IC derecha; criterio mayor de Framingham).</span></div>
+<div class="manio"><span class="n">Signo de Kussmaul</span> Mirar la yugular en la inspiración: normalmente se colapsa. <span class="r"><b>Positivo</b>: se ingurgita en la inspiración → pericarditis constrictiva, taponamiento.</span></div>
+</div>
+<table>
+<tr><th></th><th>Pulso venoso (yugular)</th><th>Pulso arterial (carotídeo)</th></tr>
+<tr><td class="k">Palpación</td><td>No se palpa</td><td>Se palpa</td></tr>
+<tr><td class="k">Ondas</td><td>2–3 por latido, ondulante</td><td>1, brusca</td></tr>
+<tr><td class="k">Posición y respiración</td><td>Baja al sentar y en la inspiración</td><td>No cambia</td></tr>
+<tr><td class="k">Compresión de la base del cuello</td><td>Desaparece</td><td>No se modifica</td></tr>
+</table>
+<p class="pie">Presión venosa periférica (Ortega): <b>Von Recklinghausen</b> — un brazo sobre el abdomen y otro en el plano de la cama; ambas venas ingurgitadas = presión aumentada; ambas colapsadas = disminuida.</p>
+<div class="box oral"><span class="t">Para el oral</span><p>«El pulso venoso refleja la aurícula derecha y se mira en la yugular interna con el paciente a 30–45 grados, la cabeza rotada y luz tangencial. Evalúo la presión venosa por la altura de la columna, normal 8 a 12 cm de agua, y las ondas: a, contracción auricular, gigante en la estenosis tricuspídea, en cañón en el bloqueo completo y ausente en la fibrilación; v, gigante en la insuficiencia tricuspídea. Hago el reflujo hepatoyugular, positivo en la IC derecha, y busco el signo de Kussmaul. Lo diferencio del carotídeo porque no se palpa, tiene varias ondas y cambia con la posición y la respiración.»</p></div>
+
+<!-- ===================================================== SEGUNDA ERA -->
+<div class="era salto"><b>SEGUNDA ERA</b><span>Digestivo · Renal · Neurológico</span></div>
+<span class="bloque">Digestivo</span>
+
+<!-- 13 ABDOMEN -->
+<h2><span class="num">13</span>Exploración física del abdomen</h2>
+<div class="chips"><span class="chip">Bolilla 7 (y 18)</span><span class="chip gris">Ortega pp. 356–360 · Argente cap. 41</span></div>
+<div class="box logica"><span class="t">Por qué cambia el orden</span>En el abdomen el orden es <b>inspección → auscultación → percusión → palpación</b>. Si palpo o percuto antes, provoco ruidos intestinales y ya no oigo los espontáneos. La percusión distingue <b>aire</b> (timpanismo: intestino) de órganos macizos, líquido o tumores (matidez). La palpación es la que más información da, y va al final.</div>
+<div class="lado ancho">
+<div>
+<p><b>Posición</b>: decúbito dorsal, cabeza en una almohada, brazos al costado, piernas extendidas (o semiflexionadas para relajar), examinador <b>a la derecha</b>, luz tangencial, manos tibias.</p>
+<p><b>Topografía</b>: <b>nueve regiones</b> (líneas horizontales subcostal y biilíaca; verticales medioclaviculares): hipocondrios, epigastrio, flancos, mesogastrio (umbilical), fosas ilíacas, hipogastrio · o <b>cuatro cuadrantes</b> trazados por el ombligo.</p>
+</div>
+<figure><img src="b07_p02_5.jpg"><figcaption><b>Nueve regiones</b> y cuatro cuadrantes.</figcaption></figure>
+</div>
+
+<h3>1) Inspección (estática y dinámica)</h3>
+<div class="figs f4">
+<figure><img src="b07_p01_0.jpg"><figcaption><b>Globoso</b>: obesidad, meteorismo, ascitis (ombligo evertido).</figcaption></figure>
+<figure><img src="b07_p01_1.jpg"><figcaption><b>En batracio</b>: ascitis crónica, el líquido cae a los flancos.</figcaption></figure>
+<figure><img src="b07_p01_2.jpg"><figcaption><b>Excavado</b>: cóncavo; desnutrición extrema, neoplasias.</figcaption></figure>
+<figure><img src="b07_p01_3.jpg"><figcaption><b>En tabla</b>: plano, contractura, sin movilidad respiratoria (peritonitis).</figcaption></figure>
+</div>
+<div class="figs f4">
+<figure><img src="b07_p01_4.jpg"><figcaption><b>Grey-Turner</b> (flancos) y <b>Cullen</b> (periumbilical): pancreatitis hemorrágica, hemoperitoneo.</figcaption></figure>
+<figure><img src="b07_p01_5.jpg"><figcaption><b>Circulación colateral</b>: hipertensión portal, obstrucción de cavas.</figcaption></figure>
+<figure><img src="b07_p01_6.jpg"><figcaption><b>Nódulo de la hermana María José</b>: metástasis umbilical.</figcaption></figure>
+<figure><img src="b07_p02_0.jpg"><figcaption><b>Inspección dinámica</b>: levantar la cabeza → diastasis de los rectos, hernias.</figcaption></figure>
+</div>
+<p>Además: simetría, cicatrices, estrías, masas visibles, <b>latido aórtico epigástrico</b> (delgados; aneurisma), <b>ondas peristálticas visibles</b> (obstrucción). Dinámica: pedir que tosa, puje o levante la cabeza o las piernas (contrae los rectos): aparecen hernias, eventraciones y diastasis.</p>
+
+<h3>2) Auscultación (membrana, al menos 1–5 min)</h3>
+<div class="lado">
+<table>
+<tr><th>Hallazgo</th><th>Significado</th></tr>
+<tr><td class="k">RHA normales</td><td>Suaves, continuos, <b>5 a 30 por minuto</b>, indoloros</td></tr>
+<tr><td class="k">Aumentados («de lucha», metálicos)</td><td>Íleo mecánico (obstrucción inicial), diarrea</td></tr>
+<tr><td class="k">Ausentes («silencio»)</td><td>Íleo paralítico, peritonitis</td></tr>
+<tr><td class="k">Soplos</td><td>Aorta (aneurisma), arterias renales (HTA renovascular), ilíacas</td></tr>
+<tr><td class="k">Frotes · murmullo venoso</td><td>Perivisceritis, infartos esplénicos/hepáticos · hipertensión portal (umbilical)</td></tr>
+</table>
+<figure><img src="b07_p02_2.jpg"><figcaption>Focos de <b>soplos arteriales</b>.</figcaption></figure>
+</div>
+
+<h3>3) Percusión</h3>
+<div class="lado ancho">
+<div>
+<p>Dígito-digital <b>suave y de golpe único</b> (sin rebote), en forma <b>radiada</b> desde el xifoides. Predomina el <b>timpanismo</b> (gas intestinal); hay <b>matidez</b> sobre órganos macizos (hígado, bazo), vejiga llena, útero grávido, masas o líquido.</p>
+<ul>
+<li><b>Espacio semilunar de Traube</b> (hipocondrio izquierdo, porción torácica): normalmente timpánico; <b>mate</b> en esplenomegalia, derrame pleural izquierdo.</li>
+<li><b>Signo de Jobert</b>: la matidez hepática es reemplazada por timpanismo → <b>neumoperitoneo</b> (perforación de víscera hueca).</li>
+<li>Matidez de <b>límite convexo superior</b> (globo vesical, útero, quiste de ovario) vs <b>cóncavo superior</b> (ascitis, ver tema 23).</li>
+</ul>
+</div>
+<div><figure class="bajo"><img src="b07_p02_3.jpg"><figcaption>Percusión <b>radiada</b> desde el xifoides.</figcaption></figure><figure class="bajo" style="margin-top:1.5mm"><img src="b07_p03_0.jpg"><figcaption><b>Espacio de Traube</b>.</figcaption></figure></div>
+</div>
+
+<h3>4) Palpación (superficial y profunda)</h3>
+<div class="dos">
+<div class="manio"><span class="n">Palpación superficial</span> Es la que <b>comienza</b> la palpación: mano de plano, sin hundir, recorriendo todas las regiones desde lo que no duele hacia lo que duele. Evalúa <b>sensibilidad, temperatura, tensión (comparando lados), defensa</b> y puntos dolorosos. <span class="r"><b>Mano de escultor de Merlo</b>: mano derecha de plano paralela a la línea media, movimientos suaves de flexión de los dedos; relaja la pared. <b>Defensa</b>: contractura con dolor = irritación peritoneal.</span></div>
+<div class="manio"><span class="n">Maniobra de esfuerzo</span> Con la mano sobre una tumoración, pedir que <b>levante la cabeza o los miembros</b> (contrae los rectos). <span class="r">Si la masa <b>se sigue palpando igual o más</b> → es de la <b>pared</b>; si <b>desaparece</b> → es <b>intraabdominal</b>.</span></div>
+<div class="manio"><span class="n">Chapoteo gástrico (bazuqueo)</span> Movimientos rápidos con la punta de los dedos sobre el epigastrio. <span class="r">Ruido de chapoteo en <b>ayunas</b> (&gt; 4–6 h de la última comida) → estómago con retención: <b>síndrome pilórico</b>.</span></div>
+<div class="manio"><span class="n">Palpación profunda</span> Se hunde progresivamente la mano para palpar <b>vísceras, masas y puntos dolorosos</b>. Si la tensión de la pared lo impide, <b>bimanual con manos superpuestas</b> (la de arriba empuja, la de abajo siente). Manos separadas, superpuestas o yuxtapuestas según lo que se busca.</div>
+</div>
+<div class="figs f5">
+<figure><img src="b07_p04_1.jpg"><figcaption><b>Palpación superficial</b>.</figcaption></figure>
+<figure><img src="b07_p04_4.jpg"><figcaption><b>Maniobra de esfuerzo</b>.</figcaption></figure>
+<figure><img src="b07_p04_3.jpg"><figcaption><b>Bazuqueo</b>.</figcaption></figure>
+<figure><img src="b07_p05_3.jpg"><figcaption><b>Palpación profunda</b> (manos superpuestas).</figcaption></figure>
+<figure><img src="b07_p06_1.jpg"><figcaption>Manos <b>separadas, superpuestas, yuxtapuestas</b>.</figcaption></figure>
+</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«Paciente en decúbito dorsal y yo a su derecha; divido el abdomen en nueve regiones. El orden es inspección, auscultación, percusión y palpación al final, para no provocar ruidos. Inspecciono forma —globoso, batracio, excavado o en tabla—, piel —circulación colateral, Cullen, Grey-Turner—, ombligo, latidos y peristaltismo, y la dinámica para hernias y diastasis. Ausculto ruidos hidroaéreos, normales 5 a 30 por minuto, y soplos. Percuto en forma radiada buscando timpanismo, matidez, el Traube y el signo de Jobert. Y palpo superficial —tensión, defensa, puntos dolorosos— y profundo, para vísceras y masas.»</p></div>
+
+<!-- 14 PARED -->
+<h2><span class="num">14</span>Pared abdominal: puntos dolorosos y hernias</h2>
+<div class="chips"><span class="chip">Bolilla 20</span><span class="chip gris">Ortega pp. 360–363 · Merlín · Argente cap. 41</span></div>
+<div class="box logica"><span class="t">Por qué duele un punto</span>Un punto doloroso es la <b>proyección en la pared de una víscera inflamada</b>: cuando el peritoneo vecino se irrita, la presión con un dedo en ese lugar duele (es el comienzo de una peritonitis localizada). Una <b>hernia</b> sale por un orificio que ya existía; una <b>eventración</b>, por uno que se formó (una cicatriz).</div>
+<div class="lado ancho">
+<table>
+<tr><th>Punto / signo</th><th>Dónde · cómo</th><th>Pensar en</th></tr>
+<tr><td class="k">McBurney</td><td>Unión del 1/3 externo con los 2/3 internos de la línea ombligo–espina ilíaca anterosuperior derecha</td><td>Apendicitis</td></tr>
+<tr><td class="k">Blumberg</td><td>Comprimir lento y <b>descomprimir bruscamente</b>: duele al soltar</td><td>Irritación peritoneal localizada (generalizada: Gueneau de Mussy)</td></tr>
+<tr><td class="k">Rovsing</td><td>Comprimir la FII y desplazar hacia el colon: duele la FID</td><td>Apendicitis</td></tr>
+<tr><td class="k">Psoas</td><td>Extender (o flexionar contra resistencia) el muslo derecho: duele; alivia al flexionar</td><td>Apéndice retrocecal</td></tr>
+<tr><td class="k">Cístico · Murphy</td><td>Reborde costal derecho y borde externo del recto; presionar mientras inspira: <b>corta la inspiración</b></td><td>Colecistitis aguda</td></tr>
+<tr><td class="k">Epigástrico</td><td>Mitad de la línea xifoumbilical</td><td>Gastritis, úlcera</td></tr>
+<tr><td class="k">Zona de Chauffard</td><td>Ángulo superior derecho del ombligo (bisectriz)</td><td>Colédoco, cabeza del páncreas</td></tr>
+<tr><td class="k">Desjardins · Katsch</td><td>5–7 cm del ombligo hacia la axila derecha · hemicinturón izquierdo</td><td>Páncreas, pancreatitis</td></tr>
+<tr><td class="k">Ureterales</td><td>Superior (paraumbilical, borde externo del recto) · medio (línea biilíaca, cruce con los ilíacos) · inferior (por tacto)</td><td>Litiasis ureteral</td></tr>
+<tr><td class="k">Costovertebral</td><td>Ángulo de la 12.ª costilla con la columna</td><td>Riñón (pielonefritis, litiasis)</td></tr>
+</table>
+<div><figure class="muyalto"><img src="b20_p03_0.jpg"><figcaption><b>Mapa de puntos dolorosos</b> (bolilla 20).</figcaption></figure></div>
+</div>
+<div class="figs f2"><figure class="alto"><img src="b07_p05_0.jpg"><figcaption><b>McBurney, Blumberg y Rovsing</b>.</figcaption></figure><figure class="alto"><img src="b07_p05_1.jpg"><figcaption><b>Signo del psoas</b>.</figcaption></figure></div>
+<div class="dos">
+<div>
+<h4>Hernias</h4>
+<p><b>Definición</b>: salida de un órgano o tejido (con peritoneo parietal) a través de un <b>defecto de la pared</b>; partes: anillo, saco y contenido.</p>
+<ul>
+<li><b>Inguinal indirecta</b> (la más frecuente): por el anillo inguinal profundo, lateral a los vasos epigástricos.</li>
+<li><b>Inguinal directa</b>: medial a los epigástricos, por debilidad de la pared posterior.</li>
+<li><b>Crural (femoral)</b>: debajo del ligamento inguinal; <b>mayor riesgo de estrangulación</b>.</li>
+<li>Umbilical · epigástrica.</li>
+</ul>
+<p><b>Exploración</b>: localización, tamaño, <b>reductibilidad</b>, <b>impulso con la tos</b>, dolor, signos de incarceración.</p>
+</div>
+<div>
+<table>
+<tr><th>Estado</th><th>Qué es</th></tr>
+<tr><td class="k">Reductible</td><td>Vuelve a la cavidad con la presión manual</td></tr>
+<tr><td class="k">Incarcerada (atascada)</td><td>No puede reducirse</td></tr>
+<tr><td class="k">Estrangulada</td><td>Compromiso vascular → isquemia, necrosis: <b>urgencia quirúrgica</b></td></tr>
+<tr><td class="k">Eventración</td><td>Protrusión por una debilidad <b>adquirida</b>, sobre una cicatriz quirúrgica</td></tr>
+</table>
+<div class="box ojo"><span class="t">★ Merlín</span>«McBurney, Rovsing y Blumberg no pueden no saberlos.»</div>
+</div>
+</div>
+
+<!-- 15 HÍGADO -->
+<h2><span class="num">15</span>Exploración física del hígado</h2>
+<div class="chips"><span class="chip">Bolilla 1</span><span class="chip gris">Ortega pp. 365–366 · Merlín · Argente cap. 41</span></div>
+<div class="box logica"><span class="t">Por qué se palpa en la inspiración</span>El hígado está bajo las costillas derechas y <b>desciende con la inspiración</b> porque lo empuja el diafragma: se lo espera con la mano quieta mientras el paciente inspira hondo. Su tamaño se mide combinando dos datos: el <b>límite superior por percusión</b> y el <b>borde inferior por palpación</b>.</div>
+<div class="lado">
+<div>
+<h4>Inspección</h4>
+<p>Una hepatomegalia importante puede verse como abombamiento del hipocondrio derecho; buscar <b>estigmas de hepatopatía</b> (tema 22).</p>
+<div class="manio"><span class="n">Percusión: hepatometría</span> En la <b>línea medioclavicular derecha, de arriba abajo</b>: el límite superior (paso de sonoridad a matidez) está normalmente en el <b>5.º espacio intercostal</b>. <span class="r">Distancia entre el límite superior y el borde inferior: <b>9 a 12 cm</b>. La matidez desaparece con aire libre (<b>Jobert</b>).</span></div>
+<div class="box ojo"><span class="t">Palpable no es hepatomegalia (Argente)</span>En casi la mitad de las personas el hígado se palpa en inspiración profunda; un hígado <b>descendido</b> (enfisema, derrame) se palpa más abajo con altura normal (≤ 12 cm). Lo que define el tamaño es la <b>hepatometría</b>, no el borde solo.</div>
+</div>
+<figure class="muyalto"><img src="b01_p02_4.jpg"><figcaption><b>Hepatometría</b> en la línea medioclavicular.</figcaption></figure>
+</div>
+<h4>Palpación: maniobras monomanuales y bimanuales</h4>
+<div class="dos">
+<div class="manio"><span class="n">Monomanual simple</span> Médico a la derecha; mano derecha de forma oblicua, desde la <b>FID hacia el reborde</b> por la línea medioclavicular, hundiendo en la espiración y esperando el borde en la <b>inspiración profunda</b>.</div>
+<div class="manio"><span class="n">Mano en cuchara (en gancho)</span> Mano derecha en sentido <b>transversal al borde hepático</b>, con los dedos flexionados en gancho bajo el reborde costal: el borde se desliza sobre los pulpejos al inspirar.</div>
+<div class="manio"><span class="n">Chauffard (peloteo hepático)</span> La mano izquierda por detrás, debajo de la 12.ª costilla, da <b>impulsos hacia adelante</b> desde la región lumbar; la derecha, adelante, percibe el choque del hígado. Útil con ascitis.</div>
+<div class="manio"><span class="n">Gilbert</span> Las manos <b>perpendiculares entre sí</b>, unidas por las puntas de índice y medio, avanzan hacia el reborde. Útil en hígados blandos (esteatosis).</div>
+<div class="manio"><span class="n">Enganche de Mathieu</span> El médico <b>mira hacia los pies</b> del paciente; con las manos oblicuas y los dedos en gancho, «engancha» el borde hepático en la inspiración.</div>
+<div class="manio"><span class="n">Güemes</span> La mano izquierda en la región posterior como sostén, cruzando la 12.ª costilla y empujando hacia adelante; la derecha palpa en cuchara.</div>
+</div>
+<div class="figs f6">
+<figure><img src="b07_p07_4.jpg"><figcaption><b>Monomanual</b></figcaption></figure>
+<figure><img src="b07_p08_0.jpg"><figcaption><b>En cuchara</b></figcaption></figure>
+<figure><img src="b07_p08_1.jpg"><figcaption><b>Chauffard</b></figcaption></figure>
+<figure><img src="b07_p08_2.jpg"><figcaption><b>Gilbert</b></figcaption></figure>
+<figure><img src="b07_p08_3.jpg"><figcaption><b>Mathieu</b></figcaption></figure>
+<figure><img src="b07_p08_4.jpg"><figcaption><b>Güemes</b></figcaption></figure>
+</div>
+<table>
+<tr><th>Qué describo</th><th>Normal</th><th>Patológico → pensar en</th></tr>
+<tr><td class="k">Altura bajo el reborde</td><td>≤ 1 cm (o no se palpa)</td><td>Hepatomegalia (con hepatometría &gt; 12 cm)</td></tr>
+<tr><td class="k">Borde · superficie</td><td>Romo, liso</td><td>Filoso (cirrosis) · nodular (cirrosis micronodular; metástasis macronodular)</td></tr>
+<tr><td class="k">Consistencia</td><td>Blanda</td><td>Firme (cirrosis) · <b>pétrea</b> (metástasis) · blanda y grande (hepatitis aguda, esteatosis)</td></tr>
+<tr><td class="k">Sensibilidad</td><td>Indoloro</td><td>Doloroso: hígado de estasis (IC derecha), hepatitis, absceso</td></tr>
+</table>
+<p class="pie">Vesícula: normalmente no se palpa; <b>Murphy</b> (colecistitis) · vesícula palpable indolora en un ictérico = Courvoisier-Terrier / Bard y Pick (tema 21).</p>
+
+<!-- 16 BAZO -->
+<h2><span class="num">16</span>Exploración física del bazo</h2>
+<div class="chips"><span class="chip">Bolillas 2 y 17</span><span class="chip gris">Ortega pp. 366–367 · Merlín · Argente cap. 41 y 62-3</span></div>
+<div class="box logica"><span class="t">Por qué se empieza abajo</span>El bazo normal <b>no se palpa</b>: está profundo en el hipocondrio izquierdo, bajo las costillas 9 a 11. Para palparse debe aumentar <b>2 o 3 veces</b>, y crece <b>hacia abajo, adelante y hacia la FID</b>: por eso la palpación empieza lejos (FID) y sube hacia él, para no pasarle por encima a un bazo grande.</div>
+<div class="lado">
+<div>
+<div class="manio"><span class="n">Percusión</span> <b>Traube mate</b> → esplenomegalia. <b>Punto de Castell</b>: último espacio intercostal en la línea axilar anterior izquierda, en decúbito dorsal: normalmente sonoro; mate (o que se vuelve mate en la inspiración) = esplenomegalia. En Schuster, la matidez esplénica normal ocupa entre la 9.ª y 11.ª costilla en la axilar media. <span class="r">La percusión es más sensible que la palpación (Castell ≈ 82 %): por eso el examen <b>empieza por percutir</b>; si Castell no es mate, la palpación no es necesaria.</span></div>
+<h4>Palpación: 6 maniobras (bolilla 2)</h4>
+<p><b>a) A la derecha del paciente, en decúbito dorsal</b> (3):</p>
+<ul>
+<li><b>Bimanual a la derecha</b>: la mano izquierda (sostén) levanta y lleva hacia adentro y arriba la parrilla costal izquierda; la derecha, de plano, empieza sobre la sínfisis o la FID y avanza hacia la celda esplénica: progresa en la espiración y queda <b>al acecho en la inspiración</b> hasta sentir el resalto del borde.</li>
+<li><b>Monomanual a la derecha</b>: igual pero sin mano de sostén; para esplenomegalias grandes o para controlar una ya conocida.</li>
+<li><b>Galambos</b>: si la tensión de la pared dificulta palpar, la mano izquierda presiona en sentido perpendicular sobre la pared vecina y la <b>relaja</b>; la derecha palpa.</li>
+</ul>
+</div>
+<figure class="alto"><img src="b02_p02_4.jpg"><figcaption><b>Punto de Castell</b> (último espacio intercostal, axilar anterior).</figcaption></figure>
+</div>
+<p><b>b) A la izquierda del paciente</b>: en decúbito dorsal, <b>mano en cuchara</b> que engancha el reborde costal izquierdo y espera el borde en la inspiración profunda; <b>variante de Middleton</b>: el paciente pone su antebrazo izquierdo flexionado detrás de la espalda, presionando las costillas 10–12 hacia adelante. En <b>posición de Schuster</b> (decúbito lateral derecho a 45°, pierna izquierda semiflexionada, derecha extendida):</p>
+<div class="dos">
+<div class="manio"><span class="n">Naegeli</span> Paciente en Schuster; la mano derecha del examinador desplaza la parrilla costal hacia abajo y la izquierda, <b>en cuchara bajo el reborde</b>, busca el borde en la inspiración profunda. Facilita el descenso del bazo.</div>
+<div class="manio"><span class="n">Merlo</span> Paciente en Schuster; el examinador <b>sentado detrás</b>, mirando los pies; la mano izquierda levanta la pared desde la FID (Galambos) y la derecha palpa en cuchara. Relaja la pared y evita el «tironeo» del pedículo.</div>
+</div>
+<div class="figs f5">
+<figure><img src="b07_p08_5.jpg"><figcaption><b>Bimanual a la derecha</b>.</figcaption></figure>
+<figure><img src="b07_p09_1.jpg"><figcaption><b>Galambos</b>.</figcaption></figure>
+<figure><img src="b07_p09_2.jpg"><figcaption><b>A la izquierda</b>: cuchara / Middleton.</figcaption></figure>
+<figure><img src="b07_p09_4.jpg"><figcaption><b>Naegeli</b> (Schuster).</figcaption></figure>
+<figure><img src="b07_p09_5.jpg"><figcaption><b>Merlo</b> (Schuster).</figcaption></figure>
+</div>
+<div class="dos">
+<div><b>Interpretación</b>: se palpa normalmente solo en la ptosis o el posparto. Si se palpa, describir cuánto sobrepasa el reborde, la <b>escotadura</b>, consistencia y dolor. <b>Masiva</b> (&gt; 8 cm bajo el reborde, llega a la línea biilíaca): leucemia mieloide crónica, mieloproliferativos, Gaucher, paludismo, talasemia mayor. Blanda y dolorosa: proceso agudo (endocarditis); dura e indolora: crónica (hipertensión portal).</div>
+<div class="box ojo"><span class="t">Lo que la simula</span>Riñón izquierdo grande, tumor del ángulo esplénico del colon, lóbulo izquierdo del hígado. El bazo se reconoce por su <b>escotadura</b> y porque <b>desciende con la inspiración</b>. Imagen de elección: ecografía (eje mayor normal hasta 13 cm).</div>
+</div>
+
+<!-- 17 INTESTINO -->
+<h2><span class="num">17</span>Exploración física del intestino</h2>
+<div class="chips"><span class="chip">Bolilla 13</span><span class="chip gris">Ortega pp. 363–364 · Merlín · Argente cap. 41</span></div>
+<div class="box logica"><span class="t">Qué se palpa y por qué</span>El intestino <b>delgado no se palpa</b>. Del grueso se palpan normalmente el <b>ciego</b> y el <b>sigmoides</b>, porque están fijos y cerca de la pared, en las fosas ilíacas; el ascendente, el transverso y el descendente en condiciones normales no se palpan.</div>
+<div class="dos">
+<div class="manio"><span class="n">Deslizamiento de Glénard y Hausmann</span> Técnica base para vísceras huecas: <b>ambas manos unidas por la punta de los dedos</b> se hunden en forma oblicua y se <b>deslizan perpendicularmente al eje del segmento</b>, haciéndolo rodar bajo los dedos contra el plano posterior.</div>
+<div class="manio"><span class="n">Ciego (FID): monomanual</span> Examinador a la derecha; mano derecha <b>transversal al eje del ciego</b>, dedos semiflexionados que se deslizan perpendicularmente, hacia afuera y viceversa, buscando sus bordes interno y externo. <span class="r">Normal: elástico, móvil, indoloro, con <b>gorgoteo</b> hidroaéreo.</span></div>
+<div class="manio"><span class="n">Sigaud I · Sigaud II · Pron</span> <b>Sigaud I</b>: la mano izquierda hace una pinza sobre el colon ascendente (pulgar en el flanco, dedos en la región lumbar): distiende el ciego y facilita palparlo. <b>Sigaud II</b>: deslizar el <b>borde cubital</b> de la mano derecha de afuera hacia adentro, transversal al eje. <b>Pron</b>: igual con el <b>borde radial</b> del índice derecho.</div>
+<div class="manio"><span class="n">Colon ascendente, transverso y descendente</span> En condiciones normales <b>no se palpan</b>; el transverso a veces, como un cilindro en el mesogastrio.</div>
+<div class="manio"><span class="n">Sigmoides (FII)</span> Examinador <b>a la izquierda</b>; mano derecha con los dedos semiflexionados deslizándose perpendicular a su eje, de adentro hacia afuera y viceversa (monomanual), o bimanual con Glénard. <span class="r">Normal: <b>cilindro rodante</b>, móvil, indoloro; <b>fecaloma</b>: masa que se deja marcar con el dedo.</span></div>
+</div>
+<div class="figs f4">
+<figure><img src="b07_p06_2.jpg"><figcaption><b>Glénard y Hausmann</b>.</figcaption></figure>
+<figure><img src="b07_p06_3.jpg"><figcaption><b>Ciego</b> monomanual.</figcaption></figure>
+<figure><img src="b07_p06_4.jpg"><figcaption><b>Sigaud I</b>.</figcaption></figure>
+<figure><img src="b07_p07_2.jpg"><figcaption><b>Sigmoides</b>.</figcaption></figure>
+</div>
+<p>Completan el examen: <b>auscultación</b> de los RHA, <b>percusión</b> (timpanismo por distensión) y el <b>tacto rectal</b> (esfínter, ampolla, próstata, masas, dolor en el fondo de saco de Douglas en la peritonitis, color de la materia fecal: melena, sangre).</p>
+
+<!-- 18 DIGESTIVO ALTO + DOLOR AGUDO -->
+<h2><span class="num">18</span>Síntomas digestivos altos y paciente con dolor abdominal agudo</h2>
+<div class="chips"><span class="chip">Bolilla 8</span><span class="chip gris">Ortega pp. 368–376 · Merlín · Argente cap. 39 y 44-1</span></div>
+<h3>A) Síntomas digestivos altos</h3>
+<div class="box logica"><span class="t">Por qué aparecen</span>El esfínter esofágico inferior impide que el ácido suba: si se relaja (o hay hernia hiatal) el ácido quema el esófago → <b>pirosis</b>, que empeora acostado y después de comer (se pierde la gravedad). Si el píloro se cierra, el estómago no se vacía: lucha (peristaltismo visible), se agota (chapoteo) y vomita comida de horas antes.</div>
+<table>
+<tr><th>Síntoma</th><th>Qué es</th><th>Orienta a</th></tr>
+<tr><td class="k">Pirosis</td><td>Ardor retroesternal que asciende desde el epigastrio; empeora con comidas y decúbito, calma con antiácidos</td><td>ERGE</td></tr>
+<tr><td class="k">Regurgitación</td><td>Contenido gástrico a la boca <b>sin esfuerzo ni náuseas</b></td><td>ERGE, acalasia</td></tr>
+<tr><td class="k">Disfagia · odinofagia</td><td>Dificultad · dolor al tragar</td><td>Esófago (cáncer: disfagia progresiva)</td></tr>
+<tr><td class="k">Dispepsia</td><td>Dolor o malestar crónico o recurrente en el abdomen superior; síndrome, no síntoma aislado</td><td>Orgánica (úlcera, ERGE, cáncer gástrico) o funcional (Roma: plenitud, saciedad precoz, dolor o ardor epigástrico, 3 meses)</td></tr>
+<tr><td class="k">Náuseas, vómitos, hematemesis</td><td>Ver temas 19 y 25</td><td>—</td></tr>
+</table>
+<div class="dos">
+<div><b>Síndrome esofágico</b>: disfagia, pirosis, dolor torácico, regurgitación y odinofagia (ERGE, esofagitis, acalasia, cáncer, várices). <b>Síndrome pilórico</b>: obstrucción del píloro (úlcera cicatrizal, tumor) → vómitos de retención (&gt; 12 h, nunca biliosos), saciedad precoz, adelgazamiento; al examen <b>peristaltismo gástrico visible</b> y <b>bazuqueo en ayunas</b>.</div>
+<div class="box ojo"><span class="t">Signos de alarma → endoscopia</span>Edad &gt; 55 años (Merlín dice &gt; 50), pérdida de peso, disfagia progresiva, hematemesis o anemia, vómitos persistentes, ictericia, AINE, antecedentes familiares. No rotular como funcional sin descartar lo orgánico.</div>
+</div>
+
+<h3>B) Paciente con dolor abdominal agudo</h3>
+<div class="box def"><span class="t">Definición</span><b>Abdomen agudo</b>: cuadro cuyo síntoma principal es un dolor abdominal de comienzo agudo (&lt; 7 días) que muchas veces exige una decisión rápida, médica o quirúrgica. Es un diagnóstico sindrómico.</div>
+<div class="box logica"><span class="t">Tres tipos de dolor</span><b>Visceral</b>: del órgano (distensión, isquemia, inflamación); vago, mal localizado, en la línea media, con náuseas y sudoración; el paciente está inquieto. <b>Somático (parietal)</b>: del peritoneo parietal; preciso, localizado, empeora al moverse, toser o respirar; el paciente está inmóvil. <b>Referido</b>: lejos del órgano, porque comparten segmento medular. La apendicitis los muestra todos: empieza periumbilical (visceral) y migra a la FID (somático).</div>
+<div class="dos">
+<div>
+<h4>Manejo inicial (bolilla 8)</h4>
+<ol>
+<li><b>Evaluar gravedad</b> (ABCDE: vía aérea, respiración, circulación —TA, FC—, estado neurológico, exposición).</li>
+<li><b>Signos de alarma</b>: dolor intenso súbito, abdomen en tabla, fiebre, hipotensión, vómitos persistentes, sangrado → <b>cirugía urgente</b>.</li>
+<li><b>Interrogatorio dirigido</b>: inicio súbito o progresivo, tipo (cólico o continuo), localización e irradiación, desencadenantes, síntomas asociados (fiebre, vómitos, diarrea, disuria, sangrado), fecha de última menstruación.</li>
+<li><b>Examen físico completo</b>: inspección, auscultación antes de palpar, percusión (Jobert), palpación de lo que no duele a lo que duele (defensa, rebote, puntos), orificios herniarios y <b>tacto rectal</b>.</li>
+<li><b>Estudios</b>: hemograma, PCR, función hepática, amilasa/lipasa, <b>prueba de embarazo</b>, orina; ecografía (primera línea), Rx de pie, TC.</li>
+</ol>
+</div>
+<div>
+<table>
+<tr><th>Clasificación</th><th>Ejemplos · clave</th></tr>
+<tr><td class="k">Médico</td><td>Gastroenteritis, hepatitis, pielonefritis, litiasis renal, cetoacidosis, porfiria; neumonía basal e IAM inferior (referidos) · <b>sin irritación peritoneal</b></td></tr>
+<tr><td class="k">Quirúrgico</td><td>Inflamatorio (apendicitis, colecistitis) · obstructivo (bridas, hernias) · perforativo (úlcera) · vascular (isquemia mesentérica) · hemorrágico (aneurisma roto, ectópico) · <b>con defensa y rebote</b></td></tr>
+<tr><td class="k">Ginecológico</td><td>Mujer en edad fértil: embarazo ectópico, quiste roto, torsión ovárica, EPI, endometriosis · asociado al ciclo</td></tr>
+</table>
+<table>
+<tr><th>Íleo</th><th>Mecánico</th><th>Paralítico</th></tr>
+<tr><td class="k">Dolor</td><td>Cólico</td><td>Poco propio</td></tr>
+<tr><td class="k">RHA</td><td>De lucha, metálicos</td><td>Silencio</td></tr>
+</table>
+</div>
+</div>
+<div class="box oral"><span class="t">Frase de la bolilla</span><p>«El dolor abdominal se aborda evaluando primero la gravedad y los signos de alarma; luego anamnesis dirigida, examen físico y estudios. Se clasifica en abdomen médico, quirúrgico y ginecológico, y lo fundamental es identificar el quirúrgico por los signos peritoneales, porque requiere resolución urgente.»</p></div>
+
+<!-- 19 VÓMITOS -->
+<h2><span class="num">19</span>Náuseas y vómitos</h2>
+<div class="chips"><span class="chip">Bolilla 20</span><span class="chip gris">Merlín · Argente cap. 39-3</span></div>
+<div class="box def"><span class="t">Definiciones</span><b>Vómito</b>: expulsión oral violenta del contenido gástrico. <b>Náusea</b>: deseo inminente de vomitar. <b>Arcadas</b>: contracciones rítmicas forzadas sin expulsión. Se diferencia de la <b>regurgitación</b> (sin esfuerzo ni náusea) y la <b>rumiación</b>.</div>
+<div class="box logica"><span class="t">Mecanismo</span>Reflejo coordinado por el <b>centro del vómito</b> del bulbo, al que llegan aferencias del tubo digestivo (vagales), del laberinto, de la corteza y de la <b>zona quimiorreceptora gatillo</b> (área postrema, sin barrera hematoencefálica: fármacos, uremia, cetoacidosis). Por eso la causa puede estar <b>fuera del abdomen</b>. Ejecución: contracción del diafragma y la pared con el esfínter esofágico relajado y la glotis cerrada.</div>
+<div class="dos nobreak">
+<table>
+<tr><th>Según mecanismo</th><th></th></tr>
+<tr><td class="k">Central</td><td>Sin náuseas previas, «en chorro», con cambios de posición: hipertensión endocraneana</td></tr>
+<tr><td class="k">Periférico</td><td>Gastroduodenal, con náuseas; puede calmar el dolor (úlcera)</td></tr>
+<tr><td class="k">Reflejo</td><td>Extragastroduodenal (apendicitis, peritonitis); no calma</td></tr>
+</table>
+<table>
+<tr><th>Según contenido</th><th>Orienta a</th></tr>
+<tr><td class="k">Alimenticio sin digerir</td><td>Esófago (acalasia, estenosis)</td></tr>
+<tr><td class="k">De retención (&gt; 12 h)</td><td>Síndrome pilórico; nunca bilioso</td></tr>
+<tr><td class="k">Bilioso</td><td>Obstrucción por debajo de Vater, vómitos reiterados</td></tr>
+<tr><td class="k">Hemático / borra de café</td><td>HD alta, Mallory-Weiss</td></tr>
+<tr><td class="k">Fecaloide</td><td>Obstrucción intestinal baja</td></tr>
+</table>
+</div>
+<p><b>Horario</b>: matinal (embarazo, uremia, alcohol, hipertensión endocraneana) · tardío, horas después de comer (obstrucción pilórica). <b>Acompañantes</b>: vértigo y acúfenos (laberinto), cefalea y rigidez de nuca (SNC), fiebre y diarrea (gastroenteritis). <b>Complicaciones</b>: <b>Mallory-Weiss</b> (desgarro de la unión esofagogástrica), <b>Boerhaave</b> (rotura esofágica), aspiración, deshidratación, hipopotasemia y alcalosis metabólica.</p>
+
+<!-- 20 CONSTIPACIÓN -->
+<h2><span class="num">20</span>Constipación</h2>
+<div class="chips"><span class="chip">Bolilla 2</span><span class="chip gris">Merlín · Argente cap. 39-6</span></div>
+<div class="box def"><span class="t">Definición (Roma)</span>Impresión de alteración de la evacuación. Funcional: <b>dos o más</b> de — esfuerzo evacuatorio, heces duras, sensación de evacuación incompleta, <b>&lt; 3 evacuaciones por semana</b> — en los últimos 3 meses, con comienzo al menos 6 meses antes.</div>
+<div class="box logica"><span class="t">Por qué</span>Defecar requiere materia fecal de buena consistencia, un colon que la empuje y un recto y piso pelviano que la evacuen: falla cualquiera de los tres. Cuanto más tiempo queda en el colon, más agua se absorbe: sale dura y en bolitas (Bristol 1–2).</div>
+<div class="dos">
+<table>
+<tr><th>Tipo</th><th>Ejemplos</th></tr>
+<tr><td class="k">Aguda</td><td>Viaje, cambio de dieta, fármacos</td></tr>
+<tr><td class="k">Funcional</td><td>Tránsito normal o lento, disfunción del piso pelviano</td></tr>
+<tr><td class="k">Secundaria</td><td>Dieta pobre en fibra (la más frecuente), opioides, anticolinérgicos, hierro, hipotiroidismo, neurológicas, embarazo</td></tr>
+<tr><td class="k">Mecánica</td><td>Cáncer de colon, estenosis, lesiones anorrectales</td></tr>
+</table>
+<table>
+<tr><th>Bristol</th><th>Aspecto → significado</th></tr>
+<tr><td class="k">1–2</td><td>Bolitas duras · salchicha con grumos → constipación</td></tr>
+<tr><td class="k">3–4</td><td>Salchicha agrietada o lisa → normal</td></tr>
+<tr><td class="k">5–7</td><td>Trozos blandos · pastosa · líquida → diarrea</td></tr>
+</table>
+</div>
+<p><b>Examen en tres focos</b>: abdomen (distensión, <b>fecaloma</b> en FII) · anorrectal (hemorroides, fisuras, prolapso; reflejo anal; <b>tacto rectal</b>: tono, masas, respuesta al pujo) · neurológico. <b>Alarma → colonoscopia</b>: &gt; 50 años, pérdida de peso, anemia, sangre, comienzo reciente, antecedente familiar de cáncer de colon.</p>
+
+<!-- 21 ICTERICIA -->
+<h2><span class="num">21</span>Ictericia</h2>
+<div class="chips"><span class="chip">Bolilla 7 (y 12, 16, 17)</span><span class="chip gris">Ortega «Ictericia» pp. 10–14 · Merlín · Argente cap. 13 y 42-11</span></div>
+<div class="box def"><span class="t">Definición</span>Coloración amarilla de <b>piel, mucosas y escleróticas</b> cuando la bilirrubina sérica supera <b>2 mg/dL</b>. Valores normales: total 0,3–1 · directa 0,1–0,4 · indirecta 0,2–0,9 mg/dL. Entre 1 y 2 = hiperbilirrubinemia subclínica (no se ve).</div>
+<div class="box ojo"><span class="t">Seudoictericia</span>Piel amarilla (sobre todo palmas) con <b>escleróticas blancas</b> y bilirrubina normal: <b>carotenos</b> (zanahoria, zapallo), insuficiencia renal crónica, fármacos.</div>
+
+<h3>Mecanismo: el viaje de la bilirrubina</h3>
+<div class="lado ancho">
+<div>
+<ol>
+<li>Los glóbulos rojos viejos se destruyen → hemoglobina → <b>bilirrubina indirecta</b> (no conjugada): liposoluble, viaja <b>unida a la albúmina</b>, <b>no se filtra por el riñón</b> (no da coluria).</li>
+<li>El hepatocito la <b>capta</b> (falla en Gilbert), la <b>conjuga</b> con ácido glucurónico (falla en Crigler-Najjar) y la <b>excreta</b> a la bilis como <b>directa</b> (falla en Dubin-Johnson y Rotor).</li>
+<li>La directa es <b>hidrosoluble</b>: si sube en sangre se filtra y tiñe la orina (<b>coluria</b>).</li>
+<li>En el intestino las bacterias la transforman en estercobilinógeno (color de las heces) y urobilinógeno; parte vuelve al hígado (circulación enterohepática). Si la bilis no llega al intestino → heces blancas (<b>acolia</b>).</li>
+</ol>
+<div class="box logica"><span class="t">De ahí sale todo</span>Si sobra <b>indirecta</b> (hemólisis): ictericia sin coluria, heces hipercólicas. Si sube la <b>directa</b> (hígado enfermo u obstrucción): coluria. Si además la bilis no sale: acolia y <b>prurito</b> (los ácidos biliares se depositan en la piel).</div>
+</div>
+<figure class="muyalto"><img src="b07_p15_0.jpg"><figcaption><b>Metabolismo de la bilirrubina</b> (bolilla 7).</figcaption></figure>
+</div>
+
+<h3>Clasificación y causas</h3>
+<table>
+<tr><th></th><th>Prehepática</th><th>Hepática (hepatocelular)</th><th>Poshepática (obstructiva)</th></tr>
+<tr><td class="k">Bilirrubina</td><td>Indirecta</td><td>Indirecta (captación/conjugación) o directa (excreción, hepatitis)</td><td>Directa</td></tr>
+<tr><td class="k">Causas</td><td>Hemólisis, paludismo, reabsorción de hematomas</td><td>Captación/conjugación: <b>Gilbert</b> (el más común), Crigler-Najjar · excreción: hepatitis viral, alcohólica, por fármacos, cirrosis, Dubin-Johnson, Rotor</td><td>Litiasis (coledocolitiasis), <b>cáncer de cabeza de páncreas</b>, tumores de la vía biliar, ampuloma</td></tr>
+<tr><td class="k">Orina</td><td>Sin coluria</td><td>Coluria (caoba)</td><td>Coluria</td></tr>
+<tr><td class="k">Heces</td><td><b>Hipercólicas</b> (oscuras)</td><td>Normocólicas</td><td><b>Acólicas</b> (masilla)</td></tr>
+<tr><td class="k">Tono</td><td><b>Flavínica</b> (amarillo pálido)</td><td><b>Rubínica</b> (amarillo rojizo)</td><td><b>Verdínica</b> (verde aceituna) → <b>melánica</b> si es crónica</td></tr>
+<tr><td class="k">Otros</td><td>Anemia, esplenomegalia</td><td>Mayor compromiso general</td><td>Prurito, lesiones de rascado; «<b>más ictérico que enfermo</b>»</td></tr>
+</table>
+
+<h3>Clínica: el interrogatorio orienta</h3>
+<table>
+<tr><th>Dato</th><th>Orienta a</th></tr>
+<tr><td class="k">Comienzo</td><td><b>Brusco</b>: hepatitis, drogas, litiasis · <b>lento, insidioso</b>: cirrosis, cáncer de cabeza de páncreas, ampuloma</td></tr>
+<tr><td class="k">Dolor</td><td>Cólico intenso en hipocondrio derecho irradiado al hombro, tras comidas grasas: <b>colelitiasis</b> · en hemicinturón: pancreatitis</td></tr>
+<tr><td class="k">Prurito</td><td>Colestasis (obstructiva), a menudo palmoplantar, sin sarpullido</td></tr>
+<tr><td class="k">Fiebre y escalofríos</td><td>Hepatitis viral o alcohólica, colangitis, absceso</td></tr>
+<tr><td class="k">Pérdida de peso</td><td>Cáncer de cabeza de páncreas</td></tr>
+<tr><td class="k">Terreno</td><td>Mujer &gt; 40, obesa, multípara (<b>4 F</b>) → litiasis · sexo sin protección, drogas EV → hepatitis B y C · alcohol · fármacos (isoniacida, rifampicina) · embarazo del 3.er trimestre · viajes, contactos (hepatitis A)</td></tr>
+</table>
+
+<h3>Examen físico</h3>
+<div class="lado ancho">
+<div>
+<div class="manio"><span class="n">Inspección con luz natural</span> Primero en <b>escleróticas, conjuntivas, paladar blando y frenillo lingual</b> (la bilirrubina se deposita en los tejidos más perfundidos y con más fibras elásticas); después piel, palmas y plantas. Buscar <b>lesiones de rascado</b> (colestasis), xantelasmas y xantomas (colestasis crónica), estigmas de cirrosis (hábito de Chvostek: vello pubiano ginecoide, ginecomastia, circulación colateral, ascitis), adenopatías, ganglio de Virchow.</div>
+<div class="manio"><span class="n">Palpación</span> <b>Hígado</b>: grande, blando y doloroso (hepatitis aguda) · firme de borde filoso (cirrosis) · <b>pétreo y nodular</b> (metástasis). <b>Vesícula</b>: normalmente no se palpa; palpable e indolora en un ictérico → <b>Courvoisier-Terrier</b> / <b>Bard y Pick</b>. <b>Bazo</b>: esplenomegalia → hemólisis o hipertensión portal.</div>
+</div>
+<figure class="muyalto"><img src="b07_p16_0.jpg"><figcaption><b>Ictericia</b> en piel y escleróticas (bolilla 7).</figcaption></figure>
+</div>
+<div class="dos">
+<div class="box ojo"><span class="t">★ Ley de Courvoisier-Terrier (Ortega)</span>«Toda ictericia progresiva, de varios meses, con <b>vesícula palpable no dolorosa</b> y gran pérdida de peso es <b>cáncer de cabeza de páncreas</b> hasta que se demuestre lo contrario.» En la litiasis la vesícula no se distiende porque su pared está fibrosada por la inflamación crónica.</div>
+<div class="box logica"><span class="t">Síndromes que se arman (bolilla 7)</span><b>Hemolítico</b>: BI + ictericia flavínica + anemia + esplenomegalia · <b>HTP</b>: BD + cirrosis + ascitis + esplenomegalia + várices · <b>Coledociano</b>: obstrucción de la vía biliar extrahepática → tríada <b>ictericia, coluria y acolia</b>, con prurito.</div>
+</div>
+<div class="dos">
+<div>
+<h4>Colangitis</h4>
+<p>Infección de una vía biliar obstruida: emergencia. <b>Tríada de Charcot</b>: dolor en hipocondrio derecho, ictericia y fiebre con escalofríos. <b>Péntada de Reynolds</b>: + hipotensión (shock) + confusión.</p>
+<h4>Hiperbilirrubinemias hereditarias ★</h4>
+<table>
+<tr><th>Síndrome</th><th>Defecto</th><th>Bili</th></tr>
+<tr><td class="k">Gilbert</td><td>Captación (el más común)</td><td>Indirecta</td></tr>
+<tr><td class="k">Crigler-Najjar</td><td>Conjugación</td><td>Indirecta</td></tr>
+<tr><td class="k">Dubin-Johnson · Rotor</td><td>Excreción</td><td>Directa</td></tr>
+</table>
+</div>
+<div>
+<h4>Diagnóstico</h4>
+<table>
+<tr><th>Estudio</th><th>Qué indica</th></tr>
+<tr><td class="k">Bilirrubina total y fracciones</td><td>Predominio indirecta o directa</td></tr>
+<tr><td class="k">Hemólisis</td><td>LDH ↑, reticulocitos ↑, haptoglobina ↓</td></tr>
+<tr><td class="k">Necrosis</td><td>GPT &gt; GOT: viral · GOT &gt; GPT: alcohólica</td></tr>
+<tr><td class="k">Colestasis</td><td>FAL, GGT, 5-nucleotidasa, BD, colesterol ↑</td></tr>
+<tr><td class="k">Función</td><td>Albúmina ↓, Quick prolongado</td></tr>
+<tr><td class="k">Prueba de Koller</td><td>Vitamina K 10 mg/día IM × 3 días: si el Quick se corrige → colestasis (falta absorber vit. K); si no → insuficiencia hepatocelular</td></tr>
+<tr><td class="k">Imágenes</td><td><b>Ecografía primero</b> (dilatación de la vía, cálculos) → TC, colangiorresonancia, CPRE</td></tr>
+</table>
+</div>
+</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«La ictericia es la coloración amarilla de piel, mucosas y escleróticas cuando la bilirrubina supera 2 mg/dL. La indirecta viaja unida a la albúmina y no se filtra; el hígado la conjuga en directa, hidrosoluble, que sí pasa a la orina. Se clasifica en prehepática, por hemólisis, con indirecta, sin coluria, heces hipercólicas y tono flavínico; hepática, por hepatitis, cirrosis, fármacos o Gilbert, con tono rubínico; y poshepática u obstructiva, por litiasis o cáncer de páncreas, con directa, coluria, acolia, prurito y tono verdínico. En el interrogatorio busco comienzo, dolor, prurito, fiebre, pérdida de peso, terreno, color de orina y heces. Al examen la busco con luz natural en escleróticas y frenillo, y palpo hígado, vesícula —Courvoisier-Terrier— y bazo.»</p></div>
+
+<!-- 22 HTP -->
+<h2><span class="num">22</span>Síndrome de hipertensión portal</h2>
+<div class="chips"><span class="chip">Bolilla 10 (y 15)</span><span class="chip gris">Ortega pp. 397–398 · Merlín · Argente cap. 42-13 y 44-2</span></div>
+<div class="box def"><span class="t">Definición</span>Aumento sostenido de la presión de la vena porta <b>&gt; 12 mmHg</b> (normal 8–10; Merlín da &gt; 10). La causa más frecuente es la <b>cirrosis</b>.</div>
+<div class="box logica"><span class="t">Por qué aparece todo lo demás</span>La sangre del intestino y el bazo pasa por la porta al hígado. Si encuentra resistencia, la presión sube hacia atrás (el sistema porta <b>no tiene válvulas</b>): el <b>bazo se agranda</b> y se abren <b>atajos hacia las cavas</b> donde ambos sistemas se tocan: esófago (<b>várices</b>), ombligo (<b>cabeza de medusa</b>, vena umbilical recanalizada) y recto (hemorroides). La sangre que evita el hígado lleva tóxicos al cerebro (<b>encefalopatía</b>).</div>
+<div class="dos">
+<table>
+<tr><th>Sitio del obstáculo</th><th>Ejemplos</th></tr>
+<tr><td class="k">Prehepática</td><td>Trombosis de la porta o la esplénica (hígado sano: esplenomegalia y várices, <b>sin ascitis</b>)</td></tr>
+<tr><td class="k">Intrahepática</td><td>Presinusoidal (esquistosomiasis) · sinusoidal (<b>cirrosis</b>) · postsinusoidal (venooclusiva)</td></tr>
+<tr><td class="k">Poshepática</td><td>Budd-Chiari, IC derecha, pericarditis constrictiva (hepatomegalia dolorosa, ascitis, ingurgitación yugular si es cardíaca)</td></tr>
+</table>
+<figure class="alto"><img src="b10_p03_0.jpg"><figcaption><b>Cabeza de medusa</b>: circulación colateral periumbilical.</figcaption></figure>
+</div>
+<table>
+<tr><th>Manifestación</th><th>Qué es</th></tr>
+<tr><td class="k">Circulación colateral</td><td>Portocava superior (la más común: del ombligo hacia el tórax); cabeza de medusa (la sangre va a ambas cavas)</td></tr>
+<tr><td class="k">Várices esofágicas</td><td>30 % de las cirrosis compensadas, 60 % de las descompensadas; su rotura es la complicación más grave (HDA, mortalidad 20 %)</td></tr>
+<tr><td class="k">Esplenomegalia</td><td>Con hiperesplenismo (pancitopenia)</td></tr>
+<tr><td class="k">Ascitis</td><td>GASA ≥ 1,1</td></tr>
+<tr><td class="k">Encefalopatía</td><td>Asterixis, confusión, coma</td></tr>
+</table>
+<div class="figs f4">
+<figure><img src="b01_p01_0.jpg"><figcaption>Ictericia, <b>arañas vasculares</b>, eritema palmar.</figcaption></figure>
+<figure><img src="b01_p01_1.jpg"><figcaption><b>Encefalopatía</b> (asterixis), uñas de Terry.</figcaption></figure>
+<figure><img src="b01_p01_2.jpg"><figcaption>Vello disminuido, <b>ascitis</b>, circulación colateral.</figcaption></figure>
+<figure><img src="b01_p01_3.jpg"><figcaption>Edema de miembros inferiores, <b>ginecomastia</b>.</figcaption></figure>
+</div>
+<p class="pie"><b>Estigmas de hepatopatía crónica</b> que se buscan al examinar a un paciente con HTP (bolilla 1). Diagnóstico: clínica + ecografía Doppler, <b>endoscopia</b> (várices: tamaño &gt; 5 mm y signo rojo = riesgo de sangrado), GASA en la ascitis.</p>
+
+<!-- 23 ASCITIS -->
+<h2><span class="num">23</span>Ascitis</h2>
+<div class="chips"><span class="chip">Bolilla 9</span><span class="chip gris">Ortega pp. 358–359 y 398–399 · Merlín · Argente cap. 41 y 44-2</span></div>
+<div class="box def"><span class="t">Definición</span>Acumulación patológica de líquido libre en la cavidad peritoneal (<b>&gt; 100 mL</b> para Ortega; Merlín dice &gt; 200). El <b>80 %</b> se debe a hipertensión portal por cirrosis; el resto a carcinomatosis, TBC peritoneal, IC, síndrome nefrótico, pancreatitis.</div>
+<div class="dos">
+<table>
+<tr><th>Mecanismo</th><th>Causas</th></tr>
+<tr><td class="k">↑ Presión hidrostática</td><td>HTP (cirrosis), ICC, Budd-Chiari</td></tr>
+<tr><td class="k">↓ Presión oncótica</td><td>Cirrosis, nefrótico, desnutrición</td></tr>
+<tr><td class="k">↑ Permeabilidad</td><td>TBC peritoneal, carcinomatosis, pancreatitis</td></tr>
+<tr><td class="k">Bloqueo linfático</td><td>Tumores, parásitos</td></tr>
+</table>
+<div class="box logica"><span class="t">En el cirrótico</span>La fibrosis sube la presión sinusoidal: sale más linfa de la que se drena y cae al peritoneo. Además la <b>vasodilatación esplácnica</b> hace que el riñón «crea» que falta volumen: renina-angiotensina-aldosterona y ADH retienen sodio y agua, que alimentan la ascitis.</div>
+</div>
+<p><b>Clínica</b>: aumento del perímetro abdominal y de peso; con mucho volumen, disnea y saciedad precoz. Fiebre o dolor → sospechar <b>peritonitis bacteriana espontánea</b>.</p>
+<h4>Examen físico</h4>
+<div class="dos">
+<div class="manio"><span class="n">Inspección</span> Abdomen distendido, <b>flancos abombados (en batracio)</b>, ombligo evertido, circulación colateral, estigmas de cirrosis, hernias.</div>
+<div class="manio"><span class="n">Percusión: matidez de concavidad superior</span> Decúbito dorsal: el líquido cae a los flancos y las asas flotan → <b>timpanismo central y matidez en los flancos, con límite cóncavo hacia arriba</b>. <span class="r">Un tumor, globo vesical o quiste da matidez de <b>límite convexo</b> con flancos sonoros.</span></div>
+<div class="manio"><span class="n">Matidez desplazable</span> Marcar el límite de la matidez en decúbito dorsal; pasar al <b>decúbito lateral</b>, esperar y volver a percutir de arriba abajo («en rayos de sol»): <b>la matidez se desplaza al lado declive</b> y el flanco superior se vuelve timpánico. Repetir del otro lado. <span class="r">Detecta volúmenes moderados.</span></div>
+<div class="manio"><span class="n">Onda ascítica (signo de la oleada)</span> Una mano apoyada en un flanco; un ayudante (o el propio paciente) apoya el borde cubital en la línea media para <b>frenar la onda de la pared</b>; con la otra mano se da un golpe seco en el flanco opuesto. <span class="r">Positiva: la onda llega a la mano receptora → ascitis a tensión (grandes volúmenes).</span></div>
+<div class="manio"><span class="n">Signo del témpano</span> Depresión brusca del hemiabdomen superior derecho: el hígado (o una masa) <b>rebota</b> como un témpano en el agua. Útil con ascitis a tensión.</div>
+<div class="box ojo"><span class="t">★ Merlín</span>La <b>PBE</b> (infección del líquido por translocación bacteriana, sin foco quirúrgico) se diagnostica por paracentesis con <b>PMN ≥ 250/mm³</b>: «se la preguntaron a varios y no la supieron responder».</div>
+</div>
+<div class="figs f5">
+<figure><img src="b07_p03_1.jpg"><figcaption>Matidez de límite <b>convexo</b>: tumor, globo, embarazo.</figcaption></figure>
+<figure><img src="b07_p03_2.jpg"><figcaption>Matidez de límite <b>cóncavo</b>: ascitis.</figcaption></figure>
+<figure><img src="b10_p03_1.jpg"><figcaption>Percusión de los <b>flancos</b>.</figcaption></figure>
+<figure><img src="b10_p03_2.jpg"><figcaption><b>Matidez desplazable</b> en decúbito lateral.</figcaption></figure>
+<figure><img src="b07_p03_5.jpg"><figcaption><b>Onda ascítica</b>.</figcaption></figure>
+</div>
+
+<!-- 24 LÍQUIDO ASCÍTICO -->
+<h2><span class="num">24</span>Examen del líquido ascítico</h2>
+<div class="chips"><span class="chip">Bolillas 16 y 5</span><span class="chip gris">Ortega pp. 399–400 · Merlín · Argente cap. 44-2</span></div>
+<div class="box logica"><span class="t">Por qué el GASA</span>El <b>gradiente albúmina sérica – albúmina ascítica</b> compara la albúmina de la sangre con la del líquido. Si el líquido salió <b>empujado por presión</b> (porta), sale pobre en albúmina: la diferencia es grande (<b>≥ 1,1</b>). Si salió por un peritoneo inflamado o tumoral, sale rico en proteínas: diferencia chica (<b>&lt; 1,1</b>).</div>
+<div class="dos">
+<div class="manio"><span class="n">Paracentesis</span> Decúbito dorsal; punción en la <b>FII, en el punto de Monro</b> (mitad de la línea ombligo–espina ilíaca anterosuperior izquierda; «McBurney invertido» en la clase de Merlín). Antisepsia, anestesia local, aspirar con jeringa (puede guiarse con ecografía). La primera muestra al laboratorio: <b>aspecto, citológico con recuento, albúmina (con la sérica del mismo día), proteínas, glucosa, LDH, cultivo y citología</b>. Si es evacuadora, no sacar grandes volúmenes de golpe.</div>
+<table>
+<tr><th>Dato</th><th>Interpretación</th></tr>
+<tr><td class="k">GASA ≥ 1,1 g/dL</td><td><b>Hipertensión portal</b> (cirrosis, cardíaca, Budd-Chiari)</td></tr>
+<tr><td class="k">GASA &lt; 1,1 g/dL</td><td>Carcinomatosis, TBC, pancreatitis, nefrótico</td></tr>
+<tr><td class="k">PMN ≥ 250/mm³</td><td><b>PBE</b></td></tr>
+<tr><td class="k">Linfocitos</td><td>TBC (ADA ↑) o carcinomatosis</td></tr>
+<tr><td class="k">Aspecto</td><td>Claro, citrino (normal/cirrosis) · turbio (infección) · <b>lechoso</b> (quilosa: TG &gt; 200) · <b>hemático</b> (neoplasia, trauma)</td></tr>
+</table>
+</div>
+<div class="box ojo"><span class="t">★ Ortega</span>El <b>GASA</b> es, junto con el Child-Pugh, lo que más insiste en que hay que saber en el final.</div>
+
+<!-- 25 HD -->
+<h2><span class="num">25</span>Hemorragia digestiva alta y baja</h2>
+<div class="chips"><span class="chip">Bolilla 6 (y 20)</span><span class="chip gris">Ortega pp. 389–392 · Merlín · Argente cap. 42-9</span></div>
+<div class="lado ancho">
+<div>
+<div class="box def"><span class="t">Definición</span>Pérdida de sangre por el tubo digestivo. El <b>ángulo de Treitz</b> la divide en <b>alta</b> (esófago, estómago, duodeno) y <b>baja</b> (yeyuno, íleon, colon, recto y ano).</div>
+<div class="box logica"><span class="t">Por qué la sangre cambia de color</span>La sangre que pasa tiempo en el intestino es degradada por las bacterias y se vuelve <b>negra (melena)</b>: por eso la melena orienta a un sangrado alto y la sangre roja por el ano a uno bajo. Lo primero no es dónde sangra sino <b>cuánto</b>: los signos vitales estiman la pérdida, porque el <b>hematocrito tarda horas en bajar</b> (al principio se pierden plasma y glóbulos en igual proporción).</div>
+</div>
+<figure class="alto"><img src="b06_p09_1.jpg"><figcaption>Duodeno y <b>ángulo de Treitz</b>: límite entre HD alta y baja.</figcaption></figure>
+</div>
+<table>
+<tr><th>Signo</th><th>Qué es</th><th>Origen</th></tr>
+<tr><td class="k">Hematemesis</td><td>Vómito de sangre roja o en «borra de café»</td><td>Siempre alto</td></tr>
+<tr><td class="k">Melena</td><td>Heces negras, alquitranadas, fétidas (≥ 50 mL de sangre y tiempo de tránsito)</td><td>Alto en general (rara vez delgado o colon derecho)</td></tr>
+<tr><td class="k">Hematoquecia</td><td>Sangre roja por el ano, sola o con heces</td><td>Bajo (o alto masivo con tránsito rápido: gravísimo)</td></tr>
+<tr><td class="k">Sangre oculta · anemia ferropénica</td><td>Sangrado crónico imperceptible</td><td>Cualquiera (cáncer de colon)</td></tr>
+</table>
+<div class="dos">
+<table>
+<tr><th>Causas</th><th></th></tr>
+<tr><td class="k">HD alta</td><td><b>Úlcera péptica</b> (&gt; 60 %; AINE, <i>H. pylori</i>), gastritis erosiva, <b>várices esofágicas</b> (cirrosis, peor pronóstico), <b>Mallory-Weiss</b>, esofagitis, cáncer</td></tr>
+<tr><td class="k">HD baja</td><td>&gt; 65 años: <b>divertículos, angiodisplasia</b>, cáncer de colon, colitis isquémica · jóvenes: <b>hemorroides, fisuras</b>, EII, divertículo de Meckel, pólipos</td></tr>
+<tr><td class="k">Color en la baja</td><td>Colon izquierdo: roja rutilante · derecho: rojo oscuro mezclada · ciego: puede dar melena</td></tr>
+</table>
+<figure class="alto"><img src="b06_p10_0.jpg"><figcaption>Argente, cuadro 42-9-1: <b>signos vitales y % de volemia perdida</b>.</figcaption></figure>
+</div>
+<div class="dos">
+<div>
+<h4>Examen físico</h4>
+<ul>
+<li><b>Signos vitales primero</b>: TA, FC, <b>ortostatismo</b>, diuresis, sensorio, piel (palidez, frialdad).</li>
+<li>Estigmas de hepatopatía e HTP (orientan a várices).</li>
+<li><b>Tacto rectal siempre</b>: confirma melena o hematoquecia; hemorroides, fisuras, masas.</li>
+<li>Sonda nasogástrica: sangre roja = activa · borra de café = alta que cesó · claro no la descarta.</li>
+</ul>
+<div class="manio"><span class="n">Ortostatismo (Argente)</span> Decúbito supino ≥ 2 min → medir FC y TA → de pie → repetir a los minutos 1, 3 y 5. <span class="r">Positivo: TAS cae &gt; 20 o TAD &gt; 10 mmHg (o FC sube) → pérdida del 15–20 % de la volemia.</span></div>
+</div>
+<div>
+<table>
+<tr><th>Parámetros</th><th>Volemia perdida</th></tr>
+<tr><td class="k">Normales</td><td>0–15 %</td></tr>
+<tr><td class="k">Ortostatismo +</td><td>15–20 %</td></tr>
+<tr><td class="k">Taquicardia en reposo</td><td>20–25 %</td></tr>
+<tr><td class="k">TAS &lt; 100 mmHg</td><td>&gt; 30 % (grave)</td></tr>
+<tr><td class="k">Shock (FC &gt; 120, oliguria, sensorio ↓)</td><td>&gt; 40 % (masiva)</td></tr>
+</table>
+<figure><img src="b06_p10_1.jpg"><figcaption><b>Forrest</b>: riesgo de resangrado según la endoscopia.</figcaption></figure>
+</div>
+</div>
+<p><b>Diagnóstico</b>: <b>endoscopia alta</b> en las primeras 24 h (diagnóstica y terapéutica; clasificación de <b>Forrest</b>: I sangrado activo, IIa vaso visible, IIb coágulo, IIc mancha, III base limpia) · <b>colonoscopia</b> en la baja con el paciente estable · laboratorio (hemograma, coagulación, <b>urea ↑ en la HD alta</b>, grupo y factor). En el inestable, la <b>estabilización precede al diagnóstico</b>.</p>
+<div class="box oral"><span class="t">Para el oral</span><p>«La hemorragia digestiva se divide por el ángulo de Treitz en alta y baja. Se manifiesta como hematemesis, siempre alta; melena, que en general indica sangrado alto; y hematoquecia, de origen bajo. Lo primero es evaluar la gravedad con los signos vitales y el ortostatismo, porque el hematocrito tarda en bajar. La alta se debe sobre todo a úlcera péptica, gastritis, várices y Mallory-Weiss, y se estudia con endoscopia; la baja, a divertículos y angiodisplasia en mayores y hemorroides o fisuras en jóvenes, y se estudia con colonoscopia. Siempre hago tacto rectal.»</p></div>
+
+<!-- ===================================== RENAL -->
+<span class="bloque">Renal</span>
+
+<!-- 26 ORINA -->
+<h2><span class="num">26</span>Análisis de orina</h2>
+<div class="chips"><span class="chip">Bolilla 8</span><span class="chip gris">Ortega pp. 415–417 · Argente cap. 49-1</span></div>
+<div class="box logica"><span class="t">La lógica</span>El glomérulo <b>filtra</b> y el túbulo <b>concentra</b>: por eso la densidad mide al túbulo, y lo que aparece en la orina dice dónde está el daño. Un <b>cilindro es un molde del túbulo</b>: lo que quede atrapado en él (hematíes, leucocitos) viene del <b>riñón</b>, no de la vía urinaria.</div>
+<div class="manio"><span class="n">La muestra</span> <b>Primera orina de la mañana</b> (la más concentrada), con higiene previa, <b>chorro medio</b>, frasco estéril y análisis rápido (los cilindros se destruyen y las bacterias proliferan). Tres partes: examen <b>físico</b>, <b>químico</b> (tira reactiva) y <b>sedimento</b> (microscopio).</div>
+<div class="dos">
+<table>
+<tr><th>Físico-químico</th><th>Normal</th><th>Alterado</th></tr>
+<tr><td class="k">Color, aspecto</td><td>Amarillo ámbar, transparente</td><td>Rojo (hematuria, Hb, mioglobina) · caoba (bilirrubina: coluria) · turbio (infección)</td></tr>
+<tr><td class="k">Densidad</td><td>1,001–1,035</td><td><b>Isostenuria ≈ 1,010</b> (IRC) · &lt; 1,005 (diabetes insípida) · alta (glucosa, contraste)</td></tr>
+<tr><td class="k">pH</td><td>4,5–8</td><td>Alcalino persistente: <i>Proteus</i>, acidosis tubular</td></tr>
+<tr><td class="k">Proteínas</td><td>Negativas</td><td>Proteinuria (nefrótico &gt; 3,5 g/día)</td></tr>
+<tr><td class="k">Glucosa · cetonas</td><td>Negativas</td><td>Glucemia &gt; 180 (umbral renal) · cetoacidosis, ayuno</td></tr>
+<tr><td class="k">Nitritos · leucocitos</td><td>Negativos</td><td><b>Nitritos +</b>: bacterias gramnegativas que reducen nitratos (ITU)</td></tr>
+</table>
+<table>
+<tr><th>Sedimento</th><th>Significado</th></tr>
+<tr><td class="k">Hematíes (≤ 2–3/campo)</td><td><b>Dismórficos</b> (acantocitos): glomerulares · isomórficos: vía urinaria</td></tr>
+<tr><td class="k">Leucocitos (≤ 5/campo)</td><td>Leucocituria/piuria: infección, nefritis intersticial</td></tr>
+<tr><td class="k">Cilindros hialinos</td><td>Escasos normales (ejercicio, fiebre)</td></tr>
+<tr><td class="k">Eritrocitarios</td><td><b>Glomerulonefritis</b> (nefrítico)</td></tr>
+<tr><td class="k">Leucocitarios</td><td><b>Pielonefritis</b>, nefritis intersticial</td></tr>
+<tr><td class="k">Granulosos, epiteliales</td><td>Necrosis tubular aguda</td></tr>
+<tr><td class="k">Grasos · cuerpos ovales</td><td>Síndrome nefrótico</td></tr>
+<tr><td class="k">Anchos, céreos</td><td>Insuficiencia renal crónica</td></tr>
+<tr><td class="k">Cristales · bacterias</td><td>Litiasis · infección</td></tr>
+</table>
+</div>
+<div class="box oral"><span class="t">Frase para el oral</span><p>«El análisis de orina se hace con la primera orina de la mañana, chorro medio y frasco estéril, y tiene examen físico, químico y sedimento. La densidad evalúa la concentración tubular; la isostenuria indica insuficiencia renal. Los hematíes dismórficos indican origen glomerular, y los cilindros dicen el sitio del daño: eritrocitarios en la glomerulonefritis, leucocitarios en la pielonefritis, granulosos en la necrosis tubular y céreos en la crónica.»</p></div>
+
+<!-- 27 ITU -->
+<h2><span class="num">27</span>Infecciones urinarias altas y bajas</h2>
+<div class="chips"><span class="chip">Bolilla 3</span><span class="chip gris">Ortega pp. 420–422 · Argente cap. 48-5</span></div>
+<div class="box def"><span class="t">Definición</span>Bacterias que se establecen y multiplican en cualquier sector del tracto urinario. Se confirma con <b>bacteriuria significativa ≥ 10⁵ UFC/mL</b> (Kass); con síntomas y leucocituria alcanzan recuentos menores (10² en la mujer, 10³ en el hombre).</div>
+<div class="box logica"><span class="t">Por qué sube y por qué da lo que da</span>Casi siempre la infección es <b>ascendente</b>: gérmenes del intestino (<b><i>E. coli</i></b>, 80–90 %) colonizan el periné y la uretra, llegan a la vejiga (<b>cistitis</b>) y pueden subir por el uréter hasta el riñón (<b>pielonefritis</b>). La <b>uretra corta</b> explica que sea más frecuente en mujeres jóvenes. La vejiga inflamada da síntomas <b>locales al orinar</b>; el riñón infectado es un órgano lleno de sangre: da <b>fiebre, escalofríos y dolor lumbar</b>.</div>
+<table>
+<tr><th></th><th>ITU baja (cistitis, uretritis, prostatitis)</th><th>ITU alta (pielonefritis)</th></tr>
+<tr><td class="k">Síntomas</td><td><b>Síndrome miccional</b>: disuria (cardinal), polaquiuria, tenesmo vesical, urgencia, dolor suprapúbico, hematuria</td><td><b>Fiebre &gt; 38 °C, escalofríos, dolor lumbar</b>; náuseas y vómitos; puede tener síntomas bajos</td></tr>
+<tr><td class="k">Estado general</td><td>Bueno, <b>sin fiebre</b></td><td>Comprometido; leucocitosis; riesgo de sepsis</td></tr>
+<tr><td class="k">Examen</td><td>Dolor suprapúbico (o normal)</td><td><b>Puñopercusión positiva</b>, puntos ureterales, riñón doloroso</td></tr>
+<tr><td class="k">Laboratorio</td><td>Leucocituria, nitritos, bacterias</td><td>+ <b>cilindros leucocitarios</b> (certifican la alta), hemocultivos</td></tr>
+</table>
+<div class="dos">
+<div>
+<p><b>Factores predisponentes</b>: sexo femenino, relaciones sexuales, embarazo, menopausia, <b>obstrucción</b> (litiasis, próstata), <b>reflujo vesicoureteral</b>, sonda vesical, diabetes, inmunosupresión.</p>
+<p><b>Clasificación</b>: baja / alta · <b>no complicada</b> (mujer joven sana, no embarazada) / <b>complicada</b> (hombre, embarazo, sonda, obstrucción, diabetes, inmunosupresión, nosocomial) · bacteriuria asintomática · recurrente (recaída = mismo germen; reinfección = otro).</p>
+<p><b>Diagnóstico</b>: clínico + <b>orina completa</b> (leucocituria, nitritos, piocitos) + <b>urocultivo con antibiograma</b> (antes del antibiótico). Imágenes (ecografía) en las complicadas o recurrentes. Evaluar TA, FC y temperatura por compromiso sistémico o sepsis.</p>
+</div>
+<figure class="alto"><img src="b03_p02_0.jpg"><figcaption><b>Puntos ureterales</b> superior, medio e inferior (bolilla 3).</figcaption></figure>
+</div>
+<h4>Examen físico del riñón (bolilla 7)</h4>
+<div class="dos">
+<div class="manio"><span class="n">Puñopercusión (Murphy renal)</span> Paciente sentado; golpear suavemente con el borde cubital del puño la región lumbar, en el ángulo costovertebral. <span class="r">Dolor = <b>positiva</b>: pielonefritis, litiasis, absceso perirrenal.</span></div>
+<div class="manio"><span class="n">Guyon (peloteo renal)</span> Decúbito dorsal; mano izquierda transversal en la región lumbar con índice y medio en el <b>ángulo costomuscular</b> empujando hacia arriba; la derecha por fuera del recto, desde la FID, asciende en espiración y espera en inspiración. Con impulsos de la mano posterior se percibe el <b>choque (peloteo)</b> del riñón.</div>
+<div class="manio"><span class="n">Israel</span> Igual, con el paciente en <b>decúbito lateral</b> sobre el lado opuesto (brazo pendiendo delante del tórax): la mano lumbar apoya y la anterior hunde los pulpejos esperando el polo en la inspiración.</div>
+<div class="manio"><span class="n">Montenegro · Glénard (pinza)</span> <b>Montenegro</b>: decúbito <b>ventral</b>; la mano anterior da impulsos hacia arriba y la lumbar percibe el choque. <b>Glénard</b>: la mano izquierda en <b>pinza</b> bajo el reborde costal atrapa el riñón en la inspiración (útil en la ptosis; también de pie).</div>
+</div>
+<div class="figs f4">
+<figure><img src="b07_p10_0.jpg"><figcaption><b>Guyon</b>.</figcaption></figure>
+<figure><img src="b07_p10_1.jpg"><figcaption><b>Israel</b>.</figcaption></figure>
+<figure><img src="b07_p10_2.jpg"><figcaption><b>Montenegro</b>.</figcaption></figure>
+<figure><img src="b07_p10_3.jpg"><figcaption><b>Glénard</b> (pinza), de pie.</figcaption></figure>
+</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«La infección urinaria es la multiplicación de bacterias en el tracto urinario, con bacteriuria de 10⁵ UFC/mL. Casi siempre es ascendente y por <i>E. coli</i>, y predomina en la mujer por la uretra corta. La baja o cistitis da síndrome miccional —disuria, polaquiuria, tenesmo, urgencia y dolor suprapúbico— sin fiebre. La alta o pielonefritis da fiebre de más de 38, escalofríos, dolor lumbar y puñopercusión positiva. La confirmo con orina completa —leucocituria, nitritos, y cilindros leucocitarios en la alta— y urocultivo con antibiograma.»</p></div>
+
+<!-- 28 EDEMA -->
+<h2><span class="num">28</span>Edema (con enfoque renal)</h2>
+<div class="chips"><span class="chip">Bolilla 18</span><span class="chip gris">Ortega pp. 18–20 · Argente cap. 12</span></div>
+<div class="box def"><span class="t">Definición</span>Acumulación excesiva de líquido en el <b>intersticio</b> que el paciente refiere como «hinchazón». Generalizado y con líquido en las serosas (pleura, pericardio, peritoneo) = <b>anasarca</b>.</div>
+<div class="lado ancho">
+<div class="box logica"><span class="t">Por qué: fuerzas de Starling</span>En el capilar el agua <b>sale</b> empujada por la presión <b>hidrostática</b> y <b>vuelve</b> atraída por la presión <b>oncótica</b> (albúmina); lo que sobra lo saca la linfa. Hay edema si sube la hidrostática (IC, trombosis), <b>baja la oncótica</b> (nefrótico, cirrosis, desnutrición), aumenta la permeabilidad (inflamación, alergia) o falla el drenaje linfático. Para que sea <b>generalizado</b> el <b>riñón tiene que retener sodio y agua</b>: si no, el líquido se agotaría.</div>
+<figure><img src="b18_p22_0.jpg"><figcaption><b>Fuerzas de Starling</b> en el capilar.</figcaption></figure>
+</div>
+<table>
+<tr><th></th><th>Renal (nefrótico / nefrítico)</th><th>Cardíaco</th><th>Hepático</th><th>Inflamatorio · angioneurótico</th></tr>
+<tr><td class="k">Mecanismo</td><td>Nefrótico: ↓ oncótica (proteinuria) · nefrítico: retención de Na y agua</td><td>↑ hidrostática venosa</td><td>↓ oncótica + HTP</td><td>↑ permeabilidad</td></tr>
+<tr><td class="k">Dónde</td><td><b>Cara y párpados</b>, zonas laxas, genitales; luego generalizado</td><td>Declive: tobillos, piernas, <b>sacro</b> en cama; asciende</td><td>MMII + <b>ascitis</b></td><td>Local · cara, labios, glotis</td></tr>
+<tr><td class="k">Cuándo</td><td><b>Matinal</b> (al levantarse)</td><td><b>Vespertino</b></td><td>Progresivo</td><td>Brusco</td></tr>
+<tr><td class="k">Piel · fóvea</td><td>Pálida, blanda, <b>fóvea fácil</b></td><td>Fría, cianótica; fóvea</td><td>Fóvea</td><td>Caliente, roja, dolorosa · sin fóvea</td></tr>
+<tr><td class="k">Acompaña</td><td>Orina espumosa (proteinuria), hematuria, HTA, oliguria</td><td>Disnea, ingurgitación yugular</td><td>Estigmas de cirrosis</td><td>Prurito, urticaria</td></tr>
+</table>
+<div class="dos">
+<div>
+<h4>Examen físico</h4>
+<div class="manio"><span class="n">Signo de Godet (fóvea)</span> Presionar con el pulgar unos segundos <b>contra un plano óseo</b> (detrás del maléolo interno, cara anterior de la tibia; <b>sacro</b> en el postrado) y retirar: si queda la depresión, hay edema. <span class="r">Graduar por profundidad y duración: I leve, instantáneo · II ≈ 4 mm, 15 s · III ≈ 6 mm, 1 min · IV ≈ 1 cm, 3–5 min. Por extensión: tobillo → rodilla → muslo y genitales → abdomen → anasarca.</span></div>
+<p><b>Inspección</b>: aumento del diámetro, borramiento de relieves (retromaleolar), piel tensa y brillante; edema <b>palpebral</b> en el renal. <b>Palpación</b>: temperatura (frío en IC e hipotiroidismo; caliente en lo inflamatorio), consistencia (blando en renal; duro en el linfedema crónico). <b>Peso diario</b>: detecta el edema oculto (hasta 3–5 L sin fóvea).</p>
+</div>
+<div>
+<div class="figs f2"><figure class="alto"><img src="b18_p23_0.jpg"><figcaption><b>Signo de Godet</b>: la fóvea persiste.</figcaption></figure><figure class="alto"><img src="b18_p22_1.jpg"><figcaption><b>Edema palpebral</b>: típico del renal.</figcaption></figure></div>
+<div class="box ojo"><span class="t">Sin fóvea</span><b>Linfedema</b> (duro, piel en cáscara de naranja) · <b>mixedema</b> (hipotiroidismo, pretibial) · lipedema · edema crónico.</div>
+</div>
+</div>
+
+<!-- ===================================== NEURO -->
+<span class="bloque">Neurológico</span>
+
+<!-- 29 SENS SUPERFICIAL -->
+<h2><span class="num">29</span>Exploración de la sensibilidad superficial</h2>
+<div class="chips"><span class="chip">Bolilla 10</span><span class="chip gris">Ortega pp. 481–483 · Argente</span></div>
+<div class="box def"><span class="t">Qué es</span>La sensibilidad se divide en <b>general</b> (superficial y profunda, que incluye la visceral) y <b>especial o sensorial</b> (vista, oído, gusto, olfato). La <b>superficial</b> (exteroceptiva) es la que recogen los receptores de la piel: <b>táctil</b> (protopática o gruesa y epicrítica o fina), <b>térmica</b> (frío y calor) y <b>dolorosa</b>.</div>
+<div class="lado ancho">
+<div>
+<h4>Vías (por qué la lesión se ve de un lado o del otro)</h4>
+<ul>
+<li><b>Sistema anterolateral (extralemniscal)</b>: <b>dolor, temperatura</b> (espinotalámico lateral) y <b>tacto protopático</b> (espinotalámico anterior). Las fibras <b>se cruzan enseguida</b>, en la médula, y suben por el cordón anterolateral opuesto hasta el tálamo.</li>
+<li><b>Sistema lemniscal (cordones posteriores, Goll y Burdach)</b>: <b>tacto epicrítico</b> junto con la sensibilidad profunda consciente. Suben del <b>mismo lado</b> y se cruzan recién en el <b>bulbo</b> (lemnisco medial) → tálamo → corteza parietal (áreas 3-1-2).</li>
+<li>La cara: V par → tálamo (núcleo ventral posteromedial).</li>
+</ul>
+<div class="box logica"><span class="t">Consecuencia clínica</span>Como se cruzan a distinta altura, una hemisección medular da pérdida de la profunda del <b>mismo lado</b> y del dolor y la temperatura del <b>lado opuesto</b> (Brown-Séquard).</div>
+</div>
+<figure class="muyalto"><img src="b10_p01_0.jpg"><figcaption><b>Vías sensitivas</b>: anterolateral y cordones posteriores.</figcaption></figure>
+</div>
+<div class="manio"><span class="n">Condiciones del examen</span> Paciente con los <b>ojos cerrados</b>, ambiente tranquilo, que haya comprendido las instrucciones (evitar respuestas inducidas). <b>Comparativo</b> en áreas simétricas, en orden (cabeza, cuello, MMSS, tronco, MMII), siguiendo los <b>dermatomas</b>. Preguntar por la intensidad y si nota algo particular.</div>
+<div class="tres">
+<div class="manio"><span class="n">A. Táctil</span> <b>Torunda de algodón</b> o pincel: tocar suavemente y que diga «<b>toca</b>» cada vez. <span class="r">Discriminativa: <b>compás de Weber</b> (distancia mínima en que percibe dos puntos: lengua 1 mm, pulpejos 2–4 mm, espalda mucho más).</span></div>
+<div class="manio"><span class="n">B. Dolorosa</span> <b>Aguja</b> u objeto puntiagudo, apoyado sin lastimar: responde «<b>pincha</b>» o «<b>duele</b>». <span class="r">No alternar romo y punzante en la misma prueba (se vuelve una prueba de discriminación).</span></div>
+<div class="manio"><span class="n">C. Térmica</span> Dos tubos: <b>agua caliente</b> y <b>agua fría</b>, alternados: responde «<b>caliente</b>» o «<b>frío</b>». <span class="r">Bolilla: 45–50 °C y 10–15 °C · Ortega: 45 °C y 5 °C.</span></div>
+</div>
+<div class="dos">
+<table>
+<tr><th>Término</th><th>Qué es</th></tr>
+<tr><td class="k">Anestesia · hipoestesia</td><td>Ausencia · disminución de la percepción táctil</td></tr>
+<tr><td class="k">Hiperestesia</td><td>Percepción aumentada</td></tr>
+<tr><td class="k">Analgesia · hipoalgesia</td><td>Sin dolor · menos dolor</td></tr>
+<tr><td class="k">Parestesia · disestesia</td><td>Sensación anómala sin estímulo · con estímulo</td></tr>
+<tr><td class="k">Alodinia</td><td>Dolor ante un estímulo no doloroso</td></tr>
+</table>
+<table>
+<tr><th>Topografía</th><th>Lesión</th></tr>
+<tr><td class="k">Guante y bota</td><td>Polineuropatía</td></tr>
+<tr><td class="k">Dermatoma</td><td>Raíz</td></tr>
+<tr><td class="k">Nivel sensitivo</td><td>Médula</td></tr>
+<tr><td class="k">Disociada (pierde dolor y T°, conserva tacto)</td><td>Centromedular (siringomielia)</td></tr>
+<tr><td class="k">Hemicuerpo</td><td>Tálamo, cápsula, corteza</td></tr>
+</table>
+</div>
+
+<!-- 30 SENS PROFUNDA -->
+<h2><span class="num">30</span>Sensibilidad profunda y combinada (mixta)</h2>
+<div class="chips"><span class="chip">Bolilla 11</span><span class="chip gris">Ortega pp. 481–483 · clase de Ortega</span></div>
+<div class="box def"><span class="t">Qué es</span><b>Profunda (propioceptiva)</b>: presión (<b>barestesia</b>), vibración (<b>palestesia</b>), posición (<b>batiestesia</b>), peso (<b>barognosia</b>) y dolor profundo. Viaja por los <b>cordones posteriores (Goll y Burdach)</b>, se cruza en el bulbo. <b>Combinada (cortical)</b>: requiere que la corteza parietal integre la información: discriminación de dos puntos, <b>grafestesia</b>, <b>estereognosia</b>, topognosia.</div>
+<div class="dos">
+<div>
+<div class="manio"><span class="n">Palestesia</span> <b>Diapasón</b> (128 Hz) vibrando sobre salientes óseas (maléolos, tibia, rótula, cresta ilíaca, estiloides, olécranon), de distal a proximal: preguntar si siente la vibración y cuándo deja de sentirla, comparando con el otro lado.</div>
+<div class="manio"><span class="n">Batiestesia (sentido de posición)</span> Ojos cerrados; tomar el dedo gordo por los costados y moverlo hacia arriba o abajo: el paciente dice la posición. <b>Romberg</b>: de pie, pies juntos, ojos abiertos y luego cerrados; positivo si cae al cerrar los ojos (sin vista no compensa la falta de propiocepción).</div>
+<div class="manio"><span class="n">Barestesia · barognosia</span> Presión con el dedo en distintas zonas · reconocer y comparar pesos colocados en la mano.</div>
+</div>
+<div>
+<div class="manio"><span class="n">Estereognosia</span> Ojos cerrados: reconocer un objeto conocido (llave, moneda) <b>solo por el tacto</b>. Falla = <b>astereognosia</b> (lesión parietal contralateral) aunque el tacto sea normal.</div>
+<div class="manio"><span class="n">Grafestesia</span> Reconocer un número o letra dibujado en la piel (palma, antebrazo). Falla = <b>agrafestesia</b>.</div>
+<div class="manio"><span class="n">Discriminación de dos puntos · topognosia</span> Compás de Weber · localizar el sitio tocado. Falla = <b>atopognosia</b>. <b>Extinción</b>: ante doble estímulo simétrico no percibe el del lado afectado (lesión parietal derecha).</div>
+</div>
+</div>
+<figure class="bajo"><img src="b11_p01_0.jpg"><figcaption>Exploración de la sensibilidad <b>combinada</b>: estereognosia, grafestesia, discriminación (bolilla 11).</figcaption></figure>
+<div class="dos">
+<div class="box logica"><span class="t">Síndrome cordonal posterior</span>Pierde palestesia y batiestesia: <b>ataxia sensitiva</b> que empeora con los ojos cerrados, <b>Romberg positivo</b>, marcha <b>taloneante</b> mirando el piso, sin vértigo. Causas: tabes dorsal, <b>déficit de B12</b> (seudotabes).</div>
+<div class="box ojo"><span class="t">★ Ortega</span>Contó que una docente pregunta «hablame sobre el <b>síndrome cordonal posterior</b>». Las lesiones corticales parietales afectan las <b>combinadas</b> con las primarias relativamente conservadas.</div>
+</div>
+
+<!-- 31 LCR -->
+<h2><span class="num">31</span>Examen del líquido cefalorraquídeo</h2>
+<div class="chips"><span class="chip">Bolilla 7</span><span class="chip gris">Clases de Ortega · Merlín · Argente cap. 66</span></div>
+<div class="box def"><span class="t">Qué es</span>Se forma en los <b>plexos coroideos</b>, circula por los ventrículos y el espacio subaracnoideo y se reabsorbe en las vellosidades aracnoideas. Funciones: <b>protección</b> (amortiguación) y nutrición del neuroeje. Se obtiene por <b>punción lumbar</b> (diagnóstica y a veces terapéutica).</div>
+<div class="manio"><span class="n">Punción lumbar (bolilla 7)</span> Antes: <b>fondo de ojo</b> (edema de papila) y TC si hay signos de foco. Paciente en <b>decúbito lateral</b>, miembros flexionados abrazando las rodillas (permite medir la presión de apertura) o sentado inclinado hacia adelante. Antisepsia y anestesia local; aguja en la interlínea <b>L4–L5</b>, en la línea media, inclinada 15° hacia cefálico (hacia el ombligo). Retirar el mandril y dejar gotear. Presión normal <b>7–17 cm H₂O</b> acostado (en chorro si hay HTE). Extraer <b>~10 mL en tres tubos numerados</b>: los primeros para físico-químico y citológico, el último para bacteriología; a temperatura ambiente y al laboratorio enseguida.</div>
+<table>
+<tr><th></th><th>Aspecto</th><th>Proteínas (mg/dL)</th><th>Glucosa</th><th>Células/mm³</th></tr>
+<tr><td class="k">Normal</td><td><b>Cristal de roca</b></td><td>10–45</td><td>≈ 50–60 % de la glucemia</td><td>&lt; 5, linfocitos</td></tr>
+<tr><td class="k">Bacteriana (supurada)</td><td><b>Turbio, purulento</b></td><td>↑↑ (100 a &gt; 1000)</td><td><b>↓↓</b> (hasta 0)</td><td>Cientos a miles, <b>neutrófilos</b></td></tr>
+<tr><td class="k">Viral</td><td>Claro</td><td>Normal o leve ↑</td><td><b>Normal</b></td><td>Hasta ~1500, <b>linfocitos</b></td></tr>
+<tr><td class="k">Tuberculosa</td><td>Claro, «<b>velo de novia</b>» (red de fibrina)</td><td>↑↑</td><td><b>↓</b></td><td>50–1500, <b>linfocitos</b>; cloruros ↓, ADA ↑</td></tr>
+</table>
+<div class="dos">
+<div>
+<h4>Contraindicaciones (pregunta de examen)</h4>
+<ul>
+<li><b>Hipertensión endocraneana / edema de papila</b> → riesgo de <b>enclavamiento</b>.</li>
+<li>Lesión expansiva de fosa posterior.</li>
+<li>Infección de la piel en el sitio de punción.</li>
+<li><b>Diátesis hemorrágica</b> (plaquetas &lt; 50 000, RIN &gt; 1,4, anticoagulación).</li>
+<li>Inestabilidad cardiorrespiratoria.</li>
+</ul>
+<h4>Complicaciones</h4>
+<p><b>Cefalea pospunción</b> (10 %; ortostática: aparece al sentarse o pararse y alivia acostado; más con agujas gruesas) · <b>herniación</b> cerebral (si había HTE) · hemorragia subaracnoidea (coagulopatía) · paresia del VI, meningitis por contaminación.</p>
+</div>
+<figure class="muyalto"><img src="b07_p13_0.jpg"><figcaption>Argente, cuadro 67-1-4: <b>contraindicaciones de la punción lumbar</b>.</figcaption></figure>
+</div>
+<div class="box ojo"><span class="t">★ Ortega</span>«Decirme <b>tres contraindicaciones</b> para hacer una punción lumbar» y «cómo se ve el LCR en una meningitis <b>supurada, viral y tuberculosa</b>: lo tienen que saber como el Padre Nuestro». La glucorraquia se interpreta <b>junto a la glucemia</b> del mismo momento.</div>
+
+<!-- 32 REFLEJOS -->
+<h2><span class="num">32</span>Reflejos profundos y superficiales</h2>
+<div class="chips"><span class="chip">Bolillas 14 y 19</span><span class="chip gris">Ortega pp. 489–491 · Argente cap. 23</span></div>
+<div class="box def"><span class="t">Definición</span>Respuesta motora (o secretoria) <b>inmediata e involuntaria</b> a un estímulo adecuado, que se explora con el paciente consciente o no. Se basa en el <b>arco reflejo</b>: receptor → neurona aferente (sensitiva) → centro → neurona eferente (motora) → efector. Cuatro fases: recepción, conducción, elaboración central y respuesta; tiene latencia, período refractario y fatiga fácil.</div>
+<div class="lado ancho">
+<div>
+<table>
+<tr><th></th><th>Profundos (osteotendinosos)</th><th>Superficiales (cutaneomucosos)</th></tr>
+<tr><td class="k">Estímulo</td><td><b>Percusión</b> de un tendón o hueso → estiramiento del huso muscular</td><td>Estímulo sobre la <b>piel o mucosa</b></td></tr>
+<tr><td class="k">Arco</td><td><b>Monosináptico</b>: fibra Ia → raíz posterior → motoneurona α del asta anterior → músculo. «Reflejo puro»: solo interviene la médula</td><td>Polisináptico, con participación de la vía piramidal</td></tr>
+<tr><td class="k">En la lesión piramidal</td><td><b>Aumentan</b> (hiperreflexia, clonus)</td><td><b>Se abolen</b> (y aparece el Babinski)</td></tr>
+</table>
+<div class="box logica"><span class="t">Por qué aumentan o desaparecen</span>El reflejo es un arco que cierra en la médula y la <b>vía piramidal lo frena desde arriba</b>. Si se corta el arco (nervio, raíz, 2.ª motoneurona, músculo) → <b>hipo o arreflexia</b>. Si se pierde el freno (1.ª motoneurona) → <b>hiperreflexia, policinesia, difusión y clonus</b>.</div>
+</div>
+<figure class="muyalto"><img src="b19_p06_0.jpg"><figcaption>Registro de los reflejos en el esquema corporal: 0 ausente · + disminuido · ++ normal · +++ vivo · ++++ con clonus.</figcaption></figure>
+</div>
+
+<h3>Técnica general (reflejos profundos)</h3>
+<div class="lado">
+<div><div class="manio"><span class="n">Cómo percutir</span> Golpe con el martillo <b>brusco, breve y preciso</b>, directo sobre el tendón o interponiendo el índice. Estímulo <b>único</b>, repetido luego de unos segundos (período refractario). El músculo debe estar <b>relajado pero levemente estirado</b>. Orden <b>rostrocaudal</b> y <b>comparando homólogos</b> uno tras otro.</div>
+<div class="manio"><span class="n">Maniobra de Jendrassik (refuerzo)</span> Si el reflejo no aparece o el paciente está tenso: que <b>enganche los dedos de ambas manos y tire en sentido contrario</b> mientras se percute (o distraerlo con un cálculo, una conversación o recitando números). Saca la inhibición voluntaria.</div></div>
+<figure class="alto"><img src="b14_p05_0.jpg"><figcaption><b>Jendrassik</b>: tirar de las manos enganchadas mientras se percute.</figcaption></figure>
+</div>
+<h3>Reflejos profundos: técnica, respuesta y centro</h3>
+<table>
+<tr><th>Reflejo</th><th>Cómo se hace</th><th>Respuesta normal</th><th>Centro (bolilla · <b>Argente</b>)</th></tr>
+<tr><td class="k">Superciliar</td><td>Percutir el 1/3 interno de la arcada superciliar</td><td>Contracción del orbicular del mismo lado</td><td>Protuberancia (V → VII)</td></tr>
+<tr><td class="k">Nasopalpebral (glabelar)</td><td>Percutir la raíz de la nariz, entre ambas arcadas</td><td>Contracción de ambos orbiculares (parpadeo)</td><td>Protuberancia (V → VII)</td></tr>
+<tr><td class="k">Maseterino (mentoniano)</td><td>Boca entreabierta, dedo transversal bajo el labio inferior y percutir sobre él</td><td>Cierre de la boca</td><td>Protuberancia (V → V)</td></tr>
+<tr><td class="k">Bicipital</td><td>Antebrazo del paciente apoyado sobre el del médico en ligera flexión; percutir el pulgar puesto sobre el tendón del bíceps en el pliegue del codo</td><td>Flexión del antebrazo</td><td>C5–C6 · <b>C5</b></td></tr>
+<tr><td class="k">Tricipital</td><td>Brazo en abducción sostenido, antebrazo colgando (o en decúbito, antebrazo cruzado sobre el tórax a 90°); percutir el tendón del tríceps sobre el olécranon</td><td>Extensión del antebrazo</td><td>C6–C7 · <b>C7</b></td></tr>
+<tr><td class="k">Estilorradial (supinador largo)</td><td>Antebrazo en ligera flexión, borde cubital sobre la palma del médico; percutir la apófisis estiloides del radio</td><td>Flexión del antebrazo (y de los dedos), leve supinación</td><td>C5–C6 · <b>C6</b></td></tr>
+<tr><td class="k">Cubitopronador</td><td>Antebrazo en ligera flexión y supinación; percutir la estiloides del cúbito</td><td>Pronación y leve aducción</td><td>C7–C8</td></tr>
+<tr><td class="k">Mediopubiano</td><td>Sentado o en decúbito, piernas entreabiertas y rodillas flexionadas; percutir la sínfisis del pubis</td><td>Acercamiento de ambas rodillas (abdominales + aductores)</td><td>D11–L2</td></tr>
+<tr><td class="k">Rotuliano (patelar)</td><td>Acostado: rodilla flexionada sobre el antebrazo del médico, talón apoyado · sentado: piernas colgando; percutir el tendón rotuliano</td><td>Extensión de la pierna</td><td>L2–L4 · <b>L4</b></td></tr>
+<tr><td class="k">Aquiliano</td><td>Acostado: pierna cruzada sobre la otra, pie a 90° sostenido por la planta · arrodillado: pies colgando fuera de la camilla; percutir el tendón de Aquiles</td><td>Flexión plantar del pie (gemelos y sóleo)</td><td>L5–S2 · <b>S1</b></td></tr>
+</table>
+<div class="figs f6">
+<figure><img src="b14_p05_1.jpg"><figcaption><b>Superciliar</b></figcaption></figure>
+<figure><img src="b14_p05_2.jpg"><figcaption><b>Nasopalpebral</b></figcaption></figure>
+<figure><img src="b14_p06_0.jpg"><figcaption><b>Maseterino</b></figcaption></figure>
+<figure><img src="b14_p06_1.jpg"><figcaption><b>Bicipital</b></figcaption></figure>
+<figure><img src="b14_p07_0.jpg"><figcaption><b>Tricipital</b> (sentado y acostado)</figcaption></figure>
+<figure><img src="b14_p07_1.jpg"><figcaption><b>Estilorradial</b></figcaption></figure>
+</div>
+<div class="figs f5">
+<figure><img src="b14_p07_2.jpg"><figcaption><b>Cubitopronador</b></figcaption></figure>
+<figure><img src="b14_p08_0.jpg"><figcaption><b>Mediopubiano</b></figcaption></figure>
+<figure><img src="b14_p08_1.jpg"><figcaption><b>Rotuliano</b> (acostado y sentado)</figcaption></figure>
+<figure><img src="b14_p09_0.jpg"><figcaption><b>Aquiliano</b> (acostado y arrodillado)</figcaption></figure>
+<figure><img src="b14_p09_1.jpg"><figcaption><b>Clonus</b> de pie y de rótula</figcaption></figure>
+</div>
+<div class="box ojo"><span class="t">Centros: dos fuentes</span>La bolilla da los segmentos completos (bicipital C5–C6, tricipital C6–C7, rotuliano L2–L4, aquiliano L5–S2); Argente da el nivel principal en <b>negrita</b>. Para no confundirte: <b>«1-2, 3-4, 5-6, 7-8»</b> → S<b>1-2</b> aquiliano, L<b>3-4</b> rotuliano, C<b>5-6</b> bicipital y estilorradial, C<b>7-8</b> tricipital.</div>
+
+<h3>Alteraciones de los reflejos profundos</h3>
+<div class="dos">
+<div>
+<ul>
+<li><b>Hiporreflexia / arreflexia</b>: lesión del arco (neuropatía, radiculopatía, 2.ª motoneurona, miopatía avanzada), shock medular inicial.</li>
+<li><b>Hiperreflexia</b>: respuesta más amplia e intensa, con <b>difusión</b> (responde al estimular más allá del sitio habitual y músculos no excitados) y <b>policinesia</b> (varias respuestas por un estímulo). Lesión piramidal, con el resto del piramidalismo (clonus, hipertonía, Babinski, abolición de cutáneos, sincinesias).</li>
+<li><b>Reflejo vivo</b>: intenso pero <b>sin policinesia</b>; no es patológico (sujetos tensos).</li>
+</ul>
+</div>
+<div>
+<div class="manio"><span class="n">Clonus</span> Contracciones rítmicas involuntarias al estirar brusca y <b>sostenidamente</b> un tendón; a diferencia del reflejo, <b>persiste mientras dura el estímulo (inagotable)</b>. <span class="r"><b>De pie</b>: pierna flexionada sobre el antebrazo del médico, que lleva el pie a flexión dorsal forzada y la mantiene · <b>de rótula</b>: fijar la rótula con índice y pulgar y desplazarla bruscamente hacia abajo. <b>Inagotable = patológico</b> (piramidal); breve y agotable = hiperexcitabilidad, no patológico.</span></div>
+</div>
+</div>
+<p><b>Automatismo medular</b> (lesión piramidal con interrupción medular): <b>acortadores</b> (estimular la planta o la pierna → triple flexión, con extensión del hallux) · <b>alargadores</b> (estimular abdomen o muslo → extensión) · <b>alargamiento cruzado</b>. <b>Sincinesias</b>: movimientos involuntarios en el lado paralizado al hacer fuerza con el sano.</p>
+
+<h3>Reflejos superficiales (cutaneomucosos): técnica, respuesta y centro</h3>
+<table>
+<tr><th>Reflejo</th><th>Cómo se hace</th><th>Respuesta normal</th><th>Centro</th></tr>
+<tr><td class="k">Corneoconjuntival</td><td>Que mire hacia un costado o arriba; tocar la conjuntiva y luego la córnea con una torunda de algodón</td><td>Cierre del ojo (orbicular)</td><td>Protuberancia (V → VII)</td></tr>
+<tr><td class="k">Faríngeo (velopalatino, nauseoso)</td><td>Con bajalengua, estimular el velo del paladar y la pared posterior de la faringe</td><td>Contracción, a veces náusea</td><td>Bulbo (IX → X)</td></tr>
+<tr><td class="k">Cutaneoabdominales</td><td>Decúbito dorsal relajado; deslizar rápido una punta roma <b>de afuera hacia adentro</b>, horizontal, a nivel supraumbilical, umbilical e infraumbilical</td><td>Contracción abdominal: el ombligo se desvía hacia el lado estimulado</td><td>Superior D6–D7 · medio D8–D9 · inferior D10–D12</td></tr>
+<tr><td class="k">Cremasteriano</td><td>Muslos en abducción; deslizar de arriba abajo por el 1/3 superointerno del muslo</td><td>Elevación del testículo</td><td>L1–L2</td></tr>
+<tr><td class="k">Bulbocavernoso</td><td>Un dedo sobre la uretra bulbar (o el ano); estimular el glande</td><td>Contracción del bulbocavernoso y del esfínter anal</td><td>S3–S4</td></tr>
+<tr><td class="k">Cutaneoplantar</td><td>Deslizar un objeto romo por la planta <b>desde el talón hacia los dedos siguiendo el borde externo</b> y curvando hacia el 1.er metatarsiano</td><td><b>Flexión plantar</b> de todos los dedos</td><td>S1–S2</td></tr>
+</table>
+<div class="figs f6">
+<figure><img src="b19_p09_1.jpg"><figcaption><b>Corneoconjuntival</b></figcaption></figure>
+<figure><img src="b19_p10_0.jpg"><figcaption><b>Faríngeo</b></figcaption></figure>
+<figure><img src="b19_p10_1.jpg"><figcaption><b>Cutaneoabdominal</b></figcaption></figure>
+<figure><img src="b19_p10_2.jpg"><figcaption><b>Cremasteriano</b></figcaption></figure>
+<figure><img src="b19_p11_0.jpg"><figcaption><b>Bulbocavernoso</b></figcaption></figure>
+<figure><img src="b19_p11_1.jpg"><figcaption><b>Cutaneoplantar</b></figcaption></figure>
+</div>
+<div class="lado ancho nobreak">
+<div>
+<div class="manio"><span class="n">Signo de Babinski</span> Respuesta <b>patológica</b> del cutaneoplantar: <b>extensión (dorsiflexión) del dedo gordo</b>, con o sin <b>apertura en abanico</b> de los demás. Indica <b>lesión de la vía piramidal</b>. <span class="r">Es <b>normal en menores de 2 años</b> (hasta que caminan bien: la vía piramidal aún no está mielinizada).</span></div>
+<table>
+<tr><th>Sucedáneo</th><th>Cómo se obtiene el Babinski</th></tr>
+<tr><td class="k">Oppenheim</td><td>Deslizar índice y pulgar con presión sobre el borde anterior de la tibia, de la rodilla al pie</td></tr>
+<tr><td class="k">Gordon</td><td>Comprimir los gemelos</td></tr>
+<tr><td class="k">Schaeffer</td><td>Pinzar con fuerza el tendón de Aquiles</td></tr>
+<tr><td class="k">Chaddock</td><td>Estimular el borde lateral del pie por debajo del maléolo externo</td></tr>
+<tr><td class="k">Rossolimo</td><td>Percutir la base de los dedos (o la planta): patológico si los dedos se flexionan</td></tr>
+</table>
+</div>
+<figure class="alto"><img src="b19_p12_0.jpg"><figcaption><b>Sucedáneos de Babinski</b>: Oppenheim, Gordon, Schaeffer y Chaddock.</figcaption></figure>
+</div>
+<div class="box ojo"><span class="t">El par que define el piramidal</span><b>Babinski + abolición de los cutaneoabdominales y el cremasteriano + hiperreflexia profunda con clonus</b> = síndrome piramidal (1.ª motoneurona). En la lesión del arco (2.ª motoneurona) están abolidos los profundos y el plantar es flexor o no hay respuesta.</div>
+<div class="box oral"><span class="t">Para el oral</span><p>«Los reflejos se basan en el arco reflejo. Los profundos u osteotendinosos son monosinápticos: los exploro percutiendo el tendón con un golpe breve, con el músculo relajado, en orden rostrocaudal y comparando ambos lados; si no aparecen, refuerzo con Jendrassik. Son el bicipital, C5–C6; el estilorradial; el tricipital, C6–C7; el rotuliano, L2–L4, y el aquiliano, S1. La vía piramidal los frena: su lesión da hiperreflexia con difusión, policinesia y clonus inagotable; la lesión del arco da arreflexia. Los superficiales son el corneal, el faríngeo, los cutaneoabdominales, el cremasteriano y el cutaneoplantar, que normalmente es flexor; la extensión del dedo gordo es el signo de Babinski, que indica lesión piramidal, y tiene sucedáneos como Oppenheim, Gordon, Schaeffer y Chaddock.»</p></div>
+
+<p class="pie" style="margin-top:4mm; text-align:center">Apunte de estudio armado con las bolillas de teoría (texto y figuras), el apunte de Ortega, el Instituto Merlín y Argente-Álvarez. Donde las fuentes no coinciden, se aclara en un recuadro «Ojo».</p>
+
+</body>
+</html>
